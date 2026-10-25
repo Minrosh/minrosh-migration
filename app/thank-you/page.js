@@ -27,7 +27,7 @@ export default async function ThankYouPage({ searchParams }) {
 
   return (
     <SiteShell siteData={siteData} currentPath="/thank-you" headerBackdrop="neutral">
-      <main className="relative flex min-h-[min(92vh,900px)] w-full flex-col items-center justify-center overflow-hidden bg-[var(--brand-cream)] px-5 py-16 sm:px-8 sm:py-20">
+      <section className="relative flex min-h-[min(92vh,900px)] w-full flex-col items-center justify-center overflow-hidden bg-[var(--brand-cream)] px-5 py-16 sm:px-8 sm:py-20">
         <div
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-10%,rgba(139,29,65,0.12),transparent_55%),radial-gradient(circle_at_18%_28%,rgba(139,29,65,0.09),transparent_46%),radial-gradient(circle_at_82%_22%,rgba(202,166,77,0.14),transparent_42%),radial-gradient(circle_at_50%_100%,rgba(251,246,244,0.9),transparent_48%)]"
           aria-hidden
@@ -73,7 +73,7 @@ export default async function ThankYouPage({ searchParams }) {
           </div>
         </div>
         <PushNotificationPrimer variant="dialog" autoOpen={showQuizPrimer} enquiryId={enquiryRaw} />
-      </main>
+      </section>
     </SiteShell>
   );
 }
