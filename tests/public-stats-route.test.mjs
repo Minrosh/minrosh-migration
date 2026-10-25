@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const verifyAdminRequest = vi.fn();
@@ -43,5 +45,30 @@ describe("GET /api/stats", () => {
     expect(body.data).toEqual({ enquiryCount: 3, newsletterCount: 4, updatesCount: 7 });
     expect(response.headers.get("cache-control")).toBe("private, no-store");
     expect(getFooterStats).toHaveBeenCalledOnce();
+  });
+});
+
+describe("public pages do not read /api/stats", () => {
+  it("keeps operational counts off the public component tree", () => {
+    const root = process.cwd();
+    const hits = [];
+    const walk = (dir) => {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (entry.name === "node_modules" || entry.name === ".next") continue;
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          walk(full);
+          continue;
+        }
+        if (!/\.(js|jsx)$/.test(entry.name)) continue;
+        const relative = path.relative(root, full);
+        if (relative === "app/api/stats/route.js") continue;
+        const source = fs.readFileSync(full, "utf8");
+        if (source.includes("/api/stats") || source.includes("enquiryCount")) hits.push(relative);
+      }
+    };
+    walk(path.join(root, "components"));
+    walk(path.join(root, "app"));
+    expect(hits.filter((file) => !file.startsWith("app/api/admin/"))).toEqual([]);
   });
 });

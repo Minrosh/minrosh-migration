@@ -3,6 +3,8 @@ import Link from "next/link";
 import siteData from "../data/site.json";
 import { SiteShell } from "../components/site-shell";
 
+export { metadata } from "../lib/not-found-metadata";
+
 export default function NotFound() {
   return (
     <SiteShell siteData={siteData} currentPath="/404">
