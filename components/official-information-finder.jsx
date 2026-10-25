@@ -37,13 +37,13 @@ export function OfficialInformationFinder() {
 
   return (
     <section
-      className="rounded-[2rem] border border-brand-plum/15 bg-white/80 p-6 shadow-sm sm:p-8"
+      className="rounded-[2rem] border border-brand-plum/20 bg-white p-6 shadow-[var(--shadow-lux-lg)] sm:p-8 md:p-10"
       aria-labelledby="information-finder-heading"
     >
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-plum/70">
         Official Information Finder
       </p>
-      <h2 id="information-finder-heading" className="mt-2 text-2xl font-bold text-brand-plum">
+      <h2 id="information-finder-heading" className="mt-2 text-2xl font-bold text-brand-plum [font-family:var(--font-display),Georgia,serif] md:text-3xl">
         Explore public information by topic
       </h2>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-brand-plum/80 sm:text-base">
@@ -55,7 +55,7 @@ export function OfficialInformationFinder() {
       </label>
       <select
         id="information-topic"
-        className="mt-2 w-full max-w-xl rounded-xl border border-brand-plum/20 bg-white px-4 py-3 text-brand-plum"
+        className="mt-3 w-full rounded-2xl border-2 border-brand-plum/25 bg-brand-cream/40 px-4 py-4 text-base text-brand-plum shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-rose/40"
         value={topicId}
         onChange={(e) => onSelectTopic(e.target.value)}
       >

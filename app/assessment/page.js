@@ -125,31 +125,31 @@ export default async function AssessmentPage() {
           </PremiumCTAGroup>
         </PremiumPageHero>
 
-        <section className="mt-6" aria-labelledby="finder-how-heading">
+        <section className="mt-12 md:mt-16" aria-labelledby="finder-how-heading">
           <PremiumSectionHeader
             id="finder-how-heading"
             eyebrow="How it works"
             title="Four steps to public information"
             lead="This tool returns deterministic topic links. It does not score confidence, rank visas, or apply migration law to your facts."
           />
-          <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {howItWorks.map((step) => (
-              <PremiumGlassCard key={step.number}>
+              <PremiumGlassCard key={step.number} className="flex h-full flex-col p-6 md:p-7">
                 <p className="text-xs font-semibold uppercase tracking-wide text-brand-plum/60">Step {step.number}</p>
-                <h3 className="mt-2 text-lg font-bold text-brand-plum">{step.title}</h3>
-                <p className="mt-2 text-sm text-brand-plum/75">{step.description}</p>
+                <h3 className="mt-3 text-xl font-bold text-brand-plum [font-family:var(--font-display),Georgia,serif]">{step.title}</h3>
+                <p className="mt-3 text-base leading-relaxed text-brand-plum/80">{step.description}</p>
               </PremiumGlassCard>
             ))}
           </div>
         </section>
 
-        <div className="mt-6">
+        <div className="mt-12 md:mt-16">
           <Suspense fallback={<FinderFallback />}>
             <OfficialInformationFinder />
           </Suspense>
         </div>
 
-        <p className="mt-8 text-sm text-brand-plum/70">
+        <p className="mb-4 mt-12 text-base leading-relaxed text-brand-plum/75">
           Prefer browsing by category?{" "}
           <Link href="/visa-services" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
             Information and Education Support

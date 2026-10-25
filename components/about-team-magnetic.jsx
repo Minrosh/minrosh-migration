@@ -47,17 +47,22 @@ function MagneticMemberCard({ member }) {
       onBlur={resetMagnet}
     >
       <motion.div
-        className="mb-4 h-16 w-16 overflow-hidden rounded-full ring-2 ring-brand-gold/25 transition-[box-shadow] duration-300 group-hover:ring-[color:var(--brand-gold)]/55 group-focus-visible:ring-[color:var(--brand-gold)]"
+        className="mb-4 flex h-16 w-16 items-center justify-center overflow-hidden rounded-full bg-brand-plum text-lg font-bold text-white ring-2 ring-brand-gold/25 transition-[box-shadow] duration-300 group-hover:ring-[color:var(--brand-gold)]/55 group-focus-visible:ring-[color:var(--brand-gold)]"
         whileHover={{ scale: 1.08 }}
         transition={{ type: "spring", stiffness: 260, damping: 18 }}
+        aria-hidden
       >
-        <PublicFileImg
-          src={member.image}
-          alt={`${member.name}: ${member.focus}`}
-          width={240}
-          height={240}
-          className="h-full w-full object-cover"
-        />
+        {member.image ? (
+          <PublicFileImg
+            src={member.image}
+            alt=""
+            width={240}
+            height={240}
+            className="h-full w-full object-cover"
+          />
+        ) : (
+          <span>{member.mark || "•"}</span>
+        )}
       </motion.div>
       <h3 className="text-lg font-bold leading-snug text-[var(--brand-navy)] [font-family:var(--font-display),Georgia,serif]">
         {member.name}

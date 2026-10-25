@@ -54,9 +54,9 @@ const timeline = [
 ];
 
 const team = [
-  { name: "Information desk", focus: "Organising public migration and education information", image: "/images/hero-brisbane-river-cbd-hd.jpg" },
-  { name: "Education support", focus: "Course enquiry and admissions administration support", image: "/images/hero-brisbane-river-cbd-hd.jpg" },
-  { name: "Enquirer information desk", focus: "Clear communication on general information questions", image: "/images/hero-brisbane-river-cbd-hd.jpg" },
+  { name: "Information desk", focus: "Organising public migration and education information", mark: "01" },
+  { name: "Education support", focus: "Course enquiry and admissions administration support", mark: "02" },
+  { name: "Enquirer information desk", focus: "Clear communication on general information questions", mark: "03" },
 ];
 
 export default function AboutPage() {
@@ -156,10 +156,10 @@ export default function AboutPage() {
           </PremiumGlassCard>
         ) : null}
 
-        <section className="mt-8 md:mt-10">
+        <section className="mt-12 md:mt-16">
           <PremiumSectionHeader
             eyebrow="Story timeline"
-            title="How your journey unfolds with our team"
+            title="How an information enquiry proceeds"
           />
           <div className="mt-6 space-y-4">
             {timeline.map((item, idx) => (
@@ -175,8 +175,8 @@ export default function AboutPage() {
                     </h3>
                     <p className="mt-1 text-sm text-brand-plum/70">{item.body}</p>
                     {timelineAmplifiers[idx]?.proof ? (
-                      <p className="mt-2 rounded-xl border border-brand-rose/20 bg-brand-rose/5 px-3 py-2 text-xs font-medium text-brand-plum/80">
-                        Social proof: {timelineAmplifiers[idx].proof}
+                      <p className="mt-3 text-sm leading-relaxed text-brand-plum/75">
+                        {timelineAmplifiers[idx].proof}
                       </p>
                     ) : null}
                   </div>
@@ -186,10 +186,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="mt-8 md:mt-10">
+        <section className="mt-12 md:mt-16">
           <PremiumSectionHeader
-            eyebrow="Meet the team"
-            title="The human faces behind your migration plan"
+            eyebrow="How we help"
+            title="How our team supports you"
           />
           <div className="mt-6">
             <AboutTeamMagnetic members={team} />
