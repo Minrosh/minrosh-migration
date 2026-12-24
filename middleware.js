@@ -77,7 +77,10 @@ export async function middleware(request) {
     const slug = decodeURIComponent(newsSlugMatch[1] || "").trim();
     if (slug) {
       try {
-        const check = new URL("/api/news/slug-exists", request.nextUrl.origin);
+        // Hit the local Node listener directly. Using the public origin here fails behind
+        // Cloudflare Tunnel (fetch loops/fails → soft 200 fallthrough).
+        const localOrigin = `http://127.0.0.1:${process.env.PORT || "3000"}`;
+        const check = new URL("/api/news/slug-exists", localOrigin);
         check.searchParams.set("slug", slug);
         const existsRes = await fetch(check, {
           method: "GET",
