@@ -1,6 +1,6 @@
-import { getNewsData } from "../../../lib/news-data";
-import { NEWS_PUBLIC_BASE } from "../../../lib/news-store";
-import { sitemapUrlForPath } from "../../../lib/public-indexable-routes";
+import { getNewsData } from "../../lib/news-data";
+import { NEWS_PUBLIC_BASE } from "../../lib/news-store";
+import { sitemapUrlForPath } from "../../lib/public-indexable-routes";
 
 export const revalidate = 300;
 
