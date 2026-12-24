@@ -70,6 +70,55 @@ export async function middleware(request) {
     return NextResponse.redirect(url, 301);
   }
 
+  // Unknown immigration-news articles: force a real HTTP 404. App Router notFound() on
+  // [slug] can still stream status 200 with a not-found body (soft 404 for crawlers).
+  const newsSlugMatch = pathname.match(/^\/immigration-news\/([^/]+)\/?$/);
+  if (newsSlugMatch) {
+    const slug = decodeURIComponent(newsSlugMatch[1] || "").trim();
+    if (slug) {
+      try {
+        const check = new URL("/api/news/slug-exists", request.nextUrl.origin);
+        check.searchParams.set("slug", slug);
+        const existsRes = await fetch(check, {
+          method: "GET",
+          cache: "no-store",
+          headers: { "x-minrosh-middleware": "news-slug-check" },
+        });
+        if (existsRes.status === 404) {
+          return new NextResponse(
+            `<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found | MinRosh Migration</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body>
+    <main>
+      <h1>Page not found</h1>
+      <p>This immigration news article is not available.</p>
+      <p><a href="/immigration-news">Browse immigration news</a> · <a href="/">Home</a></p>
+    </main>
+  </body>
+</html>`,
+            {
+              status: 404,
+              headers: {
+                "Content-Type": "text/html; charset=utf-8",
+                "Cache-Control": "private, no-cache, max-age=0, must-revalidate",
+                "CDN-Cache-Control": "no-store",
+                "X-Robots-Tag": "noindex, nofollow",
+              },
+            },
+          );
+        }
+      } catch {
+        // If the check fails, fall through to the App Router page (which still calls notFound()).
+      }
+    }
+  }
+
   const nonce = newCspNonce();
   const requestId = getOrCreateRequestId(request);
   const requestHeaders = new Headers(request.headers);
