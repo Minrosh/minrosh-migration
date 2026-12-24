@@ -19,11 +19,10 @@ const pageData = seoPages.servicePages.bookConsultation;
 const SESSION_PATH = "/book-information-session";
 
 export const metadata = buildMetadata({
-  title: "Book Information Session | General Information & Education Enquiry",
-  description:
-    "Book a general information or education-course enquiry session. MinRosh does not provide immigration assistance, eligibility assessments, or visa application preparation.",
+  title: pageData.metaTitle,
+  description: pageData.metaDescription,
   path: SESSION_PATH,
-  keywords: [
+  keywords: pageData.keywords || [
     "general information enquiry",
     "education course enquiry",
     "MinRosh information session",
