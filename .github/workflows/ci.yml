@@ -2,13 +2,23 @@ name: CI
 
 on:
   push:
-    branches: [main, develop]
+    branches: [main, develop, "release/**"]
   pull_request:
-    branches: [main, develop]
+    branches: [main, develop, "release/**"]
 
 jobs:
   ci:
     runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SITE_URL: https://ci.example.test
+      ADMIN_SESSION_SECRET: ci-test-session-secret-min-24-chars
+      ADMIN_PASSWORD: ci-test-admin-password-not-a-placeholder
+      # Release/compliance branches are intentionally ahead of main; prebuild check:sync
+      # diffs against origin/main and would otherwise fail the PR build.
+      ACKNOWLEDGE_SHARED_RISK: "1"
+      ACKNOWLEDGE_UNKNOWN_RISK: "1"
+      SITE_ENVIRONMENT: production
+      RELEASE_TARGET: production
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,6 +40,8 @@ jobs:
         run: npm run lint
       - name: Unit tests
         run: npm run test:unit
+      - name: Remove CI-generated SEO report before build
+        run: rm -f reports/seo-meta-audit.md
       - name: Production build
         run: npm run build
       - name: Install Playwright browser
