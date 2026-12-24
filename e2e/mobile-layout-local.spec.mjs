@@ -4,14 +4,14 @@ import { test, expect } from "@playwright/test";
 const PATHS = [
   "/",
   "/student-visa-australia",
-  "/education-consultation",
+  "/education-course-enquiry",
   "/destinations/australia",
   "/destinations/australia/student",
   "/destinations/canada",
   "/destinations/united-kingdom",
   "/destinations/new-zealand",
   "/tools",
-  "/assessment",
+  "/information-finder",
   "/contact",
 ];
 
@@ -97,7 +97,7 @@ for (const width of WIDTHS) {
           `sticky header may be covering first main section (${JSON.stringify(headerBlocksMain)}) @ ${width}px ${path}`,
         ).toBeTruthy();
 
-        if (path === "/contact" || path === "/assessment") {
+        if (path === "/contact" || path === "/information-finder") {
           const submit = page.locator('form button[type="submit"], form input[type="submit"]').first();
           if ((await submit.count()) > 0) {
             await submit.scrollIntoViewIfNeeded();

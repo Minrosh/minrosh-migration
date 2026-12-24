@@ -403,7 +403,7 @@ export function ContentPage({
               >
                 General Information Enquiry
               </Link>
-              <Link href="/assessment" className="btn btn-ghost min-h-[48px] touch-manipulation">
+              <Link href="/information-finder" className="btn btn-ghost min-h-[48px] touch-manipulation">
                 Official Information Finder
               </Link>
             </div>

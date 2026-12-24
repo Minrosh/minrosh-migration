@@ -24,7 +24,7 @@ export const metadata = buildMetadata({
 
 const toolCards = [
   {
-    href: "/assessment",
+    href: "/information-finder",
     title: "Official Information Finder",
     body: "Choose a broad topic to find general information and official source links.",
     cta: "Open Information Finder",
@@ -67,12 +67,12 @@ const toolCards = [
   },
   {
     href: "/contact",
-    title: "General information enquiry",
+    title: "Book an information session",
     body: "Ask a general information question or request education-course support. MinRosh does not provide immigration assistance.",
     cta: "Contact us",
   },
   {
-    href: "/education-consultation",
+    href: "/education-course-enquiry",
     title: "Education Course Enquiry",
     body: "Request general information about education providers and courses, and where available, admissions administrative support.",
     cta: "Education Course Enquiry",

@@ -112,7 +112,7 @@ export function PopularRoutesHub({ routes }) {
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link
-            href="/assessment"
+            href="/information-finder"
             className="btn btn-primary inline-flex min-h-[48px] items-center justify-center rounded-full px-8 transition-transform hover:-translate-y-0.5"
           >
             Official Information Finder

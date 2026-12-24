@@ -4,7 +4,7 @@
 Strengthen crawl paths and conversion journeys without removing any existing links.
 
 ## Core Flow
-- Immigration news articles -> service pages -> `/assessment` / `/book-consultation`
+- Immigration news articles -> service pages -> `/information-finder` / `/book-consultation`
 - Updates hub guides -> related service pages -> conversion pages
 - Service pages -> official sources + related service pages + conversion pages
 
@@ -12,7 +12,7 @@ Strengthen crawl paths and conversion journeys without removing any existing lin
 - Marketing pages share the same accent and display-serif rhythm as the homepage via `.marketing-visual-ref` in `app/globals.css` (wrappers on About, Contact, Book consultation, Immigration news article).
 - `app/immigration-news/[slug]/page.js`
   - Added "Next pages for practical action" links to:
-    - `/assessment`
+    - `/information-finder`
     - `/book-consultation`
     - `/skilled-migration`
     - `/partner-visa-australia`
@@ -21,7 +21,7 @@ Strengthen crawl paths and conversion journeys without removing any existing lin
 ## Recommended next links
 - From each guide page:
   - Add one contextual link to the most relevant service page.
-  - Add one conversion CTA to `/assessment` or `/book-consultation`.
+  - Add one conversion CTA to `/information-finder` or `/book-consultation`.
 - From each service page:
   - Keep links to official Home Affairs sources.
   - Link to 2-3 related internal service/guide pages.

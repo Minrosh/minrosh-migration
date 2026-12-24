@@ -75,11 +75,11 @@ export default function StudentCountryCostPlannerPage() {
           <h2>Next steps</h2>
           <p className="max-w-2xl text-brand-plum/80">
             Continue with the{" "}
-            <Link href="/assessment" className="font-semibold text-brand-rose underline underline-offset-4">
+            <Link href="/information-finder" className="font-semibold text-brand-rose underline underline-offset-4">
               Official Information Finder
             </Link>
             ,{" "}
-            <Link href="/education-consultation" className="font-semibold text-brand-rose underline underline-offset-4">
+            <Link href="/education-course-enquiry" className="font-semibold text-brand-rose underline underline-offset-4">
               Education Course Enquiry
             </Link>
             , or{" "}

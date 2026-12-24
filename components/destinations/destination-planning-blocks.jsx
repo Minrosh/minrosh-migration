@@ -37,9 +37,9 @@ export function DestinationPlanningBlocks({ destinationName, blocks = [] }) {
 
       <div className="mt-10 flex min-w-0 flex-col gap-3 sm:flex-row sm:flex-wrap">
         <TrackedLink
-          href="/assessment"
+          href="/information-finder"
           eventName="country_page_cta_clicked"
-          eventParams={{ cta_id: "destination_pathway_check", cta_location: "destination_planning", destination: "/assessment" }}
+          eventParams={{ cta_id: "destination_pathway_check", cta_location: "destination_planning", destination: "/information-finder" }}
           className="btn btn-primary inline-flex min-h-[48px] items-center justify-center rounded-full px-6"
         >
           Official Information Finder

@@ -39,7 +39,7 @@ const TILES = [
   {
     title: "Education Course Enquiry",
     body: "Course and admissions administrative support where offered. Separate from personalised visa advice.",
-    href: "/education-consultation",
+    href: "/education-course-enquiry",
     cta: "Education course enquiry",
     tone: "cream",
   },

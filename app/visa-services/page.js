@@ -49,8 +49,8 @@ export default function VisaServicesPage() {
         sections={sections}
         currentPath="/visa-services"
         related={[
-          { href: "/assessment", title: "Official Information Finder" },
-          { href: "/education-consultation", title: "Education course enquiry" },
+          { href: "/information-finder", title: "Official Information Finder" },
+          { href: "/education-course-enquiry", title: "Education course enquiry" },
           { href: "/faq", title: "FAQ" },
           { href: "/book-information-session", title: "Book information discussion" },
         ]}

@@ -39,7 +39,7 @@ export const metadata = buildMetadata({
   title: "Education Course Enquiry & Admissions Support | MinRosh",
   description:
     "Enquire about education courses and admissions administration support with MinRosh. Separate from immigration assistance or visa application help.",
-  path: "/education-consultation",
+  path: "/education-course-enquiry",
   keywords: [
     "Education course enquiry Australia",
     "admissions support",
@@ -50,11 +50,11 @@ export const metadata = buildMetadata({
 export default function EducationConsultationPage() {
   const compliance = getComplianceConfig(siteData);
   return (
-    <SiteShell siteData={siteData} currentPath="/education-consultation">
+    <SiteShell siteData={siteData} currentPath="/education-course-enquiry">
       <StructuredData
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Education Course Enquiry", path: "/education-consultation" },
+          { name: "Education Course Enquiry", path: "/education-course-enquiry" },
         ])}
       />
       <ContentPage
@@ -65,9 +65,9 @@ export default function EducationConsultationPage() {
         complianceFooter={compliance.categoryPageFooter}
         breadcrumbs={[
           { href: "/", label: "Home" },
-          { href: "/education-consultation", label: "Education Course Enquiry" },
+          { href: "/education-course-enquiry", label: "Education Course Enquiry" },
         ]}
-        currentPath="/education-consultation"
+        currentPath="/education-course-enquiry"
         sections={[
           {
             title: "What this service covers",
@@ -134,7 +134,7 @@ export default function EducationConsultationPage() {
         }
         related={[
           { href: "/student-visa-australia", title: "Student visa category information" },
-          { href: "/assessment", title: "Official Information Finder" },
+          { href: "/information-finder", title: "Official Information Finder" },
           { href: "/contact", title: "Contact MinRosh" },
         ]}
       />

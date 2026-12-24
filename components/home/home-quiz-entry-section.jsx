@@ -25,12 +25,12 @@ export function HomeQuizEntrySection() {
           <p className="text-sm font-medium text-brand-plum/75">
             <TrackedLink
               id="home-quiz-entry-primary"
-              href="/assessment"
+              href="/information-finder"
               eventName="cta_click"
               eventParams={{
                 cta_id: "home_information_finder",
                 cta_location: "home_quiz_entry",
-                destination: "/assessment",
+                destination: "/information-finder",
               }}
               className="inline-flex min-h-[44px] items-center font-bold text-brand-rose underline decoration-2 underline-offset-4 hover:text-brand-plum"
             >

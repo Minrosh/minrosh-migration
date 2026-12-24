@@ -19,7 +19,7 @@ Safety script: `npm run check:sync` → `scripts/check-public-admin-sync.mjs`
 
 | URL prefix | Owner |
 |------------|--------|
-| `/`, `/contact`, `/destinations`, `/immigration-news`, `/assessment`, `/tools`, guides | Public |
+| `/`, `/contact`, `/destinations`, `/immigration-news`, `/information-finder`, `/tools`, guides | Public |
 | `/admin`, `/admin/*` | Admin |
 | `/api/admin/*` | Admin |
 | `/api/contact`, `/api/quiz-results`, most other `/api/*` | Public or shared |
@@ -68,7 +68,7 @@ npm run dev   # http://localhost:3100
 
 - `/` — homepage
 - `/contact` — contact form
-- `/assessment` — Smart Navigator
+- `/information-finder` — Smart Navigator
 - `/destinations/australia` — country page
 - `/skilled-migration` — service page
 - Mobile menu

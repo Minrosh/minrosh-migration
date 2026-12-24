@@ -95,7 +95,7 @@
     "/api/webhooks/facebook-comments",
     "/api/webhooks/google-form",
     "/api/webhooks/whatsapp",
-    "/assessment",
+    "/information-finder",
     "/australia-visa-document-checklist-guide",
     "/australia-visa-fees-and-costs-guide",
     "/australia-visa-processing-times-guide",
@@ -108,7 +108,7 @@
     "/destinations/[slug]",
     "/destinations/[slug]/[section]",
     "/disclaimer",
-    "/education-consultation",
+    "/education-course-enquiry",
     "/employer-sponsored-visas",
     "/faq",
     "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
@@ -132,7 +132,7 @@
     "/tools",
     "/updates",
     "/upload/[token]",
-    "/visa-refusal-help-australia-and-aat-migration-appeal-guide",
+    "/visa-refusal-help-australia-art-review-guide",
     "/visitor-visas"
   ]
 }

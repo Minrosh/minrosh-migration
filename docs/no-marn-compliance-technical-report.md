@@ -108,7 +108,7 @@ Previous private staging PM2 process (`minrosh-staging` before isolation) had pr
 | Surface | Action |
 | --- | --- |
 | `components/smart-navigator.js` + `lib/navigator.js` | Not mounted publicly; disabled banner; replaced by Official Information Finder |
-| `app/assessment` | Hosts Official Information Finder (route preserved for SEO continuity) |
+| `app/information-finder` | Hosts Official Information Finder (route preserved for SEO continuity) |
 | `/api/ai-funnel` | Disabled (410) unless flag enabled |
 | `/api/quiz-results` | Disabled (410) unless flag enabled |
 | `/api/chat` | Disabled (410) unless flag enabled |

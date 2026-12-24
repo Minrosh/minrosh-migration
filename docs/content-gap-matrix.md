@@ -25,4 +25,4 @@ This matrix maps current route coverage to content depth and conversion utility 
   - Practical sequencing block
   - Risk and document readiness block
   - At least one section FAQ entry where absent
-  - Related links into conversion pages (`/contact`, `/book-consultation`, `/assessment`)
+  - Related links into conversion pages (`/contact`, `/book-consultation`, `/information-finder`)

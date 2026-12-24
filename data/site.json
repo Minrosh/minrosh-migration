@@ -59,7 +59,7 @@
     ],
     "vision": null,
     "mission": null,
-    "slogan": "Unlock New Horizons for better tomorrow."
+    "slogan": "Unlock New Horizons for a better tomorrow."
   },
   "countries": {
     "australia": {
@@ -126,7 +126,7 @@
     },
     {
       "title": "Education Course Support",
-      "href": "/education-consultation",
+      "href": "/education-course-enquiry",
       "summary": "General information about courses and education providers, plus admissions-related administrative support where offered. This does not include advice about which visa to apply for, visa eligibility, or preparation of a visa application.",
       "highlights": [
         "Course and provider information",

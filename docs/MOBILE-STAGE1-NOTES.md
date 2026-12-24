@@ -15,7 +15,7 @@ Manual verification targets (public marketing shell). Use device toolbar or resp
 
 ## Priority URLs
 
-`/`, `/student-visa-australia`, `/education-consultation`, `/destinations/australia`, `/destinations/australia/student`, `/destinations/canada`, `/destinations/united-kingdom`, `/destinations/new-zealand`, `/tools`, `/tools/student-country-cost-planner`, `/tools/pr-pathway-explorer`, `/assessment`, `/contact`
+`/`, `/student-visa-australia`, `/education-course-enquiry`, `/destinations/australia`, `/destinations/australia/student`, `/destinations/canada`, `/destinations/united-kingdom`, `/destinations/new-zealand`, `/tools`, `/tools/student-country-cost-planner`, `/tools/pr-pathway-explorer`, `/information-finder`, `/contact`
 
 ## Automated screenshots
 

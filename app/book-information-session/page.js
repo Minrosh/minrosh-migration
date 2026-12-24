@@ -76,9 +76,9 @@ export default function BookInformationSessionPage() {
           <p className="text-sm text-brand-plum/70">
             Prefer to explore official topics first?{" "}
             <TrackedLink
-              href="/assessment"
+              href="/information-finder"
               eventName="cta_click"
-              eventParams={{ cta_id: "book_secondary_information_finder", cta_location: "book_hero", destination: "/assessment" }}
+              eventParams={{ cta_id: "book_secondary_information_finder", cta_location: "book_hero", destination: "/information-finder" }}
               aria-label="Go to Official Information Finder"
               className="font-semibold text-brand-rose underline decoration-brand-rose/40 underline-offset-4"
             >
@@ -108,7 +108,7 @@ export default function BookInformationSessionPage() {
           <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-brand-plum/80">
             Pricing note: an optional “first 15 minutes free” introductory offer may appear on the form. Any Stripe
             checkout is only for a paid information/education discussion after that window — never for immigration
-            assistance. Confirm the amount before paying; MinRosh does not invent fees or claim regulated agent rates.
+            assistance. Confirm the amount shown before paying.
           </p>
         </section>
 

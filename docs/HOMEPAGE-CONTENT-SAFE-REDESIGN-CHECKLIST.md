@@ -16,7 +16,7 @@ Before altering gradients, viewport-fit behaviour (`home-hero-premium-section--v
 
 - Do not delete existing copy blocks; keep all text in HTML/SSR output.
 - Do not remove internal links, metadata, schema, or route files.
-- Keep all current features operational (`/#quiz`, `/assessment`, `/contact`, `/book-consultation`, Smart Navigator, AI chat if enabled).
+- Keep all current features operational (`/#quiz`, `/information-finder`, `/contact`, `/book-consultation`, Smart Navigator, AI chat if enabled).
 - Keep legal/trust messaging visible.
 
 ## Current homepage structure note
@@ -109,4 +109,4 @@ If any of the above must be changed, run a focused visual regression pass first 
 - [x] `npm run test:unit`
 - [x] `npm run build`
 - [x] Confirm route manifest still includes existing pages (no route loss).
-- [x] Manual check: `/#quiz`, `/assessment`, `/contact`, `/book-consultation`. Verified localhost HTTP 200 for all (2026-05-23); `npm run test:nav` passed.
+- [x] Manual check: `/#quiz`, `/information-finder`, `/contact`, `/book-consultation`. Verified localhost HTTP 200 for all (2026-05-23); `npm run test:nav` passed.

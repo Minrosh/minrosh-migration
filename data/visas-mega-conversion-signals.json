@@ -18,18 +18,18 @@
   ],
   "intentShortcuts": [
     {
-      "id": "fast-check",
-      "label": "I need a quick route check",
-      "href": "/assessment"
+      "id": "browse-topics",
+      "label": "Browse visa topics",
+      "href": "/popular-routes"
     },
     {
       "id": "complex-case",
-      "label": "I have a refusal/complex case",
-      "href": "/visa-refusal-help-australia-and-aat-migration-appeal-guide"
+      "label": "Refusal & ART review guide",
+      "href": "/visa-refusal-help-australia-art-review-guide"
     },
     {
       "id": "ready-book",
-      "label": "I am ready to book strategy",
+      "label": "Book an information session",
       "href": "/book-information-session"
     }
   ]

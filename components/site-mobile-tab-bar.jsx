@@ -12,16 +12,16 @@ const TABS = [
     isActive: (p) => p === "/",
   },
   {
-    href: "/assessment",
+    href: "/information-finder",
     label: "Info",
     aria: "Official Information Finder",
-    isActive: (p) => p === "/assessment" || p.startsWith("/assessment/"),
+    isActive: (p) => p === "/information-finder" || p.startsWith("/information-finder/"),
   },
   {
-    href: "/education-consultation",
+    href: "/education-course-enquiry",
     label: "Study",
     aria: "Education course enquiry",
-    isActive: (p) => p === "/education-consultation" || p.startsWith("/education-consultation/"),
+    isActive: (p) => p === "/education-course-enquiry" || p.startsWith("/education-course-enquiry/"),
   },
   {
     href: "/contact",

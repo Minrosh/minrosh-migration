@@ -23,7 +23,7 @@
 | `data/site.json` hero/about/stats/services | Registered guidance, personalised strategies, lodgement prep | critical | Replace | Approved positioning + permitted service cards |
 | `components/home-services-pathways.jsx` | “Registered migration guidance…” | critical | Reword | General information / education support |
 | `components/smart-navigator.js` + `lib/navigator.js` | Personalised Visa Decision Engine, confidence scores, pathway recommendation | critical | Disable public engine | Official Information Finder (topic → official links) |
-| `app/assessment/page.js` | Free Assessment / eligibility framing hosting navigator | high | Reposition | Official Information Finder host |
+| `app/information-finder/page.js` | Free Assessment / eligibility framing hosting navigator | high | Reposition | Official Information Finder host |
 | `app/api/ai-funnel/route.js` + nurture AI | Personalised pathway analysis emails | high | Disable / neuter | No pathway result emails; restricted enquiry outcome |
 | `lib/nurture-sequences-ai.js` | “Personalised Migration Pathway Analysis” | high | Reword/disable | General information follow-up only |
 | `components/ai-concierge.js` + `app/api/chat/route.js` | Generative visa next-steps; can drift into assistance | high | Hard refusal boundary | Public-info + official links only; standard refusal |
@@ -37,7 +37,7 @@
 | `lib/quiz.js` + `app/api/quiz-results/route.js` | Points/eligibility scoring + email | high | Disable public scoring | Feature-flag off; no personalised result email |
 | `app/tools/page.js` | Markets eligibility assessment / points wizard | high | Reword | Information tools / official-source finder |
 | `data/crm-quotes.seed.json` | Case management until lodgement / application prep | high | Reword seeds | Education admissions / information support only |
-| `app/education-consultation/page.js` | Education Consultation (may blur into visa strategy) | high | Rename + scope | Education Course Enquiry & Admissions Support |
+| `app/education-course-enquiry/page.js` | Education Consultation (may blur into visa strategy) | high | Rename + scope | Education Course Enquiry & Admissions Support |
 | `components/home/home-hero-premium.jsx` | Pathway check CTA; “Honest advice” | high | Reword CTAs/copy | Explore General Information / Education Course Enquiry |
 | `components/home/home-quiz-entry-section.jsx` | Assessment funnel | high | Reword or point to Information Finder | Topic navigation, not eligibility |
 | Footer notice (`site-footer.jsx`) | Weak “personal circumstances…consultation” | medium | Replace | Full Important notice + referral links |

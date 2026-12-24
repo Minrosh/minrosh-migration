@@ -100,7 +100,7 @@ export function SkilledCostTimelineCalculator() {
           <p className="text-lg font-black text-brand-plum">{estimate.timelineMonths} months</p>
         </div>
         <p className="mt-2 text-xs text-brand-plum/60">
-          Estimate includes visa, testing/assessment toggles, and preparation support assumptions.
+          Estimate includes visa, testing/information-finder toggles, and preparation support assumptions.
         </p>
       </div>
 

@@ -86,8 +86,8 @@ export default function FAQPage() {
         faq={faqItems}
         related={[
           { href: "/australian-visas-official-sources", title: "Australian visas official sources hub" },
-          { href: "/assessment", title: "Official Information Finder" },
-          { href: "/education-consultation", title: "Education Course Enquiry" },
+          { href: "/information-finder", title: "Official Information Finder" },
+          { href: "/education-course-enquiry", title: "Education Course Enquiry" },
           { href: "/contact", title: "Contact MinRosh" },
         ]}
       />

@@ -12,7 +12,7 @@ const pagesThatDelegateFaqSchema = [
   "app/employer-sponsored-visas/page.js",
   "app/visitor-visas/page.js",
   "app/migration-sri-lanka-to-australia/page.js",
-  "app/education-consultation/page.js",
+  "app/education-course-enquiry/page.js",
   "app/destinations/[slug]/[section]/page.js",
   "app/faq/page.js",
   "app/australian-visas-official-sources/page.js",
@@ -25,7 +25,7 @@ const pagesThatDelegateFaqSchema = [
   "app/australia-visa-processing-times-guide/page.js",
   "app/australia-visa-document-checklist-guide/page.js",
   "app/australia-vs-canada-migration-guide/page.js",
-  "app/visa-refusal-help-australia-and-aat-migration-appeal-guide/page.js",
+  "app/visa-refusal-help-australia-art-review-guide/page.js",
   "app/immigration-lawyer-australia-vs-registered-migration-agent-guide/page.js",
 ];
 

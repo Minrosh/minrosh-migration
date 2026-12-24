@@ -102,10 +102,10 @@ export default function AboutPage() {
             ))}
           </ul>
           <PremiumCTAGroup>
-            <TrackedLink href="/assessment" className={CONVERSION_PREMIUM_PRIMARY_CTA_CLASS}>
+            <TrackedLink href="/information-finder" className={CONVERSION_PREMIUM_PRIMARY_CTA_CLASS}>
               Explore general information
             </TrackedLink>
-            <TrackedLink href="/education-consultation" className="btn btn-ghost min-h-[48px] rounded-full px-5">
+            <TrackedLink href="/education-course-enquiry" className="btn btn-ghost min-h-[48px] rounded-full px-5">
               Education course enquiry
             </TrackedLink>
           </PremiumCTAGroup>

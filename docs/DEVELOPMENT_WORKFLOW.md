@@ -21,7 +21,7 @@ Full map: `docs/ADMIN_PUBLIC_SEPARATION.md`
 
 ## Asking Cursor to edit **public only**
 
-> Edit only the public website zone. Do not change `app/admin/`, `lib/admin/`, or `middleware.js` unless required. Do not change homepage hero baseline. Test `/`, `/contact`, `/assessment`.
+> Edit only the public website zone. Do not change `app/admin/`, `lib/admin/`, or `middleware.js` unless required. Do not change homepage hero baseline. Test `/`, `/contact`, `/information-finder`.
 
 ## Asking Cursor to edit **admin only**
 
@@ -53,7 +53,7 @@ Current scan paths: `app/`, `components/`, `features/`. Do not add broad globs l
 
 If `check:sync` fails on **shared** changes:
 
-1. Test public routes (/, /contact, /assessment)
+1. Test public routes (/, /contact, /information-finder)
 2. Test admin (/admin/login, /admin, /api/admin/health)
 3. Then: `npm run check:sync -- --acknowledge-shared-risk`
 

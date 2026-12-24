@@ -24,9 +24,9 @@ These paths are listed in [`lib/public-indexable-routes.js`](../lib/public-index
 - `/employer-sponsored-visas`
 - `/visitor-visas`
 - `/book-consultation`
-- `/assessment`
+- `/information-finder`
 - `/contact`
-- `/education-consultation`
+- `/education-course-enquiry`
 - `/about`
 - `/faq`
 - `/updates`

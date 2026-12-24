@@ -219,30 +219,31 @@
 .portal-shell--premium-home .home-hero-premium__fog-gradient {
   height: 100%;
   width: 100%;
-  --hero-fog-fade-end: 72%;
-  /* Slightly stronger left wash so hero copy keeps contrast over the river photo. */
+  --hero-fog-fade-end: 78%;
+  /* Wider/stronger left wash so compliance copy stays readable over dark river/bridge. */
   background: linear-gradient(
     to right,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.94) 16%,
-    rgba(255, 255, 255, 0.55) 42%,
+    rgba(255, 255, 255, 0.98) 12%,
+    rgba(255, 255, 255, 0.88) 28%,
+    rgba(255, 255, 255, 0.58) 48%,
     rgba(255, 255, 255, 0) var(--hero-fog-fade-end)
   );
   /* Mask clips composited output so blur fades with the wash (no hard card edge). */
   -webkit-mask-image: linear-gradient(
     to right,
     #000 0%,
-    #000 12%,
-    rgba(0, 0, 0, 0.92) 28%,
-    rgba(0, 0, 0, 0.45) 44%,
+    #000 18%,
+    rgba(0, 0, 0, 0.95) 34%,
+    rgba(0, 0, 0, 0.5) 52%,
     transparent var(--hero-fog-fade-end)
   );
   mask-image: linear-gradient(
     to right,
     #000 0%,
-    #000 12%,
-    rgba(0, 0, 0, 0.92) 28%,
-    rgba(0, 0, 0, 0.45) 44%,
+    #000 18%,
+    rgba(0, 0, 0, 0.95) 34%,
+    rgba(0, 0, 0, 0.5) 52%,
     transparent var(--hero-fog-fade-end)
   );
   -webkit-mask-repeat: no-repeat;

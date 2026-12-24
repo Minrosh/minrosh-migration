@@ -7,7 +7,7 @@ const clusters = {
     links: [
       { href: "/skilled-migration", label: "Skilled Migration Overview" },
       { href: "/skilled-migration-australia-points-guide", label: "Points Test Guide" },
-      { href: "/assessment", label: "Official Information Finder" },
+      { href: "/information-finder", label: "Official Information Finder" },
     ]
   },
   partner: {
@@ -26,7 +26,7 @@ const clusters = {
     links: [
       { href: "/student-visa-australia", label: "Student Visa Overview" },
       { href: "/student-visa-australia-requirements", label: "Visa Requirements" },
-      { href: "/education-consultation", label: "Education course enquiry" },
+      { href: "/education-course-enquiry", label: "Education course enquiry" },
     ]
   }
 };

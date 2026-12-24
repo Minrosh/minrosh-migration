@@ -83,7 +83,7 @@ export function AustralianVisasHubLead() {
           <Link href="/book-information-session" className={`${CONVERSION_PREMIUM_PRIMARY_CTA_CLASS} w-full justify-center sm:w-auto`}>
             Book information session
           </Link>
-          <Link href="/assessment" className="btn btn-ghost inline-flex min-h-[48px] items-center justify-center rounded-full px-5">
+          <Link href="/information-finder" className="btn btn-ghost inline-flex min-h-[48px] items-center justify-center rounded-full px-5">
             Official Information Finder
           </Link>
         </PremiumCTAGroup>

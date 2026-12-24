@@ -3,6 +3,7 @@ import {
   AUSTRALIA_SECTION_REDIRECTS,
   buildIaRedirectEntries,
   destinationSectionCanonicalHref,
+  IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS,
   STATIC_IA_REDIRECTS,
 } from "../lib/ia-redirects.js";
 
@@ -13,13 +14,20 @@ describe("IA consolidation redirects", () => {
         { source: "/visa-services", destination: "/popular-routes" },
         { source: "/global-pathways", destination: "/destinations/australia" },
         { source: "/meet-the-team", destination: "/about" },
+        { source: "/immigration-news", destination: "/updates" },
+        { source: "/assessment", destination: "/information-finder" },
+        { source: "/education-consultation", destination: "/education-course-enquiry" },
+        {
+          source: "/visa-refusal-help-australia-and-aat-migration-appeal-guide",
+          destination: "/visa-refusal-help-australia-art-review-guide",
+        },
       ])
     );
   });
 
   it("maps Australia sections onto national hubs", () => {
     expect(AUSTRALIA_SECTION_REDIRECTS.skilled).toBe("/skilled-migration");
-    expect(AUSTRALIA_SECTION_REDIRECTS.education).toBe("/education-consultation");
+    expect(AUSTRALIA_SECTION_REDIRECTS.education).toBe("/education-course-enquiry");
     expect(destinationSectionCanonicalHref("australia", "partner")).toBe("/partner-visa-australia");
   });
 
@@ -47,9 +55,17 @@ describe("IA consolidation redirects", () => {
           source: "/meet-the-team",
           destination: "/about",
         }),
+        expect.objectContaining({
+          source: "/assessment",
+          destination: "/information-finder",
+        }),
+        expect.objectContaining({
+          source: `/immigration-news/${IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS[0]}`,
+          destination: `/updates#${IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS[0]}`,
+        }),
       ])
     );
-    // 3 static + 8 AU + 3 countries × 8 sections = 35
-    expect(entries.length).toBe(3 + 8 + 24);
+    // 7 static + 8 AU + 3 countries × 8 sections + 7 news = 46
+    expect(entries.length).toBe(7 + 8 + 24 + IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS.length);
   });
 });

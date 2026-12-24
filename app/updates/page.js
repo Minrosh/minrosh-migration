@@ -84,20 +84,6 @@ export default function UpdatesPage() {
           </section>
         ) : null}
 
-        <section className="content-section bento-hover immigration-news-cta-strip">
-          <h2>Immigration newsroom</h2>
-          <p>
-            Open the full list of MinRosh notes on policy changes — each item has its own page with context and a
-            button to the official announcement.
-          </p>
-          <p>
-            <Link href="/immigration-news" className="content-links__item immigration-news-cta-strip__link">
-              <strong>Browse all immigration news</strong>
-              <span>Open news hub</span>
-            </Link>
-          </p>
-        </section>
-
         <section className="content-section bento-hover">
           <h2>Featured planning guides</h2>
           <p>

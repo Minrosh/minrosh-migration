@@ -108,7 +108,7 @@ if (hasPublic || hasShared) {
   console.log("    - npm run build");
   console.log("    - test /");
   console.log("    - test /contact");
-  console.log("    - test /assessment");
+  console.log("    - test /information-finder");
   console.log("    - test one service page (e.g. /skilled-migration)");
   console.log("    - test one country page (e.g. /destinations/australia)");
 }

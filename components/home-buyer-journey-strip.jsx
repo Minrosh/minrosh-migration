@@ -93,12 +93,12 @@ export function HomeBuyerJourneyStrip() {
           <p className="mt-8 text-center text-sm font-medium text-brand-plum/75">
             <TrackedLink
               id="journey-cta-information-finder"
-              href="/assessment"
+              href="/information-finder"
               eventName="cta_click"
               eventParams={{
                 cta_id: "journey_information_finder",
                 cta_location: "home_journey_strip",
-                destination: "/assessment",
+                destination: "/information-finder",
               }}
               className="inline-flex min-h-[44px] items-center font-bold text-brand-rose underline decoration-2 underline-offset-4"
             >

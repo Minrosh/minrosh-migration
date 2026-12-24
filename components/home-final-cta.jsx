@@ -21,12 +21,12 @@ export function HomeFinalCta() {
         <div className="mx-auto mt-8 flex w-full max-w-lg flex-col items-center gap-4">
           <TrackedLink
             id="footer-cta-questionnaire"
-            href="/assessment"
+            href="/information-finder"
             eventName="cta_click"
             eventParams={{
               cta_id: "footer_information_finder",
               cta_location: "home_footer",
-              destination: "/assessment",
+              destination: "/information-finder",
             }}
             className="btn flex min-h-[48px] w-full touch-manipulation items-center justify-center bg-white px-8 py-4 text-base font-black text-brand-plum shadow-xl transition-all hover:-translate-y-0.5 active:scale-[0.98] sm:w-auto"
           >
@@ -34,12 +34,12 @@ export function HomeFinalCta() {
           </TrackedLink>
           <TrackedLink
             id="footer-cta-consultation"
-            href="/education-consultation"
+            href="/education-course-enquiry"
             eventName="cta_click"
             eventParams={{
               cta_id: "footer_education_enquiry",
               cta_location: "home_footer",
-              destination: "/education-consultation",
+              destination: "/education-course-enquiry",
             }}
             className="inline-flex min-h-[44px] items-center text-sm font-bold text-white underline decoration-white/50 underline-offset-4"
           >

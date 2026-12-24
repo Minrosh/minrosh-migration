@@ -160,15 +160,15 @@ export function HomeHeroPremium({ whatsappHref }) {
             <div className="home-hero-premium__upper flex min-h-0 flex-col pb-3 lg:pb-0">
               <div className="home-hero-premium__glass-wrap hero__content home-hero-premium__content-card min-w-0">
                 <div className="hero__glass home-hero-premium__glass-inner relative px-0 py-6 sm:py-8 lg:px-0 lg:py-9">
-                  <p className="home-hero-premium__badge relative z-10 mb-4 inline-flex max-w-[34rem] flex-wrap items-center gap-2 rounded-full border border-white/45 bg-white/60 px-3.5 py-2.5 text-sm font-semibold shadow-sm sm:mb-7 sm:max-w-[36rem] sm:px-4 sm:py-3 sm:text-[0.9375rem] backdrop-blur-[20px]">
+                  <p className="home-hero-premium__badge relative z-10 mb-4 inline-flex max-w-full flex-nowrap items-center gap-2 rounded-full border border-white/45 bg-white/60 px-3 py-2 text-left text-[0.6875rem] font-semibold leading-none shadow-sm sm:mb-7 sm:max-w-[36rem] sm:gap-2.5 sm:px-4 sm:py-3 sm:text-[0.9375rem] backdrop-blur-[20px]">
                     <span
-                      className="flex shrink-0 items-center justify-center rounded-full p-1.5"
+                      className="flex shrink-0 items-center justify-center rounded-full p-1 sm:p-1.5"
                       style={{ backgroundColor: iconSoft }}
                       aria-hidden
                     >
-                      <IconLocationPin className="h-[18px] w-[18px]" stroke={plumMid} />
+                      <IconLocationPin className="h-3.5 w-3.5 sm:h-[18px] sm:w-[18px]" stroke={plumMid} />
                     </span>
-                    <span className="min-w-0 text-pretty leading-snug" style={{ color: charcoal }}>
+                    <span className="min-w-0 shrink whitespace-nowrap tracking-wide" style={{ color: charcoal }}>
                       <strong className="font-bold" style={{ color: plumMid }}>
                         PUBLIC INFORMATION
                       </strong>
@@ -199,39 +199,41 @@ export function HomeHeroPremium({ whatsappHref }) {
                     aria-hidden
                   />
 
-                  <div className="relative z-10 mt-6 flex max-w-lg flex-col gap-2.5 sm:mt-9 sm:gap-3">
-                    <TrackedLink
-                      id="hero-cta-assessment"
-                      href="/assessment"
-                      eventName="cta_click"
-                      eventParams={{
-                        cta_id: "hero_explore_information",
-                        cta_location: "home_hero",
-                        destination: "/assessment",
-                      }}
-                      aria-label="Explore general information"
-                      className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-[0_14px_36px_rgba(136,19,55,0.28)] outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_18px_44px_rgba(136,19,55,0.35)] focus-visible:ring-2 focus-visible:ring-[#881337]/45 sm:w-auto sm:min-w-[280px]"
-                      style={{ backgroundColor: plumMid }}
-                    >
-                      Explore General Information →
-                    </TrackedLink>
+                  <div className="relative z-10 mt-5 flex max-w-2xl flex-col gap-2.5 sm:mt-7 sm:gap-3">
+                    <div className="flex w-full flex-col gap-2.5 lg:flex-row lg:flex-wrap lg:items-stretch">
+                      <TrackedLink
+                        id="hero-cta-assessment"
+                        href="/information-finder"
+                        eventName="cta_click"
+                        eventParams={{
+                          cta_id: "hero_explore_information",
+                          cta_location: "home_hero",
+                          destination: "/information-finder",
+                        }}
+                        aria-label="Explore general information"
+                        className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-[0_14px_36px_rgba(136,19,55,0.28)] outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_18px_44px_rgba(136,19,55,0.35)] focus-visible:ring-2 focus-visible:ring-[#881337]/45 lg:w-auto lg:min-w-[260px]"
+                        style={{ backgroundColor: plumMid }}
+                      >
+                        Explore General Information →
+                      </TrackedLink>
 
-                    <TrackedLink
-                      id="hero-cta-education"
-                      href="/education-consultation"
-                      eventName="cta_click"
-                      eventParams={{
-                        cta_id: "hero_education_enquiry",
-                        cta_location: "home_hero",
-                        destination: "/education-consultation",
-                      }}
-                      aria-label="Education course enquiry"
-                      className="inline-flex min-h-[48px] w-full items-center justify-center rounded-full border-2 border-brand-plum/25 bg-white/80 px-6 py-3 text-center text-sm font-bold text-brand-plum backdrop-blur-sm transition hover:bg-white sm:w-auto"
-                    >
-                      Education Course Enquiry
-                    </TrackedLink>
+                      <TrackedLink
+                        id="hero-cta-education"
+                        href="/education-course-enquiry"
+                        eventName="cta_click"
+                        eventParams={{
+                          cta_id: "hero_education_enquiry",
+                          cta_location: "home_hero",
+                          destination: "/education-course-enquiry",
+                        }}
+                        aria-label="Education course enquiry"
+                        className="home-hero-premium__cta home-hero-premium__cta--secondary inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-brand-plum/25 bg-white/90 px-6 py-3 text-center text-sm font-bold text-brand-plum backdrop-blur-sm transition hover:bg-white lg:w-auto lg:min-w-[220px]"
+                      >
+                        Education Course Enquiry
+                      </TrackedLink>
+                    </div>
 
-                    <p className="text-sm leading-relaxed" style={{ color: charcoal }}>
+                    <p className="max-w-xl text-sm leading-relaxed" style={{ color: charcoal }}>
                       For personal migration advice or help with a visa application, use a registered migration
                       agent or Australian legal practitioner.
                     </p>

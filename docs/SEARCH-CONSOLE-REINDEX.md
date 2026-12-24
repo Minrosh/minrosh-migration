@@ -38,10 +38,10 @@ Use **URL Inspection** on these after major deploys or when Search Console flags
 - `https://minroshmigration.com.au/student-visa-australia`
 - `https://minroshmigration.com.au/skilled-migration`
 - `https://minroshmigration.com.au/partner-visa-australia`
-- `https://minroshmigration.com.au/education-consultation`
+- `https://minroshmigration.com.au/education-course-enquiry`
 - `https://minroshmigration.com.au/contact`
 - `https://minroshmigration.com.au/book-consultation`
-- `https://minroshmigration.com.au/assessment`
+- `https://minroshmigration.com.au/information-finder`
 
 **Destination hubs**
 
@@ -107,7 +107,7 @@ SITE_URL=https://your-staging-host.example npm run verify:live-roadmap
 
 Expect **HTTP 200** on `/tools/student-country-cost-planner` and `/tools/pr-pathway-explorer`, both segments present in `sitemap.xml`, and the homepage HTML **without** deprecated strings (`MinRosh Intelligence v3.4`, “The Island.”, fake “Live Activity” strip). Exit code **1** means production is still behind `main` or an older bundle is cached — resolve by redeploying (`bash scripts/update-server.sh` on the host per `scripts/deploy-ubuntu.sh` flow).
 
-**Human gate — mobile (Stage 1):** Spot-check priority URLs at **320–768px** (`/`, `/tools`, `/student-visa-australia`, `/skilled-migration`, `/assessment`) for readable hero, nav, and CTAs after deploy.
+**Human gate — mobile (Stage 1):** Spot-check priority URLs at **320–768px** (`/`, `/tools`, `/student-visa-australia`, `/skilled-migration`, `/information-finder`) for readable hero, nav, and CTAs after deploy.
 
 Optional: point `reindex:verify` at staging.
 

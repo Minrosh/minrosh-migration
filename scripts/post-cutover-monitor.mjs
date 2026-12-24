@@ -86,7 +86,7 @@ async function main() {
     ? fs.readFileSync(BUILD_ID_PATH, "utf8").trim()
     : null;
 
-  const routes = ["/", "/contact", "/book-information-session", "/education-consultation", "/tools"];
+  const routes = ["/", "/contact", "/book-information-session", "/education-course-enquiry", "/tools"];
   const routeResults = [];
   let homeHtml = "";
   for (const route of routes) {

@@ -4,6 +4,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SiteVisasMegaMenu } from "./site-visas-mega-menu";
+import { SiteDestinationsMegaMenu } from "./site-destinations-mega-menu";
 import { TOPBAR_DESTINATION_LINKS } from "@/lib/destination-topbar-links";
 
 /** Collapsed into desktop mega menu when `enableVisaMega` is true. */
@@ -16,12 +17,12 @@ const MOBILE_VISA_LINKS = [
   { href: "/student-visa-australia", label: "Student visa" },
   { href: "/employer-sponsored-visas", label: "Employer-sponsored" },
   { href: "/visitor-visas", label: "Visitor visas" },
-  { href: "/popular-routes", label: "Popular routes hub" },
+  { href: "/popular-routes", label: "Browse visa topics" },
 ];
 
 /**
  * Primary navigation for marketing pages (SiteShell): hamburger + drawer on small
- * viewports, horizontal nav + Visas mega menu from 921px up.
+ * viewports, horizontal nav + Visas/Destinations mega menus from 921px up.
  */
 export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -125,9 +126,10 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
             const isActive = isActiveNavHref(normalizedHref);
             const isVisaHub = VISA_HUB_PATHS.has(normalizedHref);
             const collapseDesktop = enableVisaMega && isVisaHub;
-            const isPopularRoutes = normalizedHref === "/popular-routes";
+            const isVisasTrigger = enableVisaMega && normalizedHref === "/popular-routes";
+            const isDestinationsTrigger = enableVisaMega && normalizedHref === "/destinations/australia";
 
-            if (enableVisaMega && isPopularRoutes) {
+            if (isVisasTrigger) {
               return (
                 <Fragment key={link.href}>
                   <Link
@@ -143,8 +145,31 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
                   >
                     Visas
                   </Link>
-                  <div className="site-nav__mega-host">
+                  <div className="site-nav__mega-host site-nav__mega-host--visas">
                     <SiteVisasMegaMenu />
+                  </div>
+                </Fragment>
+              );
+            }
+
+            if (isDestinationsTrigger) {
+              return (
+                <Fragment key={link.href}>
+                  <Link
+                    href={normalizedHref}
+                    scroll
+                    className={`site-nav__link site-nav__link--header site-nav__link--destinations-mobile touch-manipulation ${
+                      isActive
+                        ? "is-active bg-brand-rose/10 text-brand-rose"
+                        : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
+                    }`}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(event) => handleNavClick(event, normalizedHref)}
+                  >
+                    Destinations
+                  </Link>
+                  <div className="site-nav__mega-host site-nav__mega-host--destinations">
+                    <SiteDestinationsMegaMenu />
                   </div>
                 </Fragment>
               );
@@ -200,18 +225,35 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
                 </Link>
               ))}
             </div>
+            <p className="site-nav__mobile-extra-label">Quick links</p>
+            <div className="site-nav__mobile-extra-links">
+              <Link
+                href="/updates"
+                className="site-nav__mobile-extra-link touch-manipulation"
+                onClick={(event) => handleNavClick(event, "/updates")}
+              >
+                Updates
+              </Link>
+              <Link
+                href="/book-information-session"
+                className="site-nav__mobile-extra-link touch-manipulation"
+                onClick={(event) => handleNavClick(event, "/book-information-session")}
+              >
+                Book session
+              </Link>
+            </div>
           </div>
         ) : null}
 
         <div className="site-nav__toolbar">
           <div className="site-nav__cta-cluster">
             <Link
-              href="/contact"
+              href="/book-information-session"
               scroll
               className="btn btn-primary site-nav__cta site-nav__cta--primary touch-manipulation"
-              onClick={(event) => handleNavClick(event, "/contact")}
+              onClick={(event) => handleNavClick(event, "/book-information-session")}
             >
-              Enquire
+              Book session
             </Link>
           </div>
         </div>

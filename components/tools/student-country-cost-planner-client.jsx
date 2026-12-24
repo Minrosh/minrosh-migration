@@ -214,12 +214,12 @@ export function StudentCountryCostPlannerClient({ disclaimer, defaultCountryId =
           </div>
 
           <Link
-            href="/education-consultation"
+            href="/education-course-enquiry"
             onClick={() =>
               trackEvent("consultation_booking_clicked", {
                 cta_id: "student_planner_education_consult",
                 cta_location: "student_planner_results",
-                destination: "/education-consultation",
+                destination: "/education-course-enquiry",
               })
             }
             className="btn btn-primary inline-flex min-h-[48px] w-full items-center justify-center rounded-full sm:w-auto"

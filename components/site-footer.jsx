@@ -1,15 +1,18 @@
 import Link from "next/link";
-import { FOOTER_SERVICE_LINKS } from "../lib/public-indexable-routes";
+import {
+  FOOTER_GUIDES_TOOLS_LINKS,
+  FOOTER_VISA_OVERVIEW_LINKS,
+} from "../lib/public-indexable-routes";
 import { getComplianceConfig } from "../lib/compliance";
 import { SiteFooterInteractive } from "./site-footer-interactive";
 
-const serviceLinks = FOOTER_SERVICE_LINKS;
-
 const businessLinks = [
   { href: "/about", label: "About" },
-  { href: "/assessment", label: "Information Finder" },
+  { href: "/information-finder", label: "Information Finder" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
+  { href: "/referral-program", label: "Referral program" },
+  { href: "/about", label: "Meet the team" },
 ];
 
 const destinationLinks = [
@@ -53,8 +56,8 @@ export function SiteFooter({ siteData }) {
         <SiteFooterInteractive brand={publicBrand}>
           <>
             <div className="site-footer__nav-col">
-              <strong>Services</strong>
-              {serviceLinks.slice(0, 7).map((link) => (
+              <strong>Visa Overviews</strong>
+              {FOOTER_VISA_OVERVIEW_LINKS.map((link) => (
                 <Link key={link.href} href={link.href}>
                   {link.label}
                 </Link>
@@ -62,8 +65,8 @@ export function SiteFooter({ siteData }) {
             </div>
 
             <div className="site-footer__nav-col">
-              <strong>Visa Guides</strong>
-              {serviceLinks.slice(7).map((link) => (
+              <strong>Guides &amp; Tools</strong>
+              {FOOTER_GUIDES_TOOLS_LINKS.map((link) => (
                 <Link key={link.href} href={link.href}>
                   {link.label}
                 </Link>
@@ -82,7 +85,7 @@ export function SiteFooter({ siteData }) {
             <div className="site-footer__nav-col">
               <strong>Business</strong>
               {businessLinks.map((link) => (
-                <Link key={link.href} href={link.href}>
+                <Link key={`${link.href}-${link.label}`} href={link.href}>
                   {link.label}
                 </Link>
               ))}

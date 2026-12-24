@@ -71,7 +71,7 @@ export default function PermanentMigrationInformationExplorerPage() {
                   official sources hub
                 </Link>
                 , and{" "}
-                <Link href="/assessment" className="text-brand-rose underline underline-offset-4">
+                <Link href="/information-finder" className="text-brand-rose underline underline-offset-4">
                   Official Information Finder
                 </Link>
                 .

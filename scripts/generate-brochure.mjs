@@ -15,7 +15,7 @@ const siteData = JSON.parse(fs.readFileSync(path.join(root, "data", "site.json")
 
 const SITE_URL = "https://minroshmigration.com.au";
 const BOOK_URL = `${SITE_URL}/book-consultation`;
-const ASSESSMENT_URL = `${SITE_URL}/assessment`;
+const ASSESSMENT_URL = `${SITE_URL}/information-finder`;
 
 const BRAND_PLUM = rgb(0.29, 0.11, 0.26);
 const BRAND_ROSE = rgb(0.545, 0.239, 0.416);

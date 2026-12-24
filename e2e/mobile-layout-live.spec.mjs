@@ -8,7 +8,7 @@ const WIDTHS = [320, 360, 390, 414, 430, 768];
 const PATHS = [
   "/",
   "/student-visa-australia",
-  "/education-consultation",
+  "/education-course-enquiry",
   "/destinations/australia",
   "/destinations/australia/student",
   "/destinations/canada",
@@ -17,7 +17,7 @@ const PATHS = [
   "/tools",
   "/tools/student-country-cost-planner",
   "/tools/pr-pathway-explorer",
-  "/assessment",
+  "/information-finder",
   "/contact",
 ];
 

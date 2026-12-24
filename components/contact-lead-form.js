@@ -498,7 +498,6 @@ export function ContactLeadForm({
         
         <div className="flex flex-wrap gap-4">
           <div className="flex items-center gap-2 bg-brand-rose/5 px-3 py-1.5 rounded-full border border-brand-rose/10">
-            <span className="text-yellow-500">★★★★★</span>
             <span className="text-[10px] font-black uppercase tracking-wider text-brand-rose">General information</span>
           </div>
           <div className="flex items-center gap-2 bg-brand-gold/5 px-3 py-1.5 rounded-full border border-brand-gold/10">
@@ -683,7 +682,6 @@ export function ContactLeadForm({
               <select name="timeZone" value={form.timeZone} onChange={handleChange}>
                 <option value="Australia/Brisbane">Australia/Brisbane (AEST)</option>
                 <option value="Asia/Colombo">Asia/Colombo (Sri Lanka)</option>
-                <option value="Australia/Brisbane">Australia/Brisbane</option>
               </select>
               <span className="text-xs text-brand-plum/60 mt-1 block">
                 Discussion length is fixed at 30 minutes (matches calendar and payment). Windows above refer to

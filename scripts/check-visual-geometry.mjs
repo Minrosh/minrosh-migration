@@ -34,7 +34,7 @@ if (visas.filter && visas.filter !== "none") failures.push(`visas img filter: ${
 if (visas.asideTop != null && visas.mainBottom != null && visas.asideTop < visas.mainBottom - 2) failures.push("aside still beside main");
 if (visas.overflowX > 0) failures.push(`visas overflowX ${visas.overflowX}`);
 
-await page.goto(`${base}/assessment`, { waitUntil: "domcontentloaded", timeout: 60000 });
+await page.goto(`${base}/information-finder`, { waitUntil: "domcontentloaded", timeout: 60000 });
 await page.waitForSelector("h1");
 const assessment = await page.evaluate(() => {
   const grids = [...document.querySelectorAll("div")].filter((d) => String(d.className).includes("grid") && /STEP 1/i.test(d.textContent || "") && d.children.length >= 4);

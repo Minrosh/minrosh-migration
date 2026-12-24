@@ -29,7 +29,7 @@ Public marketing widgets are gated in `app/layout.js` so they **do not mount on 
 
 - `/` homepage
 - `/contact`
-- `/assessment`
+- `/information-finder`
 - `/destinations/australia`
 - `/skilled-migration` (sample service page)
 - Mobile menu / header

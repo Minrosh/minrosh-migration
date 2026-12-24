@@ -24,7 +24,7 @@ export const metadata = buildMetadata({
   title: "Official Information Finder | MinRosh Migration",
   description:
     "Choose a broad topic to find general Australian migration information and official links. This tool does not assess eligibility or provide immigration assistance.",
-  path: "/assessment",
+  path: "/information-finder",
   keywords: [
     "Australian visa official information",
     "Home Affairs visa links",
@@ -71,21 +71,21 @@ export default async function AssessmentPage() {
   const compliance = getComplianceConfig(siteData);
 
   return (
-    <SiteShell siteData={siteData} currentPath="/assessment">
+    <SiteShell siteData={siteData} currentPath="/information-finder">
       <StructuredData
         nonce={nonce}
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Official Information Finder", path: "/assessment" },
+          { name: "Official Information Finder", path: "/information-finder" },
         ])}
       />
 
       <PremiumPageShell className="page-assessment-shell">
         <BreadcrumbsNav
-          currentPath="/assessment"
+          currentPath="/information-finder"
           items={[
             { label: "Home", href: "/" },
-            { label: "Information Finder", href: "/assessment" },
+            { label: "Information Finder", href: "/information-finder" },
           ]}
         />
 
@@ -112,13 +112,13 @@ export default async function AssessmentPage() {
               eventName="cta_click"
               eventParams={{ cta_id: "finder_contact", destination: "/contact" }}
             >
-              General information enquiry
+              Book an information session
             </TrackedLink>
             <TrackedLink
-              href="/education-consultation"
+              href="/education-course-enquiry"
               className="btn btn-ghost"
               eventName="cta_click"
-              eventParams={{ cta_id: "finder_education", destination: "/education-consultation" }}
+              eventParams={{ cta_id: "finder_education", destination: "/education-course-enquiry" }}
             >
               Education course enquiry
             </TrackedLink>

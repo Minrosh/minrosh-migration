@@ -1,5 +1,4 @@
 import { getNewsData } from "../../lib/news-data";
-import { NEWS_PUBLIC_BASE } from "../../lib/news-store";
 import { sitemapUrlForPath } from "../../lib/public-indexable-routes";
 
 export const revalidate = 300;
@@ -14,7 +13,7 @@ function escapeXml(value) {
 }
 
 /**
- * Minimal RSS 2.0 feed for immigration news (linked from root metadata alternates).
+ * Minimal RSS 2.0 feed for immigration notes (canonical surface: /updates#slug).
  */
 export async function GET() {
   const site = "https://minroshmigration.com.au";
@@ -22,7 +21,7 @@ export async function GET() {
     .filter((n) => n?.slug && n?.title)
     .slice(0, 40)
     .map((n) => {
-      const link = sitemapUrlForPath(`${NEWS_PUBLIC_BASE}/${n.slug}`);
+      const link = `${sitemapUrlForPath("/updates")}#${n.slug}`;
       const pubDate = n.date || n.updatedAt || "";
       let rfc822 = "";
       if (pubDate) {
@@ -32,7 +31,7 @@ export async function GET() {
       return `    <item>
       <title>${escapeXml(n.title)}</title>
       <link>${escapeXml(link)}</link>
-      <guid isPermaLink="true">${escapeXml(link)}</guid>
+      <guid isPermaLink="false">${escapeXml(link)}</guid>
       <description>${escapeXml(n.summary || n.title)}</description>
       ${rfc822 ? `<pubDate>${escapeXml(rfc822)}</pubDate>` : ""}
     </item>`;
@@ -42,8 +41,8 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>MinRosh Migration — Immigration news</title>
-    <link>${site}${NEWS_PUBLIC_BASE}</link>
+    <title>MinRosh Migration — Visa updates</title>
+    <link>${site}/updates</link>
     <description>General immigration information notes compiled from publicly available sources. Not immigration assistance or legal advice.</description>
     <language>en-AU</language>
 ${items}

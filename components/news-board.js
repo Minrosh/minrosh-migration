@@ -98,6 +98,7 @@ export function NewsBoard({
   const newsArticles = filteredItems.map((item, idx) => (
     <article
       key={item.id || `${item.date}-${item.title}-${idx}`}
+      id={item.slug || undefined}
       className={`news-card bento-hover${carousel ? " news-card--carousel" : ""}`}
     >
       <div className="news-card__meta">
@@ -137,10 +138,7 @@ export function NewsBoard({
               is for orientation only — always confirm dates and criteria on the official site before you act.
             </p>
             <div className="news-board__head-actions">
-              <Link href="/immigration-news" className="btn btn-primary news-board__hub-cta">
-                Open full news hub
-              </Link>
-              <Link href="/updates" className="btn btn-ghost news-board__hub-cta">
+              <Link href="/updates" className="btn btn-primary news-board__hub-cta">
                 Visa updates hub
               </Link>
             </div>
@@ -153,7 +151,7 @@ export function NewsBoard({
       {filteredItems.length === 0 ? (
         <p className="news-board__empty" role="status">
           No items match this filter right now. Choose <strong>All</strong> or open the{" "}
-          <Link href="/immigration-news">immigration news hub</Link> for the complete list.
+          <Link href="/updates">visa updates hub</Link> for the complete list.
         </p>
       ) : carousel ? (
         <div

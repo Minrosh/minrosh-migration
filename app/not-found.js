@@ -32,7 +32,7 @@ export default function NotFound() {
             <Link href="/australian-visas-official-sources" className="btn btn-ghost min-h-[48px] rounded-full px-6">
               Browse General Information
             </Link>
-            <Link href="/education-consultation" className="btn btn-ghost min-h-[48px] rounded-full px-6">
+            <Link href="/education-course-enquiry" className="btn btn-ghost min-h-[48px] rounded-full px-6">
               Education Course Enquiry
             </Link>
           </div>

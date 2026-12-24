@@ -3240,8 +3240,9 @@ h2 {
 
 .breadcrumbs__sep {
   display: inline-block;
-  margin-right: 10px;
+  margin: 0 0.15em;
   color: var(--muted);
+  white-space: pre;
 }
 
 .content-hero,
@@ -6056,7 +6057,8 @@ body:has(#main-content) .loading-screen--route-boundary {
     display: inline-flex;
   }
 
-  .site-nav__link--visas-mobile {
+  .site-nav__link--visas-mobile,
+  .site-nav__link--destinations-mobile {
     display: flex;
   }
 
@@ -6164,6 +6166,8 @@ body:has(#main-content) .loading-screen--route-boundary {
   }
 
   .site-nav__group--main {
+    flex: 0 0 auto;
+    justify-content: flex-start;
     padding: 12px 14px;
     border-radius: 16px;
     border: 1px solid rgba(74, 29, 66, 0.1);
@@ -7354,8 +7358,84 @@ body.immersive-theme {
   display: none;
 }
 
-.site-nav__link--visas-mobile {
+.site-nav__link--visas-mobile,
+.site-nav__link--destinations-mobile {
   display: none;
+}
+
+/* Compact destinations dropdown (desktop host only). */
+.destinations-mega {
+  position: relative;
+}
+
+.destinations-mega__summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 7px 8px;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: rgba(31, 16, 32, 0.72);
+  border-radius: 0;
+  user-select: none;
+}
+
+.destinations-mega__summary::-webkit-details-marker {
+  display: none;
+}
+
+.destinations-mega__chevron {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  opacity: 0.7;
+}
+
+.destinations-mega[open] .destinations-mega__chevron {
+  transform: rotate(-135deg) translateY(-1px);
+}
+
+.destinations-mega__panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 12.5rem;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(61, 36, 50, 0.1);
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 18px 40px rgba(31, 16, 32, 0.12);
+  z-index: 80;
+}
+
+.destinations-mega__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.destinations-mega__link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: rgba(31, 16, 32, 0.82);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.destinations-mega__link:hover,
+.destinations-mega__link:focus-visible {
+  background: rgba(136, 19, 55, 0.06);
+  color: #881337;
 }
 
 .site-nav__mobile-extra {
@@ -7421,7 +7501,8 @@ body.immersive-theme {
     flex-shrink: 0;
   }
 
-  .site-nav__link--visas-mobile {
+  .site-nav__link--visas-mobile,
+  .site-nav__link--destinations-mobile {
     display: none !important;
   }
 
@@ -8293,7 +8374,7 @@ button.glossary-term:focus-visible {
   line-height: 1.65;
 }
 
-/* Readability on /assessment only (home island keeps compact guidance). */
+/* Readability on /information-finder only (home island keeps compact guidance). */
 .page-assessment-premium .navigator-section__guidance {
   font-size: 0.875rem;
   line-height: 1.55;
@@ -8332,7 +8413,7 @@ button.glossary-term:focus-visible {
   }
 }
 
-/* Tablets: avoid squeezed dual-column result tiles inside the navigator card on /assessment only. */
+/* Tablets: avoid squeezed dual-column result tiles inside the navigator card on /information-finder only. */
 @media (max-width: 900px) {
   .page-assessment-premium .navigator-result-header {
     flex-direction: column;
@@ -8351,7 +8432,7 @@ button.glossary-term:focus-visible {
 }
 
 /**
- * Smart Navigator on /assessment: keep a stable single-column option stack so
+ * Smart Navigator on /information-finder: keep a stable single-column option stack so
  * long labels never overflow inside nested premium cards.
  */
 .page-assessment-premium .navigator-section .quiz-shell {

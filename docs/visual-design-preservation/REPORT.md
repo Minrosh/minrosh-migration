@@ -45,7 +45,7 @@ Pages captured: home, header, footer, services (`/visa-services`), skilled visa 
 
 ## Responsive checks (staging)
 
-Automated checks at 375 / 768 / 1440 for `/`, `/visa-services`, `/skilled-migration`, `/education-consultation`, `/contact`, `/tools`, `/book-information-session`, 404:
+Automated checks at 375 / 768 / 1440 for `/`, `/visa-services`, `/skilled-migration`, `/education-course-enquiry`, `/contact`, `/tools`, `/book-information-session`, 404:
 
 - horizontal overflow: **0**
 - missing visible images: **0**

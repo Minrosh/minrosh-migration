@@ -59,7 +59,7 @@ After each deploy:
 1. Hard refresh client cache (`Ctrl+Shift+R`) if UI chunks changed.
 2. Verify:
    - `/`
-   - `/assessment`
+   - `/information-finder`
    - `/book-consultation`
 3. Check Search Console crawl signals:
    - `/robots.txt`

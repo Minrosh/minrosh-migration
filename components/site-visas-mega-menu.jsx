@@ -1,4 +1,4 @@
- "use client";
+"use client";
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
@@ -12,7 +12,6 @@ const COLUMNS = [
       { href: "/australian-visas-official-sources", label: "Visa list & official sources" },
       { href: "/skilled-migration", label: "Skilled migration overview" },
       { href: "/skilled-migration-australia-points-guide", label: "Australia points guide" },
-      { href: "/migration-sri-lanka-to-australia", label: "Sri Lanka → Australia" },
     ],
     hint: "189 · 190 · 491 · SkillSelect / EOI",
   },
@@ -31,7 +30,7 @@ const COLUMNS = [
     badge: "W",
     links: [
       { href: "/student-visa-australia", label: "Student visa (subclass 500)" },
-      { href: "/education-consultation", label: "Education course enquiry" },
+      { href: "/education-course-enquiry", label: "Education course enquiry" },
       { href: "/employer-sponsored-visas", label: "Employer-sponsored visas" },
       { href: "/visitor-visas", label: "Visitor visas" },
     ],
@@ -42,7 +41,7 @@ const COLUMNS = [
     badge: "G",
     links: [
       { href: "/australia-visa-document-checklist-guide", label: "Document checklist" },
-      { href: "/visa-refusal-help-australia-and-aat-migration-appeal-guide", label: "Refusal & ART/AAT context" },
+      { href: "/visa-refusal-help-australia-art-review-guide", label: "Refusal & ART review guide" },
       { href: "/immigration-lawyer-australia-vs-registered-migration-agent-guide", label: "Lawyer vs migration agent" },
     ],
     hint: "Authority, review rights, adviser choice",
@@ -138,7 +137,7 @@ export function SiteVisasMegaMenu() {
         </div>
         <div className="visas-mega__footer">
           <Link href="/popular-routes" className="visas-mega__home-popular-link">
-            Popular routes hub (filter by destination) →
+            Browse visa topics →
           </Link>
           <p className="visas-mega__footer-proof">
             Start with official sources, then enquire about education support or seek an authorised professional for
@@ -158,11 +157,11 @@ export function SiteVisasMegaMenu() {
             </div>
           ) : null}
           <div className="visas-mega__actions">
-            <Link href="/assessment" className="visas-mega__footer-cta">
+            <Link href="/information-finder" className="visas-mega__footer-cta">
               Official Information Finder
             </Link>
-            <Link href="/contact" className="visas-mega__footer-cta visas-mega__footer-cta--ghost">
-              General information enquiry
+            <Link href="/book-information-session" className="visas-mega__footer-cta visas-mega__footer-cta--ghost">
+              Book an information session
             </Link>
           </div>
           <p className="visas-mega__disclaimer">

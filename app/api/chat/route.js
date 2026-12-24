@@ -45,7 +45,7 @@ Official reference URLs (suggestions only):
 - New Zealand find a visa: https://www.immigration.govt.nz/process-to-apply/find-a-visa-tool/
 - OMARA register search: https://portal.mara.gov.au/search-the-register-of-migration-agents/
 
-Internal pages you may mention: /skilled-migration, /student-visa-australia, /partner-visa-australia, /assessment, /education-consultation, /contact, /book-information-session, /destinations/australia
+Internal pages you may mention: /skilled-migration, /student-visa-australia, /partner-visa-australia, /information-finder, /education-course-enquiry, /contact, /book-information-session, /destinations/australia
 
 Standard refusal text (use verbatim when refusing):
 ${DEFAULT_COMPLIANCE.chatbotRefusal}`;

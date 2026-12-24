@@ -267,7 +267,7 @@ async function run() {
     "/destinations/australia",
     "/immigration-news",
     "/popular-routes",
-    "/assessment",
+    "/information-finder",
     "/updates",
     "/admin",
     "/admin/crm",
@@ -289,7 +289,7 @@ async function run() {
         if (!(el instanceof HTMLElement)) throw new Error("missing #hero-cta-assessment");
         el.click();
       });
-      await page.waitForURL(/\/assessment/, { timeout: 15_000 });
+      await page.waitForURL(/\/information-finder/, { timeout: 15_000 });
       /* Smart Navigator stays disabled (COMPLIANCE_FEATURE_FLAGS.PERSONALISED_NAVIGATOR is false). */
       await page.getByRole("heading", { name: "Official Information Finder", exact: true }).waitFor({ timeout: 12_000 });
     } catch (err) {

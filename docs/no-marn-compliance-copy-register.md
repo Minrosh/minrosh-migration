@@ -13,8 +13,8 @@ Approved public copy used on branch `compliance/no-marn-update`. CMS fields live
 | Hero eyebrow | PUBLIC INFORMATION • CLEAR EXPLANATIONS |
 | Hero heading | Explore Australian Migration Information with Greater Clarity |
 | Hero body | We organise and explain publicly available information so you can better understand visa categories, official requirements and education options. We do not provide immigration assistance, legal advice or personalised visa recommendations. |
-| Hero primary CTA | Explore General Information → `/assessment` |
-| Hero secondary CTA | Education Course Enquiry → `/education-consultation` |
+| Hero primary CTA | Explore General Information → `/information-finder` |
+| Hero secondary CTA | Education Course Enquiry → `/education-course-enquiry` |
 | Hero supporting note | For personal migration advice or help with a visa application, use a registered migration agent or Australian legal practitioner. |
 | What MinRosh Provides | See `site.json` `about.body` / `about.points` |
 | Service cards | General Migration Information; Official Source Navigation; Education Course Support (+ category information cards) |

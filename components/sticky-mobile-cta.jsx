@@ -12,7 +12,7 @@ export function StickyMobileCTA() {
   const pathname = usePathname() || "";
   const [isVisible, setIsVisible] = useState(false);
 
-  const hideOnAssessment = pathname === "/assessment" || pathname.startsWith("/assessment/");
+  const hideOnAssessment = pathname === "/information-finder" || pathname.startsWith("/information-finder/");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,7 +35,7 @@ export function StickyMobileCTA() {
           className="mobile-sticky-quiz-cta-shell"
         >
           <Link
-            href="/assessment"
+            href="/information-finder"
             className="mobile-sticky-quiz-cta touch-manipulation motion-safe:transition-transform motion-safe:active:scale-[0.98]"
           >
             Information Finder

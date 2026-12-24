@@ -19,7 +19,7 @@ export function SiteFooterInteractive({ brand, children }) {
           </span>
           <span className="brand__text">
             <strong>{brand.name}</strong>
-            <span>Unlock New Horizons for better tomorrow</span>
+            <span>Unlock New Horizons for a better tomorrow</span>
           </span>
         </Link>
         <p className="site-footer__summary">

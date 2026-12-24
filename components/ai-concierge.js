@@ -143,14 +143,14 @@ const contextualPrompts = {
     "State nomination vs independent",
     "Official information links",
   ],
-  visitor: ["Visitor visa purpose and ties", "Contact MinRosh", "General information enquiry", "Australia hub"],
+  visitor: ["Visitor visa purpose and ties", "Contact MinRosh", "Book an information session", "Australia hub"],
   destinations: ["Australia hub", "New Zealand hub", "Canada hub", "United Kingdom hub"],
-  sriLanka: ["Sri Lanka → Australia hub", "Skilled migration", "Official Information Finder", "General information enquiry"],
+  sriLanka: ["Sri Lanka → Australia hub", "Skilled migration", "Official Information Finder", "Book an information session"],
   default: [
     "Skilled category information",
     "Student visa category information",
     "Partner visa category information",
-    "General information enquiry",
+    "Book an information session",
   ],
 };
 
@@ -173,7 +173,7 @@ const fallbackReplies = [
     content:
       "For study goals, MinRosh can share general course and education-provider information and, where offered, admissions administrative support. We do not prepare student visa applications. Next step: education course enquiry, or ask for official Home Affairs links.",
     actions: [
-      { href: "/education-consultation", label: "Education course enquiry" },
+      { href: "/education-course-enquiry", label: "Education course enquiry" },
       { href: "/student-visa-australia", label: "Student visas" },
     ],
   },
@@ -183,7 +183,7 @@ const fallbackReplies = [
       "For skilled migration topics, official pages cover occupation lists, work history themes, qualifications, English, and timing. Use the Official Information Finder for category links, or contact a registered migration agent for personalised advice.",
     actions: [
       { href: "/skilled-migration", label: "Skilled migration" },
-      { href: "/assessment", label: "Official Information Finder" },
+      { href: "/information-finder", label: "Official Information Finder" },
     ],
   },
   {
@@ -192,7 +192,7 @@ const fallbackReplies = [
       "Partner and family categories are described on official pages with strong emphasis on evidence themes. MinRosh can share general information and official links; we do not plan lodgement or prepare applications.",
     actions: [
       { href: "/partner-visa-australia", label: "Partner visa" },
-      { href: "/book-information-session", label: "General information enquiry" },
+      { href: "/book-information-session", label: "Book an information session" },
     ],
   },
   {
@@ -201,7 +201,7 @@ const fallbackReplies = [
       "Visitor visa pages typically discuss purpose of stay, funds, and ties home. Use official Home Affairs materials, or ask an authorised professional for personalised advice.",
     actions: [
       { href: "/contact", label: "Contact" },
-      { href: "/book-information-session", label: "General information enquiry" },
+      { href: "/book-information-session", label: "Book an information session" },
     ],
   },
   {
@@ -233,8 +233,8 @@ function getFallbackReply(message) {
     content:
       "A useful next step is the Official Information Finder for topic-based official links, the contact form for general enquiries, or the Register of Migration Agents if you need personalised immigration assistance.",
     actions: [
-      { href: "/assessment", label: "Official Information Finder" },
-      { href: "/book-information-session", label: "General information enquiry" },
+      { href: "/information-finder", label: "Official Information Finder" },
+      { href: "/book-information-session", label: "Book an information session" },
     ],
   };
 }
@@ -528,7 +528,7 @@ export function AIConcierge({ siteData }) {
           ) : null}
 
           <div className="ai-concierge__footer" aria-label="Quick links">
-            <Link href="/assessment" className="ai-concierge__footer-btn">
+            <Link href="/information-finder" className="ai-concierge__footer-btn">
               Assessment
             </Link>
             <Link href="/book-information-session" className="ai-concierge__footer-btn">

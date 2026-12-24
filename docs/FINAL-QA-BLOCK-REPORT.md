@@ -72,7 +72,7 @@ Status: PASS (build-level review)
 
 ### Preserved (PASS)
 - No route removals (`routes:verify`).
-- No CTA removals from primary conversion paths (`/assessment`, `/book-consultation`, contact actions remain).
+- No CTA removals from primary conversion paths (`/information-finder`, `/book-consultation`, contact actions remain).
 - No known legal/trust removals; compliance/disclaimer positioning remains and was expanded in several surfaces.
 - Homepage long-form and summary-first dual-layer remains intact.
 - Internal links preserved and additional contextual links added.
