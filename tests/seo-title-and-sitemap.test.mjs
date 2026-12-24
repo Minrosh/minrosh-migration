@@ -74,9 +74,20 @@ describe("document titles", () => {
 });
 
 describe("public sitemap routes", () => {
-  it("includes the public visa services page", () => {
-    expect(buildPublicSitemapRoutes({}).includes("/visa-services")).toBe(true);
-    expect(buildPublicSitemapRoutes({}).includes("/global-pathways")).toBe(true);
+  it("keeps destination hubs and omits consolidated section/thin routes", () => {
+    const routes = buildPublicSitemapRoutes({
+      australia: {},
+      canada: {},
+      "new-zealand": {},
+      "united-kingdom": {},
+    });
+    expect(routes).toContain("/destinations/australia");
+    expect(routes).toContain("/popular-routes");
+    expect(routes).not.toContain("/destinations/australia/skilled");
+    expect(routes).not.toContain("/visa-services");
+    expect(routes).not.toContain("/global-pathways");
+    expect(routes).not.toContain("/meet-the-team");
+    expect(routes.length).toBeLessThanOrEqual(55);
   });
 
   it("does not stamp static routes with the current time", () => {

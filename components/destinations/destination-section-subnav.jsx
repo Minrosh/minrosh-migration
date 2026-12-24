@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { DESTINATION_SECTION_IDS, getDestinationSectionLabel } from "@/lib/destination-nav";
+import { destinationSectionCanonicalHref } from "@/lib/ia-redirects";
 
 /**
- * In-page destination section strip — used after the unified global header so
- * destination hubs keep local section navigation without swapping the site chrome.
+ * In-page destination section strip — uses post-consolidation canonical hrefs
+ * so AU sections jump to national hubs and other countries stay on the destination hub.
  *
  * @param {{ slug: string, name?: string, currentSection?: string | null }} props
  */
@@ -24,7 +25,7 @@ export function DestinationSectionSubnav({ slug, name = "", currentSection = nul
           Overview
         </Link>
         {DESTINATION_SECTION_IDS.map((id) => {
-          const href = `${hubHref}/${id}`;
+          const href = destinationSectionCanonicalHref(slug, id);
           const active = currentSection === id;
           return (
             <Link

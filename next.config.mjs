@@ -1,6 +1,7 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import bundleAnalyzer from "@next/bundle-analyzer";
+import { buildIaRedirectEntries } from "./lib/ia-redirects.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -53,6 +54,7 @@ const nextConfig = {
         destination: "/book-information-session",
         permanent: true,
       },
+      ...buildIaRedirectEntries(),
     ];
   },
   async headers() {
