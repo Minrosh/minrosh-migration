@@ -4,9 +4,8 @@ import { WHATSAPP_LEAD_MESSAGE, buildWhatsAppSameAsUrl, buildWhatsAppUrl } from 
 import { sameAsUrlsForSchema } from "../lib/social-public.js";
 
 describe("phone helpers", () => {
-  it("builds E.164 tel hrefs for Australian numbers", () => {
+  it("builds E.164 tel href for the MinRosh number", () => {
     expect(telHref("0478 100 542")).toBe("tel:+61478100542");
-    expect(telHref("0481 706 474")).toBe("tel:+61481706474");
     expect(phoneDigits("0478 100 542")).toBe("0478100542");
   });
 });
@@ -21,10 +20,9 @@ describe("whatsapp prefill", () => {
     expect(buildWhatsAppSameAsUrl("61478100542")).toBe("https://wa.me/61478100542");
     const sameAs = sameAsUrlsForSchema({
       whatsapp: "61478100542",
-      whatsappSecondary: "61481706474",
       social: { facebook: "https://www.facebook.com/example/" },
     });
-    expect(sameAs).toContain("https://wa.me/61478100542");
+    expect(sameAs).toEqual(["https://www.facebook.com/example/", "https://wa.me/61478100542"]);
     expect(sameAs.every((u) => !u.includes("?text="))).toBe(true);
   });
 });

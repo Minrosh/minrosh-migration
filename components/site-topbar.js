@@ -9,7 +9,7 @@ import { SiteSocialIcons } from "./site-social-icons";
 
 export function SiteTopbar({ siteData }) {
   const destinationPickerRef = useRef(null);
-  const topbarBrand = { ...siteData.brand, whatsappSecondary: "" };
+  const topbarBrand = siteData.brand;
   const supportEmailLabel = String(siteData?.brand?.email || "").trim();
 
   function closeDestinationPicker() {
@@ -46,16 +46,8 @@ export function SiteTopbar({ siteData }) {
             {supportEmailLabel || "Email support"}
           </Link>
           {siteData?.brand?.phone ? (
-            <a href={telHref(siteData.brand.phone)} aria-label={`Primary phone ${siteData.brand.phone}`}>
+            <a href={telHref(siteData.brand.phone)} aria-label={`Phone ${siteData.brand.phone}`}>
               {siteData.brand.phone}
-            </a>
-          ) : null}
-          {siteData?.brand?.phoneSecondary ? (
-            <a
-              href={telHref(siteData.brand.phoneSecondary)}
-              aria-label={`Alternate phone ${siteData.brand.phoneSecondary}`}
-            >
-              {siteData.brand.phoneSecondary}
             </a>
           ) : null}
         </div>

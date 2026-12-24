@@ -45,7 +45,7 @@ function IconWhatsApp() {
  */
 export function SiteHeaderMobileUtilities({ brand, whatsappHref = "" }) {
   const destinationPickerRef = useRef(null);
-  const topbarBrand = { ...brand, whatsappSecondary: "" };
+  const topbarBrand = brand;
   const showWhatsApp = typeof whatsappHref === "string" && /wa\.me\/\d+/.test(whatsappHref);
 
   function closeDestinationPicker() {

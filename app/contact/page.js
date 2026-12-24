@@ -95,23 +95,12 @@ export default function ContactPage() {
               </div>
               {siteData.brand.phone ? (
                 <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
-                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Primary phone</p>
+                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Phone</p>
                   <a
                     href={telHref(siteData.brand.phone)}
                     className="mt-1 block text-sm font-medium text-brand-plum/75 transition-colors hover:text-brand-rose"
                   >
                     {siteData.brand.phone}
-                  </a>
-                </div>
-              ) : null}
-              {siteData.brand.phoneSecondary ? (
-                <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
-                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Alternate phone</p>
-                  <a
-                    href={telHref(siteData.brand.phoneSecondary)}
-                    className="mt-1 block text-sm font-medium text-brand-plum/75 transition-colors hover:text-brand-rose"
-                  >
-                    {siteData.brand.phoneSecondary}
                   </a>
                 </div>
               ) : null}

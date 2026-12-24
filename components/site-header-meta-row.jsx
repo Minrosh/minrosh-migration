@@ -31,10 +31,8 @@ export function SiteHeaderMetaRow({ siteData }) {
   const email = String(siteData?.brand?.email || "").trim();
   const supportEmailLabel = email;
   const phoneRaw = String(siteData?.brand?.phone || "").trim();
-  const phoneSecondary = String(siteData?.brand?.phoneSecondary || "").trim();
   const primaryTel = phoneRaw ? buildTelHref(phoneRaw) : "";
-  const secondaryTel = phoneSecondary ? buildTelHref(phoneSecondary) : "";
-  const topbarBrand = { ...siteData.brand, whatsappSecondary: "" };
+  const brand = siteData.brand;
 
   return (
     <div className="site-header__meta-row" aria-label="Destinations and contact">
@@ -53,25 +51,15 @@ export function SiteHeaderMetaRow({ siteData }) {
           </Link>
         ) : null}
         {primaryTel ? (
-          <a href={primaryTel} className="site-header__meta-contact-link" aria-label={`Primary phone ${phoneRaw}`}>
+          <a href={primaryTel} className="site-header__meta-contact-link" aria-label={`Phone ${phoneRaw}`}>
             {phoneIcon}
             <span>{phoneRaw}</span>
           </a>
         ) : null}
-        {secondaryTel ? (
-          <a
-            href={secondaryTel}
-            className="site-header__meta-contact-link"
-            aria-label={`Alternate phone ${phoneSecondary}`}
-          >
-            {phoneIcon}
-            <span>{phoneSecondary}</span>
-          </a>
-        ) : null}
       </div>
-      {listPublicSocialIcons(topbarBrand).length ? (
+      {listPublicSocialIcons(brand).length ? (
         <div className="site-header__meta-social" aria-label="Social">
-          <SiteSocialIcons brand={topbarBrand} variant="topbar" />
+          <SiteSocialIcons brand={brand} variant="topbar" />
         </div>
       ) : null}
     </div>

@@ -364,16 +364,11 @@ async function main() {
 
   const phoneText = `Phone: ${brand.phone || "0478 100 542"}`;
   page.drawText(phoneText, { x: rightX + 42, y: 62, size: 9.2, font: fontBold, color: BRAND_PLUM });
-  addLink(pdfDoc, page, rightX + 42, 58, 110, 16, `tel:${String(brand.phone || "0478100542").replace(/\s+/g, "")}`);
-  if (brand.phoneSecondary) {
-    const altText = `Alternate: ${brand.phoneSecondary}`;
-    page.drawText(altText, { x: rightX + 164, y: 62, size: 9.2, font: fontBold, color: BRAND_PLUM });
-    addLink(pdfDoc, page, rightX + 164, 58, 118, 16, `tel:${String(brand.phoneSecondary).replace(/\s+/g, "")}`);
-  }
-  const whatsappNumber = brand.whatsapp || String(brand.phone || "0478100542").replace(/\D+/g, "");
+  addLink(pdfDoc, page, rightX + 42, 58, 110, 16, "tel:+61478100542");
+  const whatsappNumber = brand.whatsapp || "61478100542";
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Hi%20MinRosh%20Migration,%20I%20would%20like%20help%20with%20my%20visa%20pathway.`;
-  page.drawText("WhatsApp: message us", { x: rightX + 294, y: 62, size: 9.2, font: fontBold, color: BRAND_PLUM });
-  addLink(pdfDoc, page, rightX + 294, 58, 112, 16, whatsappUrl);
+  page.drawText("WhatsApp: message us", { x: rightX + 164, y: 62, size: 9.2, font: fontBold, color: BRAND_PLUM });
+  addLink(pdfDoc, page, rightX + 164, 58, 112, 16, whatsappUrl);
 
   page.drawText("General information only. This brochure does not constitute legal or migration advice.", {
     x: margin,

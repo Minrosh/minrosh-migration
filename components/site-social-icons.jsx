@@ -92,7 +92,6 @@ function SocialGlyph({ id }) {
     case "tiktok":
       return <IconTikTok />;
     case "whatsapp":
-    case "whatsapp-secondary":
       return <IconWhatsApp />;
     default:
       return null;

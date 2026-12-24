@@ -31,15 +31,8 @@ export function SiteFooterInteractive({ brand, children }) {
             Email support via contact page
           </Link>
           {brand.phone ? (
-            <a href={telHref(brand.phone)} aria-label={`Primary phone ${brand.phone}`}>
+            <a href={telHref(brand.phone)} aria-label={`Phone ${brand.phone}`}>
               {brand.phone}
-              <span className="sr-only"> (primary)</span>
-            </a>
-          ) : null}
-          {brand.phoneSecondary ? (
-            <a href={telHref(brand.phoneSecondary)} aria-label={`Alternate phone ${brand.phoneSecondary}`}>
-              {brand.phoneSecondary}
-              <span className="sr-only"> (alternate)</span>
             </a>
           ) : null}
         </div>
