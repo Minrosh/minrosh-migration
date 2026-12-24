@@ -1,11 +1,11 @@
-import siteDataStatic from "../../data/site.json";
-import { BreadcrumbsNav } from "../../components/breadcrumbs-nav";
-import { SiteShell } from "../../components/site-shell";
-import { StructuredData } from "../../components/structured-data";
-import { ImmigrationNewsHub } from "../../components/immigration-news/immigration-news-hub";
-import { getHomeSiteData } from "../../lib/home-site-data";
-import { getNewsData } from "../../lib/news-data";
-import { buildMetadata, breadcrumbJsonLd } from "../../lib/seo";
+import siteDataStatic from "@/data/site.json";
+import { BreadcrumbsNav } from "@/components/breadcrumbs-nav";
+import { SiteShell } from "@/components/site-shell";
+import { StructuredData } from "@/components/structured-data";
+import { ImmigrationNewsHub } from "@/components/immigration-news/immigration-news-hub";
+import { getHomeSiteData } from "@/lib/home-site-data";
+import { getNewsData } from "@/lib/news-data";
+import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 
 export const revalidate = 60;
 
