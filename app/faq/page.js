@@ -2,7 +2,7 @@ import siteData from "../../data/site.json";
 import { ContentPage } from "../../components/content-page";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
-import { buildMetadata, breadcrumbJsonLd, faqJsonLd, webPageSpeakableJsonLd } from "../../lib/seo";
+import { buildMetadata, breadcrumbJsonLd, webPageSpeakableJsonLd } from "../../lib/seo";
 import { mergedFaqItems } from "../../lib/intelligence/faq";
 
 export const metadata = buildMetadata({
@@ -64,7 +64,6 @@ export default function FAQPage() {
             { name: "Home", path: "/" },
             { name: "FAQ", path: "/faq" },
           ]),
-          faqJsonLd(faqItems),
           webPageSpeakableJsonLd({
             path: "/faq",
             title: "Migration FAQ | MinRosh Migration",

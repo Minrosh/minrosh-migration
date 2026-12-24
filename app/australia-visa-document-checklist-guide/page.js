@@ -3,7 +3,7 @@ import seoPages from "../../data/seo-pages.json";
 import { ContentPage } from "../../components/content-page";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
-import { articleJsonLd, breadcrumbJsonLd, buildMetadata, faqJsonLd } from "../../lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 import { PageHeroStrip } from "../../components/ui/page-hero-strip";
 import { CONVERSION_PREMIUM_PRIMARY_CTA_CLASS } from "../../lib/conversion-premium-cta-class";
 
@@ -38,7 +38,6 @@ export default function DocumentChecklistGuidePage() {
           { name: guideData.title, path: guideData.path },
         ])}
       />
-      <StructuredData data={faqJsonLd(guideData.faq)} />
       <StructuredData
         data={articleJsonLd({
           title: guideData.title,

@@ -5,7 +5,7 @@ import { ContentPage } from "../../components/content-page";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
 import { PremiumPageShell } from "../../components/premium";
-import { articleJsonLd, breadcrumbJsonLd, buildMetadata, faqJsonLd } from "../../lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 import "../home.css";
 
 const guideData = seoPages.guidePages.australianVisasOfficialSources;
@@ -26,7 +26,6 @@ export default function AustralianVisasOfficialSourcesPage() {
           { name: guideData.title, path: guideData.path },
         ])}
       />
-      <StructuredData data={faqJsonLd(guideData.faq)} />
       <StructuredData
         data={articleJsonLd({
           title: guideData.title,

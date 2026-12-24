@@ -3,7 +3,7 @@ import seoPages from "../../data/seo-pages.json";
 import { ContentPage } from "../../components/content-page";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
-import { articleJsonLd, breadcrumbJsonLd, buildMetadata, faqJsonLd } from "../../lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 
 const guideData = seoPages.guidePages.countryComparisonGuide;
 
@@ -28,7 +28,6 @@ export default function CountryComparisonGuidePage() {
           { name: guideData.title, path: guideData.path },
         ])}
       />
-      <StructuredData data={faqJsonLd(guideData.faq)} />
       <StructuredData
         data={articleJsonLd({
           title: guideData.title,

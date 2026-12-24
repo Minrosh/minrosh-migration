@@ -14,6 +14,19 @@ const pagesThatDelegateFaqSchema = [
   "app/migration-sri-lanka-to-australia/page.js",
   "app/education-consultation/page.js",
   "app/destinations/[slug]/[section]/page.js",
+  "app/faq/page.js",
+  "app/australian-visas-official-sources/page.js",
+  "app/partner-visa-australia-guide/page.js",
+  "app/partner-visa-820-801-guide/page.js",
+  "app/partner-visa-309-100-guide/page.js",
+  "app/student-visa-australia-requirements/page.js",
+  "app/skilled-migration-australia-points-guide/page.js",
+  "app/australia-visa-fees-and-costs-guide/page.js",
+  "app/australia-visa-processing-times-guide/page.js",
+  "app/australia-visa-document-checklist-guide/page.js",
+  "app/australia-vs-canada-migration-guide/page.js",
+  "app/visa-refusal-help-australia-and-aat-migration-appeal-guide/page.js",
+  "app/immigration-lawyer-australia-vs-registered-migration-agent-guide/page.js",
 ];
 
 describe("private upload metadata", () => {
