@@ -81,7 +81,7 @@
     ],
     "heroImage": {
       "src": "/images/team-office-real.jpg",
-      "alt": "Migration consultation discussion"
+      "alt": "General information discussion"
     }
   },
   "student": {
@@ -124,7 +124,7 @@
       { "title": "Australia migration hub", "href": "/destinations/australia" },
       { "title": "Student visa Australia", "href": "/student-visa-australia" },
       { "title": "Student cost planner", "href": "/tools/student-country-cost-planner" },
-      { "title": "Education consultation", "href": "/destinations/australia/education" }
+      { "title": "Education course enquiry", "href": "/destinations/australia/education" }
     ],
     "heroImage": {
       "src": "/images/brisbane-skyline.jpg",
@@ -132,7 +132,7 @@
     }
   },
   "education": {
-    "metaTitle": "Australia education consultation | courses and study planning",
+    "metaTitle": "Australia education course enquiry | courses and study planning",
     "metaDescription": "Education and course planning for Australia with migration awareness: institution choice, genuine student factors, and alignment with study visa requirements.",
     "eyebrow": "Australia · Education",
     "headline": "Education planning for Australia",
@@ -156,7 +156,7 @@
     "faq": [],
     "related": [
       { "title": "Australia migration hub", "href": "/destinations/australia" },
-      { "title": "Global education consultation", "href": "/education-consultation" },
+      { "title": "Global education course enquiry", "href": "/education-consultation" },
       { "title": "Australia student visa", "href": "/destinations/australia/student" }
     ],
     "heroImage": {
@@ -280,7 +280,7 @@
     "sections": [
       {
         "title": "Fastest ways to reach us",
-        "body": "Use the enquiry form on the main contact page, book a consultation online, or message via WhatsApp for quick triage. Include your occupation or relationship context in one line so we can route you efficiently."
+        "body": "Use the enquiry form on the main contact page, book an information session online, or message via WhatsApp for a general question. Include your occupation or relationship context in one line so we can route you efficiently."
       }
     ],
     "faq": [],

@@ -224,7 +224,7 @@ export function StudentCountryCostPlannerClient({ disclaimer, defaultCountryId =
             }
             className="btn btn-primary inline-flex min-h-[48px] w-full items-center justify-center rounded-full sm:w-auto"
           >
-            Book education consultation
+            Education course enquiry
           </Link>
         </div>
       ) : null}

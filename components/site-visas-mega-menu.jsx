@@ -31,7 +31,7 @@ const COLUMNS = [
     badge: "W",
     links: [
       { href: "/student-visa-australia", label: "Student visa (subclass 500)" },
-      { href: "/education-consultation", label: "Education consultation" },
+      { href: "/education-consultation", label: "Education course enquiry" },
       { href: "/employer-sponsored-visas", label: "Employer-sponsored visas" },
       { href: "/visitor-visas", label: "Visitor visas" },
     ],
@@ -99,16 +99,16 @@ export function SiteVisasMegaMenu() {
   return (
     <details ref={menuRef} className="visas-mega">
       <summary className="visas-mega__summary">
-        Popular routes
+        Visas
         <span className="visas-mega__chevron" aria-hidden="true" />
       </summary>
       <div className="visas-mega__panel" role="region" aria-label="Australian visa pathways">
         <div className="visas-mega__hero">
-          <p className="visas-mega__hero-label">Category navigator</p>
-          <h3 className="visas-mega__hero-title">Find the right visa lane in under a minute</h3>
+          <p className="visas-mega__hero-label">Visa pathways</p>
+          <h3 className="visas-mega__hero-title">Browse categories with official-source clarity</h3>
           <p className="visas-mega__hero-copy">
-            Choose the lane that matches your intent, then move with official-source clarity and a
-            practical next step.
+            Choose the lane that matches your intent, then continue with public information and a
+            practical next step — not personalised visa advice.
           </p>
         </div>
         <div className="visas-mega__grid">

@@ -19,6 +19,7 @@ import { getFirst14Days, getStudentJobBoardAu, getTransportGuide } from "../../.
 import { LifestyleExperienceBlock } from "../../../../components/lifestyle/lifestyle-experience-block";
 import { DestinationOutcomeSimulator } from "../../../../components/destination-outcome-simulator";
 import { DestinationConfidenceStrip } from "../../../../components/destination-confidence-strip";
+import { DestinationSectionSubnav } from "../../../../components/destinations/destination-section-subnav";
 
 /** Soft-disabled: confidence / outcome framing is not compliant for public no-MARN mode. */
 const SHOW_DESTINATION_CONFIDENCE_TOOLS = false;
@@ -100,6 +101,7 @@ export default async function DestinationSectionPage({ params }) {
       {jsonLd.map((item, i) => (
         <StructuredData key={i} data={item} />
       ))}
+      <DestinationSectionSubnav slug={slug} name={hub.name} currentSection={section} />
       <ContentPage
         eyebrow={data.eyebrow}
         title={data.headline}

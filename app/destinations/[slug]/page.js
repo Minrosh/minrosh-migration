@@ -24,6 +24,7 @@ import { DestinationConfidenceStrip } from "../../../components/destination-conf
 const SHOW_DESTINATION_CONFIDENCE_TOOLS = false;
 const SHOW_DESTINATION_ROUTE_STRATEGY_TOOLS = false;
 import { DestinationPlanningBlocks } from "../../../components/destinations/destination-planning-blocks";
+import { DestinationSectionSubnav } from "../../../components/destinations/destination-section-subnav";
 import destinationPlanningBlocks from "../../../data/destination-planning-blocks.json";
 
 export function generateStaticParams() {
@@ -85,6 +86,7 @@ export default async function DestinationPage({ params }) {
           { name: page.name, path },
         ])}
       />
+      <DestinationSectionSubnav slug={slug} name={page.name} />
       <ContentPage
         eyebrow={`${page.name} hub`}
         title={page.headline}

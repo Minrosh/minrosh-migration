@@ -128,12 +128,12 @@ const contextualPrompts = {
   partner: [
     "What evidence should we gather first?",
     "Partner visa page",
-    "Book a consultation",
+    "Book an information session",
     "Compare partner vs prospective marriage",
   ],
   student: [
     "Student visa requirements",
-    "Education consultation",
+    "Education course enquiry",
     "Course selection and visa timing",
     "Post-study pathways",
   ],

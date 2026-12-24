@@ -75,7 +75,7 @@ export default async function ImmigrationNewsArticlePage({ params }) {
               </a>
             ) : null}
             <Link href="/book-information-session" className="btn btn-ghost min-h-[48px] touch-manipulation">
-              Book a consultation
+              Book an information session
             </Link>
             <Link href="/immigration-news" className="btn btn-ghost min-h-[48px] touch-manipulation">
               All news

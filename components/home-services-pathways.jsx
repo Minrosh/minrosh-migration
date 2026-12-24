@@ -9,8 +9,8 @@ const TILES = [
     tone: "rose",
   },
   {
-    title: "Student Visa & Education Consultation",
-    body: "Course and student-category orientation with education enquiry support where offered—not visa application assistance.",
+    title: "Student Visas",
+    body: "Student-category orientation with links to official requirements themes—not visa application assistance.",
     href: "/student-visa-australia",
     cta: "Student visa hub",
     tone: "cream",
@@ -35,6 +35,13 @@ const TILES = [
     href: "/visitor-visas",
     cta: "Visitor visas",
     tone: "white",
+  },
+  {
+    title: "Education Course Enquiry",
+    body: "Course and admissions administrative support where offered. Separate from personalised visa advice.",
+    href: "/education-consultation",
+    cta: "Education course enquiry",
+    tone: "cream",
   },
 ];
 

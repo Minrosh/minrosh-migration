@@ -9,6 +9,15 @@ describe("buildContentSecurityPolicy", () => {
     expect(csp).not.toContain("nonce-");
   });
 
+  it("public connect-src allows GA4 and Cloudflare Insights beacons", () => {
+    const csp = buildContentSecurityPolicy(null, { production: true, mode: "public" });
+    expect(csp).toContain("https://www.google-analytics.com");
+    expect(csp).toContain("https://*.google-analytics.com");
+    expect(csp).toContain("https://analytics.google.com");
+    expect(csp).toContain("https://www.googletagmanager.com");
+    expect(csp).toContain("https://*.cloudflareinsights.com");
+  });
+
   it("admin mode uses nonce and strict-dynamic", () => {
     const csp = buildContentSecurityPolicy("abc123", { production: true, mode: "admin" });
     expect(csp).toContain("script-src 'self' 'nonce-abc123' 'strict-dynamic'");

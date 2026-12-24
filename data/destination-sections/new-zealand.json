@@ -131,7 +131,7 @@
     }
   },
   "education": {
-    "metaTitle": "New Zealand education consultation | courses and visas",
+    "metaTitle": "New Zealand education course enquiry | courses and visas",
     "metaDescription": "Course and institution planning for New Zealand with visa awareness: offers of place, costs, and student visa alignment.",
     "eyebrow": "New Zealand · Education",
     "headline": "Education planning for New Zealand",
@@ -155,11 +155,11 @@
     "faq": [],
     "related": [
       { "title": "New Zealand student visa", "href": "/destinations/new-zealand/student" },
-      { "title": "Global education consultation", "href": "/education-consultation" }
+      { "title": "Global education course enquiry", "href": "/education-consultation" }
     ],
     "heroImage": {
       "src": "/images/team-office-real.jpg",
-      "alt": "Education consultation"
+      "alt": "Education course enquiry discussion"
     }
   },
   "updates": {
@@ -273,7 +273,7 @@
     "sections": [
       {
         "title": "Reach MinRosh",
-        "body": "Use the main contact page for the enquiry form, or book a consultation directly. Mention New Zealand in your message so we route you efficiently."
+        "body": "Use the main contact page for the enquiry form, or book an information session. Mention New Zealand in your message so we route you efficiently."
       },
       {
         "title": "What to include in your first enquiry",

@@ -56,7 +56,7 @@ export default function PartnerVisaGuidePage() {
         faq={guideData.faq}
         related={[
           guideData.relatedService,
-          { href: "/contact", title: "Book a consultation" },
+          { href: "/contact", title: "General information enquiry" },
           { href: "/student-visa-australia-requirements", title: "Student visa requirements guide" },
         ]}
       />

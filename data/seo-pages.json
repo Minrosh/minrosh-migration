@@ -481,7 +481,7 @@
           "bullets": [
             "Separate “popular courses” from pathways that match your occupation story",
             "Understand work limits and course attendance conditions before you commit",
-            "Book an education consultation if study is part of your strategy"
+            "Use an education course enquiry if study is part of your longer-term plan"
           ]
         },
         {
@@ -588,7 +588,7 @@
           ]
         },
         {
-          "title": "When a consultation makes sense",
+          "title": "When an information session helps",
           "body": "An information session can point to official employer-sponsored pages if you are researching the topic. MinRosh does not assess whether sponsorship is realistic. For personalised advice, contact a registered migration agent or Australian legal practitioner."
         },
         {
@@ -839,7 +839,7 @@
         }
       ],
       "relatedService": {
-        "title": "Book a consultation",
+        "title": "Book an information session",
         "href": "/book-information-session"
       }
     },
@@ -1199,7 +1199,7 @@
         }
       ],
       "relatedService": {
-        "title": "Book a consultation for a tailored cost plan",
+        "title": "Book an information session for a cost discussion",
         "href": "/book-information-session"
       }
     },
@@ -1376,7 +1376,7 @@
         }
       ],
       "relatedService": {
-        "title": "Book a country-comparison consultation",
+        "title": "Book a country-comparison information session",
         "href": "/book-information-session"
       }
     },
@@ -1510,7 +1510,7 @@
         }
       ],
       "relatedService": {
-        "title": "Book a migration consultation",
+        "title": "Book an information session",
         "href": "/book-information-session"
       }
     }

@@ -134,7 +134,7 @@
     }
   },
   "education": {
-    "metaTitle": "Canada education consultation | DLI and study permits",
+    "metaTitle": "Canada education course enquiry | DLI and study permits",
     "metaDescription": "Course and institution planning for Canada with study permit awareness. Confirm designated learning institutions and funds on IRCC.",
     "eyebrow": "Canada · Education",
     "headline": "Education planning for Canada",
@@ -158,7 +158,7 @@
     "faq": [],
     "related": [
       { "title": "Canada student", "href": "/destinations/canada/student" },
-      { "title": "Global education consultation", "href": "/education-consultation" }
+      { "title": "Global education course enquiry", "href": "/education-consultation" }
     ],
     "heroImage": {
       "src": "/images/team-office-real.jpg",
@@ -276,7 +276,7 @@
     "sections": [
       {
         "title": "Ways to connect",
-        "body": "Use /contact for the form or book a consultation. Mention Canada in the subject or first line."
+        "body": "Use /contact for the form or book an information session. Mention Canada in the subject or first line."
       },
       {
         "title": "What to include in your first message",

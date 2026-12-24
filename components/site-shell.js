@@ -5,7 +5,6 @@ import { SiteHeaderNav } from "./site-header-nav";
 import { SitePublicStickyHeader } from "./site-public-sticky-header";
 import { SiteHeaderMobileUtilities } from "./site-header-mobile-utilities";
 import { SiteMobileTabBar } from "./site-mobile-tab-bar";
-import { getDestinationNavLinks } from "../lib/destination-nav";
 import { GLOBAL_HEADER_PRIMARY_LINKS } from "../lib/public-indexable-routes";
 import { buildWhatsAppUrl, WHATSAPP_LEAD_MESSAGE } from "../lib/whatsapp-prefill";
 import { MarketingHeadExtras } from "./marketing-head-extras";
@@ -13,41 +12,34 @@ import { MarketingHeadExtras } from "./marketing-head-extras";
 const globalPrimaryLinks = GLOBAL_HEADER_PRIMARY_LINKS;
 
 /**
+ * Unified marketing chrome for all public pages (including destination hubs).
+ * Destination-local section links live in {@link DestinationSectionSubnav}, not the global header.
+ *
  * @param {object} props
- * @param {{ slug: string, name: string } | null} [props.destinationContext] — when set, primary nav targets /destinations/[slug]/…
- * @param {"au" | "neutral"} [props.headerBackdrop] — Australia-style hero vs neutral header image
+ * @param {{ slug: string, name: string } | null} [props.destinationContext] — reserved for page context; does not swap primary nav
+ * @param {"au" | "neutral" | "none"} [props.headerBackdrop] — ignored; premium glass header is always used
  */
 export function SiteShell({
   siteData,
   currentPath,
   children,
-  destinationContext = null,
-  headerBackdrop: initialHeaderBackdrop = "au",
+  destinationContext: _destinationContext = null,
+  headerBackdrop: _headerBackdrop = "none",
 }) {
   const primaryWhatsAppUrl = buildWhatsAppUrl(siteData.brand.whatsapp, WHATSAPP_LEAD_MESSAGE);
   const publicBrand = { ...siteData.brand, email: "" };
-  const navLinks = destinationContext
-    ? getDestinationNavLinks(destinationContext.slug)
-    : globalPrimaryLinks;
+  const navLinks = globalPrimaryLinks;
   const brandHref = "/";
   const brandAria = "Go to MinRosh homepage";
 
   const isPremiumHome = currentPath === "/";
-  const usePremiumHeader = !destinationContext;
-  const headerBackdrop = usePremiumHeader ? "none" : initialHeaderBackdrop;
-
-  const backdropModifier =
-    headerBackdrop === "neutral"
-      ? "site-header--backdrop-neutral"
-      : headerBackdrop === "none"
-        ? "site-header--backdrop-none"
-        : "site-header--backdrop-au";
+  const backdropModifier = "site-header--backdrop-none";
 
   const shellClassName = [
     "portal-shell",
     "portal-shell--mobile-tab-bar",
     isPremiumHome ? "portal-shell--premium-home" : "",
-    usePremiumHeader ? "portal-shell--premium-header" : "",
+    "portal-shell--premium-header",
   ]
     .filter(Boolean)
     .join(" ");
@@ -81,17 +73,15 @@ export function SiteShell({
               <strong className="brand__name text-brand-plum">
                 {siteData.brand.name}
               </strong>
-              {usePremiumHeader ? (
-                <span className="brand__tagline">
-                  Independent migration information and education support.
-                </span>
-              ) : null}
+              <span className="brand__tagline">
+                Independent migration information and education support.
+              </span>
             </span>
           </Link>
           <SiteHeaderNav
             navLinks={navLinks}
             currentPath={currentPath}
-            enableVisaMega={!destinationContext}
+            enableVisaMega
           />
         </div>
         <SiteHeaderMobileUtilities brand={publicBrand} whatsappHref={primaryWhatsAppUrl} />

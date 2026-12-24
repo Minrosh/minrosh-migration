@@ -43,6 +43,6 @@ describe("student-planner", () => {
     expect(plan.monthlyLivingEstimate).toBeGreaterThan(0);
     expect(plan.fortnightlyIncomeEstimate).toBeGreaterThan(0);
     expect(plan.prPathwayNote.toLowerCase()).not.toContain("guaranteed");
-    expect(plan.recommendedNextStep).toMatch(/consultation/i);
+    expect(plan.recommendedNextStep).toMatch(/education course enquiry/i);
   });
 });

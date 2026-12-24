@@ -6048,9 +6048,59 @@ body:has(#main-content) .loading-screen--route-boundary {
     display: inline-flex;
   }
 
-  /* Bottom tab bar duplicates primary destinations; hide redundant drawer trigger. */
+  /*
+   * Keep hamburger with the tab bar: tabs cover four primary destinations;
+   * the drawer exposes Visas pathways + destinations + Enquire.
+   */
   .portal-shell--mobile-tab-bar .menu-toggle {
-    display: none !important;
+    display: inline-flex;
+  }
+
+  .site-nav__link--visas-mobile {
+    display: flex;
+  }
+
+  .site-nav__mobile-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 4px 4px;
+    border-top: 1px solid rgba(61, 36, 50, 0.08);
+  }
+
+  .site-nav__mobile-extra-label {
+    margin: 8px 0 0;
+    padding-inline: 10px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(61, 36, 50, 0.55);
+  }
+
+  .site-nav__mobile-extra-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+
+  .site-nav__mobile-extra-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(251, 246, 244, 0.9);
+    color: #3d2432;
+    font-size: 0.875rem;
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  .site-nav__mobile-extra-link:hover,
+  .site-nav__mobile-extra-link:focus-visible {
+    background: rgba(136, 19, 55, 0.08);
+    color: #881337;
   }
 
   .site-nav__backdrop {
@@ -7304,6 +7354,62 @@ body.immersive-theme {
   display: none;
 }
 
+.site-nav__link--visas-mobile {
+  display: none;
+}
+
+.site-nav__mobile-extra {
+  display: none;
+}
+
+/* Destination in-page section strip (unified global header keeps destinations local). */
+.destination-section-subnav {
+  position: sticky;
+  top: var(--site-header-chrome-height, var(--header-height, 88px));
+  z-index: 40;
+  border-bottom: 1px solid rgba(61, 36, 50, 0.08);
+  background: rgba(255, 253, 251, 0.94);
+}
+
+.destination-section-subnav__inner {
+  display: flex;
+  gap: 6px;
+  max-width: var(--content-max, 1120px);
+  margin-inline: auto;
+  padding: 8px var(--content-pad, 1.25rem);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.destination-section-subnav__link {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  color: rgba(61, 36, 50, 0.78);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.destination-section-subnav__link:hover,
+.destination-section-subnav__link:focus-visible {
+  background: rgba(251, 246, 244, 0.95);
+  color: #3d2432;
+}
+
+.destination-section-subnav__link.is-active {
+  background: rgba(136, 19, 55, 0.08);
+  border-color: rgba(136, 19, 55, 0.18);
+  color: #881337;
+}
+
 @media (min-width: 921px) {
   .site-nav__group--main {
     overflow: visible;
@@ -7313,6 +7419,14 @@ body.immersive-theme {
     display: flex;
     align-items: center;
     flex-shrink: 0;
+  }
+
+  .site-nav__link--visas-mobile {
+    display: none !important;
+  }
+
+  .site-nav__mobile-extra {
+    display: none !important;
   }
 
   /*

@@ -4,17 +4,27 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SiteVisasMegaMenu } from "./site-visas-mega-menu";
+import { TOPBAR_DESTINATION_LINKS } from "@/lib/destination-topbar-links";
 
 /** Collapsed into desktop mega menu when `enableVisaMega` is true. */
 const VISA_HUB_PATHS = new Set(["/skilled-migration", "/partner-visa-australia", "/student-visa-australia"]);
 
+const MOBILE_VISA_LINKS = [
+  { href: "/australian-visas-official-sources", label: "Visa list & official sources" },
+  { href: "/skilled-migration", label: "Skilled migration" },
+  { href: "/partner-visa-australia", label: "Partner visa" },
+  { href: "/student-visa-australia", label: "Student visa" },
+  { href: "/employer-sponsored-visas", label: "Employer-sponsored" },
+  { href: "/visitor-visas", label: "Visitor visas" },
+  { href: "/popular-routes", label: "Popular routes hub" },
+];
+
 /**
- * Primary navigation for marketing pages (SiteShell): hamburger + drawer (“More”) on small
- * viewports, horizontal nav from 921px up.
+ * Primary navigation for marketing pages (SiteShell): hamburger + drawer on small
+ * viewports, horizontal nav + Visas mega menu from 921px up.
  */
 export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [currentHash, setCurrentHash] = useState("");
   const menuToggleRef = useRef(null);
   const navRef = useRef(null);
   const pathname = usePathname();
@@ -30,15 +40,13 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
   }, [menuOpen]);
 
   useEffect(() => {
-    // Route changes should always reset drawer state + scroll lock.
     setMenuOpen(false);
   }, [pathname]);
 
   useEffect(() => {
     if (!menuOpen) return;
     const nav = navRef.current;
-    const first =
-      nav?.querySelector?.("a[href], button:not([disabled])") || null;
+    const first = nav?.querySelector?.("a[href], button:not([disabled])") || null;
     window.requestAnimationFrame(() => {
       first?.focus?.();
     });
@@ -57,32 +65,9 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    const syncHash = () => setCurrentHash(window.location.hash || "");
-    syncHash();
-  }, []);
-
-  /** Tab bar shell hides the hamburger at <=920px; ensure the drawer cannot stay open crossing breakpoints. */
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    const mq = window.matchMedia("(max-width: 920px)");
-    function onViewportChange() {
-      if (mq.matches) setMenuOpen(false);
-    }
-    onViewportChange();
-    mq.addEventListener("change", onViewportChange);
-    return () => mq.removeEventListener("change", onViewportChange);
-  }, []);
-
   function closeMenu() {
     setMenuOpen(false);
     menuToggleRef.current?.focus?.();
-  }
-
-  function normalizeNavHref(href) {
-    if (!href) return href;
-    return href;
   }
 
   function isActiveNavHref(href) {
@@ -97,7 +82,6 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
-
   return (
     <>
       <button
@@ -106,7 +90,7 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
         className="menu-toggle touch-manipulation"
         aria-expanded={menuOpen ? "true" : "false"}
         aria-controls="site-header-primary-nav"
-        aria-label={menuOpen ? "Close more navigation" : "Open more navigation"}
+        aria-label={menuOpen ? "Close menu" : "Open menu"}
         onClick={() =>
           setMenuOpen((open) => {
             const next = !open;
@@ -125,7 +109,7 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
         <button
           type="button"
           className="site-nav__backdrop touch-manipulation"
-          aria-label="Close more navigation"
+          aria-label="Close menu"
           onClick={closeMenu}
         />
       ) : null}
@@ -137,7 +121,7 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
       >
         <div className="site-nav__group site-nav__group--main">
           {navLinks.map((link) => {
-            const normalizedHref = normalizeNavHref(link.href);
+            const normalizedHref = link.href;
             const isActive = isActiveNavHref(normalizedHref);
             const isVisaHub = VISA_HUB_PATHS.has(normalizedHref);
             const collapseDesktop = enableVisaMega && isVisaHub;
@@ -146,6 +130,19 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
             if (enableVisaMega && isPopularRoutes) {
               return (
                 <Fragment key={link.href}>
+                  <Link
+                    href={normalizedHref}
+                    scroll
+                    className={`site-nav__link site-nav__link--header site-nav__link--visas-mobile touch-manipulation ${
+                      isActive
+                        ? "is-active bg-brand-rose/10 text-brand-rose"
+                        : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
+                    }`}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(event) => handleNavClick(event, normalizedHref)}
+                  >
+                    Visas
+                  </Link>
                   <div className="site-nav__mega-host">
                     <SiteVisasMegaMenu />
                   </div>
@@ -168,21 +165,44 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
                   aria-current={isActive ? "page" : undefined}
                   onClick={(event) => handleNavClick(event, normalizedHref)}
                 >
-                  {isPopularRoutes && enableVisaMega ? (
-                    <span className="sr-only">Popular routes (opens pathway menu)</span>
-                  ) : (
-                    link.label
-                  )}
+                  {link.label}
                 </Link>
-                {enableVisaMega && isPopularRoutes ? (
-                  <div className="site-nav__mega-host">
-                    <SiteVisasMegaMenu />
-                  </div>
-                ) : null}
               </Fragment>
             );
           })}
         </div>
+
+        {enableVisaMega ? (
+          <div className="site-nav__mobile-extra" aria-label="Visas and destinations">
+            <p className="site-nav__mobile-extra-label">Visa pathways</p>
+            <div className="site-nav__mobile-extra-links">
+              {MOBILE_VISA_LINKS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="site-nav__mobile-extra-link touch-manipulation"
+                  onClick={(event) => handleNavClick(event, item.href)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+            <p className="site-nav__mobile-extra-label">Destinations</p>
+            <div className="site-nav__mobile-extra-links">
+              {TOPBAR_DESTINATION_LINKS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="site-nav__mobile-extra-link touch-manipulation"
+                  onClick={(event) => handleNavClick(event, item.href)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : null}
+
         <div className="site-nav__toolbar">
           <div className="site-nav__cta-cluster">
             <Link

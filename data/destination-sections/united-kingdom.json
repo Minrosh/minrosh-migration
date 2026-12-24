@@ -125,7 +125,7 @@
     }
   },
   "education": {
-    "metaTitle": "UK education consultation | CAS and study planning",
+    "metaTitle": "UK education course enquiry | CAS and study planning",
     "metaDescription": "Institution and course planning for the UK with Student route awareness. Confirm the current route rules on GOV.UK. General information only.",
     "eyebrow": "United Kingdom · Education",
     "headline": "Education planning for the United Kingdom",
@@ -149,7 +149,7 @@
     "faq": [],
     "related": [
       { "title": "UK student", "href": "/destinations/united-kingdom/student" },
-      { "title": "Global education consultation", "href": "/education-consultation" }
+      { "title": "Global education course enquiry", "href": "/education-consultation" }
     ],
     "heroImage": {
       "src": "/images/team-office-real.jpg",
@@ -267,7 +267,7 @@
     "sections": [
       {
         "title": "Connect",
-        "body": "Use the site contact form or book a consultation; note United Kingdom in your message."
+        "body": "Use the site contact form or book an information session; note United Kingdom in your message."
       },
       {
         "title": "What to include in your first enquiry",

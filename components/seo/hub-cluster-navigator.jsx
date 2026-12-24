@@ -26,7 +26,7 @@ const clusters = {
     links: [
       { href: "/student-visa-australia", label: "Student Visa Overview" },
       { href: "/student-visa-australia-requirements", label: "Visa Requirements" },
-      { href: "/education-consultation", label: "Book Education Consultation" },
+      { href: "/education-consultation", label: "Education course enquiry" },
     ]
   }
 };
