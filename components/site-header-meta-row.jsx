@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { TOPBAR_DESTINATION_LINKS } from "@/lib/destination-topbar-links";
+import { telHref as buildTelHref } from "@/lib/phone";
 import { listPublicSocialIcons } from "@/lib/social-public";
 import { SiteSocialIcons } from "./site-social-icons";
 
@@ -30,7 +31,9 @@ export function SiteHeaderMetaRow({ siteData }) {
   const email = String(siteData?.brand?.email || "").trim();
   const supportEmailLabel = email;
   const phoneRaw = String(siteData?.brand?.phone || "").trim();
-  const telHref = phoneRaw ? `tel:${phoneRaw.replace(/\s+/g, "")}` : "";
+  const phoneSecondary = String(siteData?.brand?.phoneSecondary || "").trim();
+  const primaryTel = phoneRaw ? buildTelHref(phoneRaw) : "";
+  const secondaryTel = phoneSecondary ? buildTelHref(phoneSecondary) : "";
   const topbarBrand = { ...siteData.brand, whatsappSecondary: "" };
 
   return (
@@ -49,10 +52,20 @@ export function SiteHeaderMetaRow({ siteData }) {
             <span>{supportEmailLabel}</span>
           </Link>
         ) : null}
-        {telHref ? (
-          <a href={telHref} className="site-header__meta-contact-link">
+        {primaryTel ? (
+          <a href={primaryTel} className="site-header__meta-contact-link" aria-label={`Primary phone ${phoneRaw}`}>
             {phoneIcon}
             <span>{phoneRaw}</span>
+          </a>
+        ) : null}
+        {secondaryTel ? (
+          <a
+            href={secondaryTel}
+            className="site-header__meta-contact-link"
+            aria-label={`Alternate phone ${phoneSecondary}`}
+          >
+            {phoneIcon}
+            <span>{phoneSecondary}</span>
           </a>
         ) : null}
       </div>

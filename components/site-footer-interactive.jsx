@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { telHref } from "../lib/phone";
 import { PublicFileImg } from "./public-file-img";
 import { NewsletterForm } from "./newsletter-form";
 import { SiteSocialIcons } from "./site-social-icons";
@@ -14,7 +15,7 @@ export function SiteFooterInteractive({ brand, children }) {
       <div className="site-footer__brand-col">
         <Link href="/" className="brand footer-brand" aria-label="Go to MinRosh homepage">
           <span className="brand__mark" aria-hidden="true">
-            <PublicFileImg src="/images/minrosh-logo.png" alt="MinRosh Migration logo" width={60} height={60} />
+            <PublicFileImg src="/images/minrosh-logo.v2.webp" alt="MinRosh Migration logo" width={60} height={60} />
           </span>
           <span className="brand__text">
             <strong>{brand.name}</strong>
@@ -22,13 +23,25 @@ export function SiteFooterInteractive({ brand, children }) {
           </span>
         </Link>
         <p className="site-footer__summary">
-          Clear migration information and education support for enquirers across Australia (and destination hubs worldwide).
+          General migration information from public sources, plus education-course enquiry support. Not immigration
+          assistance or legal advice.
         </p>
         <div className="site-footer__quick-contact">
           <Link href="/contact" aria-label="Open contact page for email enquiries">
             Email support via contact page
           </Link>
-          <a href={`tel:${brand.phone.replace(/\s+/g, "")}`}>{brand.phone}</a>
+          {brand.phone ? (
+            <a href={telHref(brand.phone)} aria-label={`Primary phone ${brand.phone}`}>
+              {brand.phone}
+              <span className="sr-only"> (primary)</span>
+            </a>
+          ) : null}
+          {brand.phoneSecondary ? (
+            <a href={telHref(brand.phoneSecondary)} aria-label={`Alternate phone ${brand.phoneSecondary}`}>
+              {brand.phoneSecondary}
+              <span className="sr-only"> (alternate)</span>
+            </a>
+          ) : null}
         </div>
         <SiteSocialIcons brand={brand} variant="footer" />
       </div>

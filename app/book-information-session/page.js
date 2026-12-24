@@ -106,6 +106,11 @@ export default function BookInformationSessionPage() {
             <strong>Brisbane (AEST)</strong>: Monday–Friday 7:00 pm–10:00 pm; Saturday–Sunday 9:00 am–10:00 pm (last
             start 9:30 pm Brisbane).
           </p>
+          <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-brand-plum/80">
+            Pricing note: an optional “first 15 minutes free” introductory offer may appear on the form. Any Stripe
+            checkout is only for a paid information/education discussion after that window — never for immigration
+            assistance. Confirm the amount before paying; MinRosh does not invent fees or claim regulated agent rates.
+          </p>
         </section>
 
         <section className="grid gap-6 lg:grid-cols-[1fr_1.1fr] lg:items-start">

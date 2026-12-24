@@ -12,7 +12,7 @@ export function AgentRegistrationStrip({ brand, variant = "default", compliance 
   const registerSearchUrl =
     brand.migrationAgentsRegisterSearchUrl ||
     cfg.authorisedProfessionalReferralUrl ||
-    "https://www.mara.gov.au/search-the-register-of-migration-agents/";
+    "https://portal.mara.gov.au/search-the-register-of-migration-agents/";
 
   return (
     <aside

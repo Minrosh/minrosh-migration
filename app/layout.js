@@ -90,9 +90,13 @@ export const metadata = {
     },
   },
   icons: {
-    icon: "/images/minrosh-logo.v2.webp",
+    icon: [
+      { url: "/images/minrosh-logo.svg", type: "image/svg+xml" },
+      { url: "/images/minrosh-logo.v2.webp", type: "image/webp" },
+      { url: "/images/minrosh-logo.png", type: "image/png" },
+    ],
     shortcut: "/images/minrosh-logo.v2.webp",
-    apple: "/images/minrosh-logo.v2.webp",
+    apple: "/images/minrosh-logo.png",
   },
   appleWebApp: {
     capable: true,

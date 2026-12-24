@@ -219,13 +219,13 @@
 .portal-shell--premium-home .home-hero-premium__fog-gradient {
   height: 100%;
   width: 100%;
-  --hero-fog-fade-end: 70%;
-  /* Solid white at the viewport left edge → transparent toward river / boat (image center). */
+  --hero-fog-fade-end: 72%;
+  /* Slightly stronger left wash so hero copy keeps contrast over the river photo. */
   background: linear-gradient(
     to right,
     #ffffff 0%,
-    rgba(255, 255, 255, 0.88) 18%,
-    rgba(255, 255, 255, 0.42) 46%,
+    rgba(255, 255, 255, 0.94) 16%,
+    rgba(255, 255, 255, 0.55) 42%,
     rgba(255, 255, 255, 0) var(--hero-fog-fade-end)
   );
   /* Mask clips composited output so blur fades with the wash (no hard card edge). */
@@ -526,11 +526,17 @@
 
 .portal-shell--premium-header .site-header.site-header--marketing.is-scrolled .site-header__chrome,
 .portal-shell--premium-home .site-header.site-header--marketing.is-scrolled .site-header__chrome {
-  background: transparent !important;
+  /* Soft fade bar behind the floating capsule when scrolled over light page content */
+  background: linear-gradient(
+    180deg,
+    rgba(251, 248, 244, 0.94) 0%,
+    rgba(251, 248, 244, 0.72) 55%,
+    rgba(251, 248, 244, 0) 100%
+  ) !important;
   border-bottom: none !important;
   box-shadow: none !important;
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
 }
 
 .portal-shell--premium-header .site-header__inner,
@@ -572,10 +578,16 @@
   .portal-shell--premium-header .site-header__inner,
   .portal-shell--premium-home .site-header__inner {
     border-radius: 1.25rem;
-    padding-block: 6px;
-    min-height: 0;
+    padding-block: 8px;
+    min-height: 56px;
     margin-top: 6px;
     margin-bottom: 0;
+  }
+
+  .portal-shell--premium-header .brand__mark,
+  .portal-shell--premium-home .brand__mark {
+    width: 48px;
+    height: 48px;
   }
 }
 

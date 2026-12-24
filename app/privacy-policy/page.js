@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
           },
           {
             title: "How information is used",
-            body: "Information is used to respond to enquiries, schedule consultations, deliver service-related communication, and maintain administrative records required to provide migration and education support services.",
+            body: "Information is used to respond to enquiries, schedule information or education-course discussions, deliver service-related communication, and maintain administrative records required for our general information and education-support services. We do not use enquiry details to provide immigration assistance or legal advice.",
           },
           {
             title: "Storage, security, and access",
@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
           },
           {
             title: "Your choices and contact",
-            body: "You can request access to your personal information or ask for corrections by contacting MinRosh Migration. Marketing communication preferences can be updated at any time using unsubscribe links or direct contact.",
+            body: "You can request access to your personal information or ask for corrections by contacting MinRosh Migration. Marketing communication preferences can be updated at any time using unsubscribe links or direct contact. See also our Complaints Process if you have a privacy-related concern about how we handled your enquiry details.",
           },
           {
             title: "Policy updates",

@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import Link from "next/link";
 import { TOPBAR_DESTINATION_LINKS } from "@/lib/destination-topbar-links";
+import { telHref } from "../lib/phone";
 import { listPublicSocialIcons } from "../lib/social-public";
 import { SiteSocialIcons } from "./site-social-icons";
 
@@ -44,7 +45,19 @@ export function SiteTopbar({ siteData }) {
           <Link href="/contact" aria-label="Open contact page for email enquiries">
             {supportEmailLabel || "Email support"}
           </Link>
-          <a href="tel:0478100542">0478 100 542</a>
+          {siteData?.brand?.phone ? (
+            <a href={telHref(siteData.brand.phone)} aria-label={`Primary phone ${siteData.brand.phone}`}>
+              {siteData.brand.phone}
+            </a>
+          ) : null}
+          {siteData?.brand?.phoneSecondary ? (
+            <a
+              href={telHref(siteData.brand.phoneSecondary)}
+              aria-label={`Alternate phone ${siteData.brand.phoneSecondary}`}
+            >
+              {siteData.brand.phoneSecondary}
+            </a>
+          ) : null}
         </div>
         {listPublicSocialIcons(topbarBrand).length ? (
           <div className="site-topbar__group site-topbar__group--social" aria-label="Social and messaging">

@@ -309,7 +309,7 @@
         },
         {
           "label": "Studying in Australia (Home Affairs)",
-          "href": "https://immi.homeaffairs.gov.au/visas/studying"
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study"
         }
       ],
       "sections": [
@@ -658,7 +658,7 @@
         },
         {
           "label": "Visiting Australia (Home Affairs)",
-          "href": "https://immi.homeaffairs.gov.au/visas/visiting"
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/visit"
         }
       ],
       "sections": [
@@ -1382,21 +1382,26 @@
     },
     "visaRefusalAppealGuide": {
       "path": "/visa-refusal-help-australia-and-aat-migration-appeal-guide",
-      "title": "Visa Refusal Help Australia and AAT Migration Appeal Guide (2026)",
-      "metaTitle": "Visa Refusal Help Australia – AAT Appeal",
-      "metaDescription": "Understand visa refusal help Australia options, AAT migration appeal basics, timelines, evidence strategy themes, and when to seek authorised professional support.",
+      "title": "Visa Refusal Help Australia and Merits Review Guide (2026)",
+      "metaTitle": "Visa Refusal Help Australia – ART / AAT Context",
+      "metaDescription": "General information on visa refusal next steps in Australia, current Administrative Review Tribunal (ART) review themes, historical AAT context, and when to seek authorised professional support.",
       "keywords": [
         "visa refusal help Australia",
-        "AAT migration appeal",
-        "migration review strategy Australia"
+        "Administrative Review Tribunal migration",
+        "AAT historical migration appeal context",
+        "migration review Australia"
       ],
-      "headline": "Visa refusal help Australia: practical next steps and AAT migration appeal context",
-      "intro": "If your visa has been refused, your next move should be structured and time-sensitive. This guide explains common refusal pathways, what AAT migration appeal usually involves, and how to prepare a clearer evidence strategy before taking action. Review rights and forms depend on the visa subclass shown on your refusal—cross-check the official subclass page via the Department of Home Affairs visa listing. MinRosh provides general information only and is not a registered migration agent.",
+      "headline": "Visa refusal help Australia: practical next steps and ART review context",
+      "intro": "If your visa has been refused, your next move should be structured and time-sensitive. This guide explains common refusal pathways, what merits review usually involves under the Administrative Review Tribunal (ART), and how historically the Administrative Appeals Tribunal (AAT) handled many migration reviews. Review rights and forms depend on the visa subclass shown on your refusal—cross-check the official subclass page via the Department of Home Affairs visa listing and the ART immigration pages. MinRosh provides general information only and is not a registered migration agent.",
       "published": "2026-04-17",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
           "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
+        },
+        {
+          "label": "Administrative Review Tribunal — immigration and citizenship",
+          "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
         },
         {
           "label": "Department of Home Affairs — Visa Finder",
@@ -1410,11 +1415,11 @@
         },
         {
           "title": "Visa refusal help Australia in practical terms",
-          "body": "Effective refusal planning usually means identifying evidentiary gaps, legal misunderstandings, and inconsistencies in the original application. A structured review can help determine whether reconsideration, fresh application strategy, or review rights are more realistic."
+          "body": "Effective refusal planning usually means identifying evidentiary gaps, legal misunderstandings, and inconsistencies in the original application. A structured review can help determine whether reconsideration, a fresh application, or tribunal review rights are more realistic. MinRosh does not assess which option fits your case."
         },
         {
-          "title": "AAT migration appeal: what applicants should know",
-          "body": "An AAT migration appeal (where review rights exist) generally requires timely filing, coherent submissions, and stronger supporting evidence than the original application. Applicants should focus on credibility, consistency, and addressing refusal reasons directly."
+          "title": "ART migration review: what applicants should know",
+          "body": "Current Australian federal merits review for many migration decisions is handled by the Administrative Review Tribunal (ART). Where review rights exist, applications generally require timely filing, coherent submissions, and stronger supporting evidence than the original application. Older materials and some refusal letters may still refer to the former Administrative Appeals Tribunal (AAT). Always confirm current review rights, forms, and fees on the ART website and your refusal notice."
         },
         {
           "title": "How MinRosh supports readers after a refusal",
@@ -1427,12 +1432,12 @@
       ],
       "faq": [
         {
-          "question": "Can every refusal go to AAT review?",
-          "answer": "No. Review rights depend on the visa type, decision context, and legislation in force. Always check the refusal notice and current official guidance."
+          "question": "Can every refusal go to ART review?",
+          "answer": "No. Review rights depend on the visa type, decision context, and legislation in force. Always check the refusal notice and current official ART and Home Affairs guidance. Historical references to AAT review may appear in older documents."
         },
         {
           "question": "Is refusal help only for appeals?",
-          "answer": "Not always. Some cases are stronger with a fresh strategy and better evidence rather than review. The right approach depends on deadlines, facts, and available rights."
+          "answer": "Not always. Some cases are stronger with a fresh application and better evidence rather than tribunal review. The right approach depends on deadlines, facts, and available rights—seek an authorised professional for personalised conclusions."
         },
         {
           "question": "Should I re-lodge the same visa immediately?",
@@ -1465,7 +1470,7 @@
         },
         {
           "label": "Find a Registered Migration Agent",
-          "href": "https://www.mara.gov.au/search-the-register-of-migration-agents/"
+          "href": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
         }
       ],
       "sections": [

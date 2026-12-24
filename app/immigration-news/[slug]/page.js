@@ -22,11 +22,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const article = getNewsArticleBySlug(slug);
   if (!article) {
-    return buildMetadata({
-      title: "News not found | MinRosh Migration",
-      description: "This news note could not be found.",
-      path: `${NEWS_PUBLIC_BASE}/${slug}`,
-    });
+    // Hard 404 (not a soft 200 "not found" document) for unknown news slugs.
+    notFound();
   }
   return buildMetadata({
     title: `${article.title} | MinRosh Migration`,

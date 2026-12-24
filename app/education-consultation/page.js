@@ -18,7 +18,7 @@ const educationOfficialResources = [
   },
   {
     label: "Studying in Australia (Home Affairs)",
-    href: "https://immi.homeaffairs.gov.au/visas/studying",
+    href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study",
   },
 ];
 

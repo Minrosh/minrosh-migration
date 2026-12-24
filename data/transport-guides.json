@@ -8,7 +8,7 @@
     "symbol": "$",
     "licenceBlurb": "Each state sets how long you may drive on a valid overseas licence before requiring a local licence. Heavy vehicles and medical standards add extra rules.",
     "officialLinks": [
-      { "label": "NSW — driving on an overseas licence", "href": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/new-to-nsw" },
+      { "label": "NSW — driving on an overseas licence", "href": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/driver-licences" },
       { "label": "VicRoads — overseas licences", "href": "https://www.vicroads.vic.gov.au/licences/overseas-licences" },
       { "label": "Queensland — driving with another licence", "href": "https://www.qld.gov.au/transport/licensing/driver-licensing" }
     ],
@@ -62,7 +62,7 @@
     "symbol": "£",
     "licenceBlurb": "Some licences swap for GB versions; others need theory and practical tests—DVLA guidance is definitive.",
     "officialLinks": [
-      { "label": "GOV.UK — drive in GB on a non-GB licence", "href": "https://www.gov.uk/drive-foreign-vehicle" }
+      { "label": "GOV.UK — drive in GB on a non-GB licence", "href": "https://www.gov.uk/driving-abroad" }
     ],
     "cities": [
       { "id": "london", "name": "London", "modeMix": "Tube, bus, Elizabeth line, legs", "weeklyCommuteIllustrative": 42, "licenceNote": "Congestion and ULEZ sting if you drive daily—many migrants delay car ownership." },

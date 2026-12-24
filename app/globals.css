@@ -350,8 +350,9 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 44px;
-  padding: 0 12px;
+  min-height: 48px;
+  min-width: 48px;
+  padding: 0 14px;
   border-radius: 999px;
   border: 1px solid rgba(74, 29, 66, 0.14);
   background: rgba(255, 255, 255, 0.92);
@@ -359,6 +360,7 @@ a {
   font-size: 0.76rem;
   font-weight: 700;
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 .destination-picker__summary::-webkit-details-marker {

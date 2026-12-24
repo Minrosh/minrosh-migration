@@ -1,6 +1,7 @@
 import siteDataStatic from "../../data/site.json";
 import seoPages from "../../data/seo-pages.json";
 import { buildWhatsAppUrl, WHATSAPP_LEAD_MESSAGE } from "../../lib/whatsapp-prefill";
+import { telHref } from "../../lib/phone";
 import { getHomeSiteData } from "../../lib/home-site-data";
 import { ContactLeadForm } from "../../components/contact-lead-form";
 import { SiteShell } from "../../components/site-shell";
@@ -92,11 +93,22 @@ export default function ContactPage() {
                 <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Email</p>
                 <p className="mt-1 text-sm font-medium text-brand-plum/75">{supportEmailLabel || "Use the form"}</p>
               </div>
+              {siteData.brand.phone ? (
+                <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
+                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Primary phone</p>
+                  <a
+                    href={telHref(siteData.brand.phone)}
+                    className="mt-1 block text-sm font-medium text-brand-plum/75 transition-colors hover:text-brand-rose"
+                  >
+                    {siteData.brand.phone}
+                  </a>
+                </div>
+              ) : null}
               {siteData.brand.phoneSecondary ? (
                 <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
-                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Phone</p>
+                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Alternate phone</p>
                   <a
-                    href={`tel:${siteData.brand.phoneSecondary.replace(/\s+/g, "")}`}
+                    href={telHref(siteData.brand.phoneSecondary)}
                     className="mt-1 block text-sm font-medium text-brand-plum/75 transition-colors hover:text-brand-rose"
                   >
                     {siteData.brand.phoneSecondary}

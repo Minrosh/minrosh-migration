@@ -43,7 +43,7 @@ Official reference URLs (suggestions only):
 - Canada visit/entry: https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html
 - UK visas: https://www.gov.uk/browse/visas-immigration
 - New Zealand find a visa: https://www.immigration.govt.nz/process-to-apply/find-a-visa-tool/
-- OMARA register search: https://www.mara.gov.au/search-the-register-of-migration-agents/
+- OMARA register search: https://portal.mara.gov.au/search-the-register-of-migration-agents/
 
 Internal pages you may mention: /skilled-migration, /student-visa-australia, /partner-visa-australia, /assessment, /education-consultation, /contact, /book-information-session, /destinations/australia
 

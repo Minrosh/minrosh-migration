@@ -51,14 +51,25 @@ function newCspNonce() {
  * HTML script tags keep working. Admin uses per-request nonce + `strict-dynamic`.
  */
 export async function middleware(request) {
-  const host = request.headers.get("host") || "";
+  const host = (request.headers.get("host") || "").split(":")[0].toLowerCase();
+  const { pathname } = request.nextUrl;
+  const proto = (request.headers.get("x-forwarded-proto") || request.nextUrl.protocol.replace(":", "")).toLowerCase();
+
+  // www → apex 301, preserving path and query (also needs www routed to this origin via Cloudflare/tunnel).
   if (host === "www.minroshmigration.com.au") {
     const url = request.nextUrl.clone();
     url.hostname = "minroshmigration.com.au";
-    return NextResponse.redirect(url, 308);
+    url.protocol = "https:";
+    return NextResponse.redirect(url, 301);
   }
 
-  const { pathname } = request.nextUrl;
+  // Prefer HTTPS at the edge; this is a defence-in-depth redirect when Always Use HTTPS is off.
+  if (proto === "http" && host === "minroshmigration.com.au") {
+    const url = request.nextUrl.clone();
+    url.protocol = "https:";
+    return NextResponse.redirect(url, 301);
+  }
+
   const nonce = newCspNonce();
   const requestId = getOrCreateRequestId(request);
   const requestHeaders = new Headers(request.headers);

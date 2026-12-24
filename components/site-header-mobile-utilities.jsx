@@ -73,7 +73,7 @@ export function SiteHeaderMobileUtilities({ brand, whatsappHref = "" }) {
         <Link className="site-header__icon-btn" href="/contact" aria-label="Open contact page for email enquiries">
           <IconMail />
         </Link>
-        <a className="site-header__icon-btn" href="tel:0478100542" aria-label="Call 0478 100 542">
+        <a className="site-header__icon-btn" href="tel:+61478100542" aria-label="Call primary phone 0478 100 542">
           <IconPhone />
         </a>
         {showWhatsApp ? (

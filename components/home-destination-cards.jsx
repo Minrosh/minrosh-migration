@@ -7,24 +7,24 @@ const DESTINATION_KEYS = ["australia", "canada", "uk", "nz"];
 /** Landmark-forward art direction — reuse strip crops where dedicated shots are not stored yet */
 const CARD_MEDIA = {
   australia: {
-    src: "/images/hero-brisbane-river-cbd.jpg",
+    src: "/images/hero-brisbane-river-cbd-hd.jpg",
     alt: "Brisbane River and CBD skyline at dusk",
     imgClass: "object-cover object-[center_58%]",
   },
   canada: {
     src: "/images/visual-strip-destinations.jpg",
     alt: "Urban skylines representing Canadian destinations",
-    imgClass: "object-cover object-[18%_center]",
+    imgClass: "object-cover object-[12%_40%] scale-110",
   },
   uk: {
     src: "/images/visual-strip-destinations.jpg",
     alt: "Urban skylines representing United Kingdom destinations",
-    imgClass: "object-cover object-[52%_center]",
+    imgClass: "object-cover object-[50%_35%] scale-110",
   },
   nz: {
     src: "/images/visual-strip-destinations.jpg",
     alt: "Coastal city skylines representing New Zealand destinations",
-    imgClass: "object-cover object-[88%_center]",
+    imgClass: "object-cover object-[88%_40%] scale-110",
   },
 };
 

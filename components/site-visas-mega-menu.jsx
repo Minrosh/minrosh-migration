@@ -42,7 +42,7 @@ const COLUMNS = [
     badge: "G",
     links: [
       { href: "/australia-visa-document-checklist-guide", label: "Document checklist" },
-      { href: "/visa-refusal-help-australia-and-aat-migration-appeal-guide", label: "Refusal & AAT context" },
+      { href: "/visa-refusal-help-australia-and-aat-migration-appeal-guide", label: "Refusal & ART/AAT context" },
       { href: "/immigration-lawyer-australia-vs-registered-migration-agent-guide", label: "Lawyer vs migration agent" },
     ],
     hint: "Authority, review rights, adviser choice",
@@ -140,7 +140,10 @@ export function SiteVisasMegaMenu() {
           <Link href="/popular-routes" className="visas-mega__home-popular-link">
             Popular routes hub (filter by destination) →
           </Link>
-          <p className="visas-mega__footer-proof">Trusted flow: quiz → strategy → consultation-ready submission</p>
+          <p className="visas-mega__footer-proof">
+            Start with official sources, then enquire about education support or seek an authorised professional for
+            personalised visa advice.
+          </p>
           {intentShortcuts.length ? (
             <div className="visas-mega__intent-shortcuts">
               {intentShortcuts.map((shortcut) => (

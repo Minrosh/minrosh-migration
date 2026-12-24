@@ -26,7 +26,7 @@ export function SiteFooter({ siteData }) {
   const maraSearchUrl =
     siteData?.brand?.migrationAgentsRegisterSearchUrl ||
     compliance.authorisedProfessionalReferralUrl ||
-    "https://www.mara.gov.au/search-the-register-of-migration-agents/";
+    "https://portal.mara.gov.au/search-the-register-of-migration-agents/";
 
   const legalLinks = [
     { href: "/disclaimer", label: "General Information Disclaimer" },
