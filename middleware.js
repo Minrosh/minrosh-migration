@@ -5,6 +5,7 @@ import { isLocalAdminDevBypassFromHost } from "./lib/admin/dev-bypass";
 import { buildContentSecurityPolicy } from "./lib/csp/build-csp-header";
 import { getOrCreateRequestId, REQUEST_ID_HEADER } from "./lib/observability/request-id";
 import { applyStagingRobotsHeader } from "./lib/seo-robots";
+import { CANONICAL_HOST, buildPublicUrl } from "./lib/public-origin";
 
 const MAINTENANCE_VALUES = new Set(["1", "true", "on", "yes"]);
 
@@ -56,18 +57,14 @@ export async function middleware(request) {
   const proto = (request.headers.get("x-forwarded-proto") || request.nextUrl.protocol.replace(":", "")).toLowerCase();
 
   // www → apex 301, preserving path and query (also needs www routed to this origin via Cloudflare/tunnel).
+  // Build from canonical origin — request.nextUrl keeps the PM2 bind host (0.0.0.0:3000).
   if (host === "www.minroshmigration.com.au") {
-    const url = request.nextUrl.clone();
-    url.hostname = "minroshmigration.com.au";
-    url.protocol = "https:";
-    return NextResponse.redirect(url, 301);
+    return NextResponse.redirect(buildPublicUrl(request, undefined, { hostname: CANONICAL_HOST }), 301);
   }
 
   // Prefer HTTPS at the edge; this is a defence-in-depth redirect when Always Use HTTPS is off.
-  if (proto === "http" && host === "minroshmigration.com.au") {
-    const url = request.nextUrl.clone();
-    url.protocol = "https:";
-    return NextResponse.redirect(url, 301);
+  if (proto === "http" && (host === CANONICAL_HOST || host === `www.${CANONICAL_HOST}`)) {
+    return NextResponse.redirect(buildPublicUrl(request, undefined, { hostname: CANONICAL_HOST }), 301);
   }
 
   // Unknown immigration-news articles: force a real HTTP 404. App Router notFound() on
@@ -227,7 +224,7 @@ export async function middleware(request) {
     if (pathname.startsWith("/api/admin/")) {
       return withCsp(NextResponse.json({ error: "Unauthorized" }, { status: 401 }));
     }
-    const login = new URL("/admin/login", request.url);
+    const login = buildPublicUrl(request, "/admin/login");
     login.searchParams.set("from", pathname);
     return withCsp(NextResponse.redirect(login));
   }

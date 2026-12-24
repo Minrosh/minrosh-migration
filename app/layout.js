@@ -91,11 +91,12 @@ export const metadata = {
   },
   icons: {
     icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
       { url: "/images/minrosh-logo.svg", type: "image/svg+xml" },
       { url: "/images/minrosh-logo.v2.webp", type: "image/webp" },
       { url: "/images/minrosh-logo.png", type: "image/png" },
     ],
-    shortcut: "/images/minrosh-logo.v2.webp",
+    shortcut: "/favicon.ico",
     apple: "/images/minrosh-logo.png",
   },
   appleWebApp: {
