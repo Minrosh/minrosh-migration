@@ -30,7 +30,7 @@ export function BreadcrumbsNav({ items, currentPath = "" }) {
             <li key={key} className="breadcrumbs__item">
               {index > 0 ? (
                 <span className="breadcrumbs__sep" aria-hidden="true">
-                  {" / "}
+                  /
                 </span>
               ) : null}
               {asCurrent ? (

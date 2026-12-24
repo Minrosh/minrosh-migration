@@ -3240,9 +3240,9 @@ h2 {
 
 .breadcrumbs__sep {
   display: inline-block;
-  margin: 0 0.15em;
+  margin-left: 0.4em;
+  margin-right: 0.4em;
   color: var(--muted);
-  white-space: pre;
 }
 
 .content-hero,
