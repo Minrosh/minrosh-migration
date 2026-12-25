@@ -22,7 +22,7 @@ const STEPS = [
   {
     num: "04",
     title: "Seek authorised help if needed",
-    body: "For advice based on your circumstances or help with an application, contact a registered migration agent or Australian legal practitioner. MinRosh does not provide immigration assistance.",
+    body: "For advice based on your circumstances or help with an application, contact a registered migration agent or Australian legal practitioner.",
     meta: "OMARA register · Legal practitioner · Contact",
   },
 ];

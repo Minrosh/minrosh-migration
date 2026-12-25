@@ -240,15 +240,15 @@
 .portal-shell--premium-home .home-hero-premium__fog-gradient {
   height: 100%;
   width: 100%;
-  --hero-fog-fade-end: 78%;
-  /* Wider/stronger left wash so compliance copy stays readable over dark river/bridge. */
+  --hero-fog-fade-end: 86%;
+  /* Gently wider Pearl Ivory scrim so “We” / copy never rides the bridge photo. */
   background: linear-gradient(
     to right,
-    #ffffff 0%,
-    rgba(255, 255, 255, 0.98) 12%,
-    rgba(255, 255, 255, 0.88) 28%,
-    rgba(255, 255, 255, 0.58) 48%,
-    rgba(255, 255, 255, 0) var(--hero-fog-fade-end)
+    #faf8f5 0%,
+    rgba(250, 248, 245, 0.98) 14%,
+    rgba(250, 248, 245, 0.9) 32%,
+    rgba(250, 248, 245, 0.62) 54%,
+    rgba(250, 248, 245, 0) var(--hero-fog-fade-end)
   );
   /* Mask clips composited output so blur fades with the wash (no hard card edge). */
   -webkit-mask-image: linear-gradient(
@@ -447,6 +447,15 @@
   .portal-shell--premium-home .home-section {
     padding-inline: var(--content-pad);
   }
+
+  .portal-shell--premium-home .home-final-cta-bleed .home-final-cta,
+  .portal-shell--premium-home .home-final-cta {
+    padding-inline: 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    margin-inline: 0;
+  }
 }
 
 /* Thumb tab bar is in the page flow below the hero. The hero itself is not locked to the viewport. */
@@ -488,6 +497,25 @@
     padding-inline: clamp(16px, 5.5vw, 24px);
     font-size: clamp(0.95rem, 3.7vw, 1.08rem);
     line-height: 1.2;
+  }
+
+  /* Mobile hero: 3–4 clean H1 lines; eyebrow stays one line; room above tab bar */
+  .portal-shell--premium-home .home-hero-premium__heading {
+    font-size: clamp(1.55rem, 6.4vw, 2.05rem);
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    max-width: 16ch;
+  }
+
+  .portal-shell--premium-home .home-hero-premium__badge {
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .portal-shell--mobile-tab-bar.portal-shell--premium-home .home-hero-premium__lane {
+    padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
   }
 }
 

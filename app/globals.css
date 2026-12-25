@@ -451,6 +451,19 @@ a {
   gap: 8px;
 }
 
+.site-social-icons--footer .site-social-icons__link {
+  background: transparent;
+  border-color: rgba(216, 185, 126, 0.35);
+  color: rgba(250, 248, 245, 0.92);
+}
+
+.site-social-icons--footer .site-social-icons__link:hover,
+.site-social-icons--footer .site-social-icons__link:focus-visible {
+  background: rgba(250, 248, 245, 0.08);
+  border-color: rgba(216, 185, 126, 0.55);
+  color: var(--brand-gold-bright);
+}
+
 .site-social-icons--footer {
   margin-bottom: 16px;
 }
@@ -5201,10 +5214,24 @@ h2 {
 .site-footer__legalbar {
   max-width: var(--content-max);
   margin: 0 auto;
-  padding-top: 18px;
+  padding: 18px var(--content-pad) 8px;
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 10px 16px;
+}
+
+@media (min-width: 1280px) {
+  .site-footer__legalbar {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    overflow-x: auto;
+    gap: 10px 14px;
+  }
+
+  .site-footer__legalbar a {
+    flex: 0 0 auto;
+  }
 }
 
 .site-footer__legalbar a {
@@ -8860,8 +8887,13 @@ button.glossary-term:focus-visible {
   }
 
   .site-mobile-tab-bar__link--active {
-    color: var(--brand-plum);
-    background: rgba(202, 166, 77, 0.14);
+    color: var(--brand-plum, #562c49);
+    background: linear-gradient(
+      180deg,
+      rgba(250, 248, 245, 0.95) 0%,
+      rgba(216, 185, 126, 0.22) 100%
+    );
+    box-shadow: inset 0 0 0 1px rgba(86, 44, 73, 0.12);
   }
 
   .site-mobile-tab-bar__label {

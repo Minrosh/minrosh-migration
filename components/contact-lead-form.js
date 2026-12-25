@@ -710,7 +710,7 @@ export function ContactLeadForm({
             <label hidden={mobileStepper && !visibleFields?.has("consultationOffer")}>
               <span>Discussion offer</span>
               <select name="consultationOffer" value={form.consultationOffer} onChange={handleChange}>
-                <option value="first_15_free">Introductory discussion (first 15 minutes free — confirm pricing before payment)</option>
+                <option value="first_15_free">Introductory discussion (first 15 minutes free — confirm any amount before payment)</option>
                 <option value="standard">Standard information / education discussion</option>
               </select>
             </label>

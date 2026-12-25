@@ -34,7 +34,7 @@ export default function DisclaimerPage() {
           },
           {
             title: "No professional advisory relationship",
-            body: "Use of this website, a questionnaire, email, telephone call, form, chatbot, or education-support service does not create a registered migration agent–client, solicitor–client, fiduciary, or professional advisory relationship.",
+            body: "Use of this website, email, telephone call, form, or education-support service does not create a registered migration agent–client, solicitor–client, fiduciary, or professional advisory relationship. Related terms are in our Terms of Use and Privacy Policy.",
           },
           {
             title: "Automated and AI-supported features",

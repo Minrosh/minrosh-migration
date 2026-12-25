@@ -29,7 +29,7 @@ const ROUTES = [
   {
     href: "/contact",
     title: "Speak with the team",
-    description: "Bring your timeline and documents for a focused human conversation.",
+    description: "Share a non-sensitive enquiry about your questions — no passports or ID documents.",
     image: { src: "/images/brisbane-skyline.jpg", alt: "Brisbane skyline — contact MinRosh Migration" },
   },
 ];

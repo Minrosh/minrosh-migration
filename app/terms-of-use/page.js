@@ -28,7 +28,7 @@ export default function TermsOfUsePage() {
           },
           {
             title: "No professional engagement by website use alone",
-            body: "Using this website, submitting a quiz, or sending a general enquiry does not by itself create an adviser-client relationship, and MinRosh is not a registered migration agent or Australian legal practitioner. A formal information or education-support service relationship starts only after explicit confirmation from MinRosh Migration.",
+            body: "Using this website or sending a general enquiry does not by itself create an adviser-client relationship, and MinRosh is not a registered migration agent or Australian legal practitioner. A formal information or education-support service relationship starts only after explicit confirmation from MinRosh Migration. See also our Disclaimer and Privacy Policy.",
           },
           {
             title: "Availability and updates",

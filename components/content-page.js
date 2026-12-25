@@ -216,9 +216,9 @@ export function ContentPage({
                 <p className="text-sm font-bold text-brand-plum/40 uppercase tracking-widest mb-2">Top 3 actions</p>
                 <ul className="space-y-3">
                   {(takeaways?.length ? takeaways : [
-                    "Complete the initial profile quiz",
-                    "Verify occupation on the priority list",
-                    "Schedule a strategy discussion"
+                    "Read the official Home Affairs subclass page",
+                    "Use the Official Information Finder for topic links",
+                    "Book a session for general information or education enquiry"
                   ]).slice(0, 3).map((action, i) => (
                     <li key={i} className="flex items-center gap-3 text-sm font-bold text-brand-plum">
                       <span className="flex h-5 w-5 items-center justify-center rounded-full bg-brand-rose text-[10px] text-white">{i + 1}</span>

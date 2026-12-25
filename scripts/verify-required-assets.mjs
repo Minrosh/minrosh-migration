@@ -12,10 +12,10 @@ const publicAssets = path.join(root, "public", "assets");
 const requiredAssets = [
   { name: "minrosh-logo.jpg", minBytes: 30_000 },
   { name: "minrosh-logo.png", minBytes: 30_000 },
-  { name: "hero-sydney-real.jpg", minBytes: 100_000 },
-  { name: "team-office-real.jpg", minBytes: 80_000 },
+  { name: "minrosh-globe-mark.webp", minBytes: 8_000 },
+  { name: "minrosh-globe-mark-medallion.webp", minBytes: 8_000 },
+  { name: "hero-brisbane-river-cbd-hd.jpg", minBytes: 100_000 },
   { name: "brisbane-skyline.jpg", minBytes: 100_000 },
-  { name: "visual-strip-destinations.jpg", minBytes: 100_000 },
 ];
 
 const missing = [];

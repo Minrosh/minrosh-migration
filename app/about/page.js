@@ -16,7 +16,6 @@ import {
 import { TrackedLink } from "../../components/tracked-link";
 import { PREMIUM_BADGE_CLASS } from "../../lib/premium-page-classes";
 import { CONVERSION_PREMIUM_PRIMARY_CTA_CLASS } from "@/lib/conversion-premium-cta-class";
-import { ScopeTransparencyPanel } from "../../components/scope-transparency-panel";
 import "../home.css";
 
 export const metadata = buildMetadata({
@@ -83,15 +82,18 @@ export default function AboutPage() {
 
         <PremiumPageHero
           eyebrow="About MinRosh"
-          title="Making public migration and education information easier to navigate"
-          lead={siteData.about.body}
+          title="Independent migration information and education support"
+          lead={
+            siteData.about?.body ||
+            "MinRosh is a Brisbane-based service that organises publicly available migration information and supports education-course enquiries. We are not registered migration agents or Australian legal practitioners."
+          }
         >
           <div className="mt-5 flex flex-wrap gap-2" role="list">
             <span className={PREMIUM_BADGE_CLASS} role="listitem">
               Brisbane-based
             </span>
             <span className={PREMIUM_BADGE_CLASS} role="listitem">
-              Not a registered migration agent
+              Public sources first
             </span>
             <span className={PREMIUM_BADGE_CLASS} role="listitem">
               Education course support
@@ -197,9 +199,11 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <div className="mt-10 md:mt-12">
-          <ScopeTransparencyPanel headingId="about-scope-transparency-heading" />
-        </div>
+        <p className="mt-10 max-w-3xl text-sm leading-relaxed text-brand-plum/75 md:mt-12" role="note">
+          Scope: MinRosh provides general migration information from publicly available sources and education-course
+          enquiry support. We do not provide immigration assistance or legal advice. For personalised visa help, contact
+          a registered migration agent or Australian legal practitioner.
+        </p>
 
         <p className="mt-8 text-center text-sm font-medium text-brand-plum/70">
           Brisbane AEST · 0478 100 542 · info@minroshmigration.com.au

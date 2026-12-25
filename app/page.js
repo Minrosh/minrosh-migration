@@ -3,6 +3,7 @@ import newsData from "../data/news.json";
 import "./home.css";
 import { SiteShell } from "../components/site-shell";
 import { HomeBelowFold } from "../components/home-below-fold";
+import { HomeFinalCta } from "../components/home-final-cta";
 import { HomeHeroPremium } from "../components/home/home-hero-premium";
 import { HomeQuizEntrySection } from "../components/home/home-quiz-entry-section";
 import { getHomePagePreparedData } from "../lib/home-site-data";
@@ -27,15 +28,19 @@ export const metadata = buildMetadata({
 export default function HomePage() {
   return (
     <SiteShell siteData={siteData} currentPath="/">
-        <div className="relative z-10 w-full min-w-0">
-          <HomeHeroPremium whatsappHref={homeHeroWhatsAppHref} />
+      <div className="relative z-10 w-full min-w-0">
+        <HomeHeroPremium whatsappHref={homeHeroWhatsAppHref} />
 
-          <div className="w-full max-w-[var(--content-max)] mx-auto px-[var(--content-pad)]">
-            <HomeQuizEntrySection />
-
-            <HomeBelowFold countries={siteData.countries} newsItems={newsData} />
-          </div>
+        <div className="w-full max-w-[var(--content-max)] mx-auto px-[var(--content-pad)]">
+          <HomeQuizEntrySection />
+          <HomeBelowFold countries={siteData.countries} newsItems={newsData} />
         </div>
+
+        {/* Full-bleed dark CTA into footer — outside content pad so no cream side gutters */}
+        <div className="home-final-cta-bleed w-full">
+          <HomeFinalCta />
+        </div>
+      </div>
     </SiteShell>
   );
 }

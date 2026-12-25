@@ -2,10 +2,10 @@ import { TrackedLink } from "./tracked-link";
 
 export function HomeFinalCta() {
   return (
-    <section className="home-section relative overflow-hidden overflow-x-clip border border-[rgba(201,166,107,0.28)] bg-[var(--brand-footer)] text-white">
+    <section className="home-final-cta relative w-full overflow-hidden overflow-x-clip border-y border-[rgba(201,166,107,0.28)] bg-[var(--brand-footer)] text-white">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[var(--brand-gold-bright)]/50" aria-hidden />
 
-      <div className="relative z-10 mx-auto w-full min-w-0 py-12 text-center sm:py-14 lg:py-16">
+      <div className="relative z-10 mx-auto w-full min-w-0 max-w-[var(--content-max)] px-[var(--content-pad)] py-12 text-center sm:py-14 lg:py-16">
         <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold-bright)] sm:text-xs">
           Next step
         </p>

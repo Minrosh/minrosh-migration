@@ -11,7 +11,7 @@ export const metadata = buildMetadata({
   title: guideData.metaTitle,
   description: guideData.metaDescription,
   path: guideData.path,
-  keywords: ["Partner visa Australia guide", "How to apply for partner visa Australia"],
+  keywords: ["Partner visa Australia guide", "Partner visa process overview Australia"],
 });
 
 export default function PartnerVisaGuidePage() {

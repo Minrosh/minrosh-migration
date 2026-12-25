@@ -4,22 +4,25 @@ import { HomeServicesPathways } from "./home-services-pathways";
 import { HomePlanningTools } from "./home-planning-tools";
 import { HomeTrustSection } from "./home-trust-section";
 import { HomeDeferredCarousels } from "./home-deferred-carousels";
-import { HomeFinalCta } from "./home-final-cta";
 import { HomeOfficialSourcesBar } from "./home-official-sources-bar";
-import { ScopeTransparencyPanel } from "./scope-transparency-panel";
+import { HomeEducationSupportBand } from "./home-education-support-band";
 
+/**
+ * Homepage below-fold order (PR17 IA):
+ * Visa categories → Destinations → Education-course support → How MinRosh works →
+ * Tools → About & contact → Updates. Closing CTA is rendered outside the padded lane.
+ */
 export function HomeBelowFold({ countries, newsItems }) {
   return (
     <>
-      <HomeOfficialSourcesBar />
-      <HomeBuyerJourneyStrip />
-      <HomeDestinationCards countries={countries} />
       <HomeServicesPathways />
+      <HomeDestinationCards countries={countries} />
+      <HomeEducationSupportBand />
+      <HomeBuyerJourneyStrip />
+      <HomeOfficialSourcesBar />
       <HomePlanningTools />
       <HomeTrustSection />
-      <ScopeTransparencyPanel />
       <HomeDeferredCarousels newsItems={newsItems} />
-      <HomeFinalCta />
     </>
   );
 }

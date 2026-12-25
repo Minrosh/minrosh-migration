@@ -337,7 +337,7 @@ async function main() {
     y: cardY + 34,
     width: 164,
     height: 30,
-    label: "Book consultation",
+    label: "Book a session",
     url: BOOK_URL,
     fontBold,
     primary: true,

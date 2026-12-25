@@ -56,9 +56,9 @@ export default function ContactPage() {
       />
       <PremiumPageShell id="contact-page" className="page-contact-shell contact-page--flush-top">
         <PremiumPageHero
-          eyebrow="Contact MinRosh"
-          title="General information or education-course enquiry"
-          lead="Contact us with a general information question or an education-course enquiry. Brisbane AEST response window."
+          eyebrow="Get in touch"
+          title="Contact MinRosh"
+          lead="Ask a general information question or send an education-course enquiry. Brisbane AEST response window — no physical address or map required."
         >
           {trustSignals.length ? (
             <ul className="mt-6 grid list-none gap-0 border border-[var(--line)] bg-white pl-0 sm:grid-cols-3">
