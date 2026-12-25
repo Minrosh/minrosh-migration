@@ -514,7 +514,7 @@
 
   /* Mobile hero: 3–4 clean H1 lines; full eyebrow visible; room above tab bar */
   .portal-shell--premium-home .home-hero-premium__heading {
-    font-size: clamp(1.65rem, 7vw, 2.15rem);
+    font-size: clamp(1.6rem, 6.2vw, 2rem);
     line-height: 1.12;
     letter-spacing: -0.025em;
     max-width: 17ch;

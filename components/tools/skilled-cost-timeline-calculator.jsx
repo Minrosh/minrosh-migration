@@ -94,12 +94,12 @@ export function SkilledCostTimelineCalculator() {
       </div>
 
       <div className="mt-4 rounded-2xl border border-brand-plum/10 bg-brand-plum/[0.03] p-4">
-        <p className="text-xs font-bold uppercase tracking-widest text-brand-plum/50">Estimated range</p>
+        <p className="text-xs font-bold uppercase tracking-widest text-[#5F4556]">Estimated range</p>
         <div className="mt-2 grid gap-2 sm:grid-cols-2">
           <p className="text-lg font-black text-brand-plum">AUD ${estimate.totalAud.toLocaleString()}</p>
           <p className="text-lg font-black text-brand-plum">{estimate.timelineMonths} months</p>
         </div>
-        <p className="mt-2 text-xs text-brand-plum/60">
+        <p className="mt-2 text-xs text-[#5C515A]">
           Estimate includes visa, testing/information-finder toggles, and preparation support assumptions.
         </p>
       </div>

@@ -240,7 +240,7 @@ export function StudentCountryCostPlannerClient({ disclaimer, defaultCountryId =
 function ResultRow({ label, value }) {
   return (
     <div className="min-w-0 rounded-lg border border-brand-plum/8 bg-white/80 p-3">
-      <p className="text-[10px] font-bold uppercase tracking-wider text-brand-plum/55">{label}</p>
+      <p className="text-[10px] font-bold uppercase tracking-wider text-[#5F4556]">{label}</p>
       <p className="mt-1 text-sm font-semibold text-brand-plum">{value}</p>
     </div>
   );

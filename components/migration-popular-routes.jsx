@@ -9,25 +9,25 @@ const ROUTES = [
     href: "/skilled-migration",
     title: "Skilled migration",
     description: "Points-tested subclasses, skills assessment sequencing, and nomination strategy.",
-    image: { src: "/images/hero-brisbane-river-cbd.jpg", alt: "Australian skilled migration context — Brisbane River and CBD" },
+    image: { src: "/images/visual-strip-planning.jpg", alt: "Planning documents and pathway context for skilled migration" },
   },
   {
     href: "/student-visa-australia",
     title: "Student visa",
     description: "Subclass 500 planning with Genuine Student evidence and course alignment.",
-    image: { src: "/images/brand-atmosphere-brisbane.jpg", alt: "Education and visa planning context — Brisbane atmosphere" },
+    image: { src: "/images/destinations/australia.jpg", alt: "Australian study destination context for student visa planning" },
   },
   {
     href: "/partner-visa-australia",
     title: "Partner & family",
     description: "Relationship evidence and onshore/offshore sequencing for partner pathways.",
-    image: { src: "/images/brisbane-skyline.v2.webp", alt: "Brisbane riverfront — partner pathway planning" },
+    image: { src: "/images/visual-strip-destinations.jpg", alt: "Destination collage — partner and family pathway planning" },
   },
   {
     href: "/employer-sponsored-visas",
     title: "Employer-sponsored",
     description: "Where employer-backed nomination fits alongside your occupation story.",
-    image: { src: "/images/hero-sydney-real.v2.webp", alt: "Australian destination context — employer-sponsored pathway" },
+    image: { src: "/images/destinations/canada.jpg", alt: "Overseas destination context — employer-sponsored pathway planning" },
   },
 ];
 

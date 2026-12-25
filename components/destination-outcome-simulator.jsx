@@ -31,13 +31,13 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">
             {destinationName} {sectionLabel} experience forecast
           </h2>
-          <p className="mt-2 text-sm text-brand-plum/70 md:text-base">
+          <p className="mt-2 text-sm text-[#4A3F47] md:text-base">
             Pick a profile to preview timeline confidence, likely friction points, and the next
             best action.
           </p>
         </div>
         <div className="min-w-[200px] rounded-2xl border border-brand-plum/10 bg-brand-cream/60 px-4 py-3">
-          <p className="text-xs uppercase tracking-[0.15em] text-brand-plum/60">Endowed progress</p>
+          <p className="text-xs uppercase tracking-[0.15em] text-[#5C515A]">Endowed progress</p>
           <div className="mt-2 h-2 overflow-hidden rounded-full bg-brand-plum/10">
             <motion.div
               className="h-full rounded-full bg-gradient-to-r from-brand-rose to-brand-plum"
@@ -50,7 +50,7 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
         </div>
       </div>
 
-      <div className="mt-4 p-3 rounded-xl bg-brand-plum/5 text-[10px] text-brand-plum/60 border border-brand-plum/10 border-dashed">
+      <div className="mt-4 p-3 rounded-xl bg-brand-plum/5 text-[10px] text-[#5C515A] border border-brand-plum/10 border-dashed">
         <strong>Important:</strong> These values are relative estimates based on similar case patterns. They are for informational purposes only and do not constitute a legal probability or guarantee.
       </div>
 
@@ -85,12 +85,12 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
           className="mt-5 grid gap-4 md:grid-cols-[1.2fr_0.8fr]"
         >
           <div className="rounded-2xl border border-brand-plum/10 bg-white p-5">
-            <p className="text-xs uppercase tracking-[0.15em] text-brand-plum/60">Profile snapshot</p>
+            <p className="text-xs uppercase tracking-[0.15em] text-[#5C515A]">Profile snapshot</p>
             <p className="mt-2 text-sm text-brand-plum/80">{activeScenario.persona}</p>
 
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               <div className="rounded-xl bg-brand-cream/55 p-3">
-                <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/55">
+                <p className="text-xs uppercase tracking-[0.12em] text-[#5F4556]">
                   Timeline window
                 </p>
                 <p className="mt-1 text-xl font-semibold text-brand-plum">
@@ -98,7 +98,7 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
                 </p>
               </div>
               <div className="rounded-xl bg-brand-cream/55 p-3">
-                <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/55">Profile Alignment</p>
+                <p className="text-xs uppercase tracking-[0.12em] text-[#5F4556]">Profile Alignment</p>
                 <p className="mt-1 text-xl font-semibold text-brand-plum">
                   {confidence > 80 ? "Excellent" : confidence > 60 ? "Strong" : "Developing"}
                 </p>
@@ -107,7 +107,7 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
 
             {activeScenario.wins?.length ? (
               <div className="mt-4">
-                <p className="text-xs uppercase tracking-[0.14em] text-brand-plum/60">What improves fast</p>
+                <p className="text-xs uppercase tracking-[0.14em] text-[#5C515A]">What improves fast</p>
                 <ul className="mt-2 space-y-1.5 text-sm text-brand-plum/80">
                   {activeScenario.wins.map((item) => (
                     <li key={item} className="flex items-start gap-2">
@@ -121,14 +121,14 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
           </div>
 
           <div className="rounded-2xl border border-brand-plum/10 bg-white p-5">
-            <p className="text-xs uppercase tracking-[0.14em] text-brand-plum/60">Risk signals</p>
+            <p className="text-xs uppercase tracking-[0.14em] text-[#5C515A]">Risk signals</p>
             <ul className="mt-2 space-y-1.5 text-sm text-brand-plum/80">
               {(activeScenario.riskSignals ?? []).map((item) => (
                 <li key={item}>- {item}</li>
               ))}
             </ul>
             <div className="mt-4 rounded-xl border border-brand-rose/25 bg-brand-rose/10 p-3">
-              <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/60">Next best action</p>
+              <p className="text-xs uppercase tracking-[0.12em] text-[#5C515A]">Next best action</p>
               <p className="mt-1 text-sm font-medium text-brand-plum">{activeScenario.nextAction}</p>
             </div>
           </div>

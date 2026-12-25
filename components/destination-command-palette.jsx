@@ -35,10 +35,10 @@ export function DestinationCommandPalette({ destinationName, links = [], prompts
       <h2 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">
         Find {destinationName} information sections
       </h2>
-      <p className="mt-2 text-sm text-brand-plum/70 md:text-base">
+      <p className="mt-2 text-sm text-[#4A3F47] md:text-base">
         Type a topic keyword to jump to a general information section. This is not an eligibility assessment or visa recommendation.
       </p>
-      <p className="mt-2 text-xs text-brand-plum/60">{DEFAULT_COMPLIANCE.shortDisclaimer}</p>
+      <p className="mt-2 text-xs text-[#5C515A]">{DEFAULT_COMPLIANCE.shortDisclaimer}</p>
 
       <label className="mt-5 block text-sm font-semibold text-brand-plum" htmlFor={`dest-section-search-${destinationName}`}>
         Search sections
@@ -57,7 +57,7 @@ export function DestinationCommandPalette({ destinationName, links = [], prompts
             <button
               key={prompt}
               type="button"
-              className="rounded-full border border-brand-plum/15 px-3 py-1 text-xs font-semibold text-brand-plum/70"
+              className="rounded-full border border-brand-plum/15 px-3 py-1 text-xs font-semibold text-[#4A3F47]"
               onClick={() => setQuery(prompt)}
             >
               {prompt}

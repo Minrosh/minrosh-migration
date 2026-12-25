@@ -39,7 +39,7 @@ export function First14DaysTimeline({ data }) {
           {data.title}
         </h3>
         {data.subtitle ? (
-          <p className="text-base leading-relaxed text-brand-plum/65">{data.subtitle}</p>
+          <p className="text-base leading-relaxed text-[#4A3F47]">{data.subtitle}</p>
         ) : null}
       </div>
 
@@ -64,7 +64,7 @@ export function First14DaysTimeline({ data }) {
               >
                 {i + 1}
               </span>
-              <div className="hidden text-sm font-semibold uppercase tracking-wide text-brand-plum/45 md:block">
+              <div className="hidden text-sm font-semibold uppercase tracking-wide text-[#5F4556] md:block">
                 {m.dayRange}
               </div>
               <article
@@ -75,7 +75,7 @@ export function First14DaysTimeline({ data }) {
               >
                 <p className="text-xs font-semibold uppercase tracking-wide text-brand-rose md:hidden">{m.dayRange}</p>
                 <h4 className="mt-1 text-lg font-semibold tracking-tight text-brand-plum">{m.title}</h4>
-                <p className="mt-3 text-sm leading-relaxed text-brand-plum/70">{m.body}</p>
+                <p className="mt-3 text-sm leading-relaxed text-[#4A3F47]">{m.body}</p>
               </article>
             </motion.li>
           );

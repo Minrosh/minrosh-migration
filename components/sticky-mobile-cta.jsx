@@ -37,8 +37,9 @@ export function StickyMobileCTA() {
           <Link
             href="/information-finder"
             className="mobile-sticky-quiz-cta touch-manipulation motion-safe:transition-transform motion-safe:active:scale-[0.98]"
+            aria-label="Official Information Finder"
           >
-            Information Finder
+            Finder
           </Link>
         </motion.div>
       ) : null}

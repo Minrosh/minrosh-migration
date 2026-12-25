@@ -43,11 +43,11 @@ export function TransportMoveStrip({ data }) {
           <h3 id="transport-strip-heading" className="text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">
             {data.title}
           </h3>
-          {data.lead ? <p className="text-base leading-relaxed text-brand-plum/65">{data.lead}</p> : null}
+          {data.lead ? <p className="text-base leading-relaxed text-[#4A3F47]">{data.lead}</p> : null}
           {data.disclaimer ? <p className="text-xs leading-relaxed text-[#5F4556]">{data.disclaimer}</p> : null}
         </div>
         {data.licenceBlurb ? (
-          <p className="max-w-md rounded-2xl border border-brand-plum/10 bg-white/70 p-5 text-sm leading-relaxed text-brand-plum/70 shadow-sm lg:text-right">
+          <p className="max-w-md rounded-2xl border border-brand-plum/10 bg-white/70 p-5 text-sm leading-relaxed text-[#4A3F47] shadow-sm lg:text-right">
             {data.licenceBlurb}
           </p>
         ) : null}
@@ -69,7 +69,7 @@ export function TransportMoveStrip({ data }) {
             <p className="mt-2 text-sm font-medium text-brand-rose/90">
               {formatWeekly(data.symbol, data.currency, city.weeklyCommuteIllustrative)}
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-brand-plum/65">{city.modeMix}</p>
+            <p className="mt-3 text-sm leading-relaxed text-[#4A3F47]">{city.modeMix}</p>
             <p className="mt-4 border-t border-brand-plum/10 pt-4 text-xs leading-relaxed text-[#5F4556]">{city.licenceNote}</p>
           </motion.article>
         ))}

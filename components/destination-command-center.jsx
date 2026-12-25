@@ -50,11 +50,11 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
           >
             Explore public information for {destinationName}
           </h2>
-          <p className="mt-2 max-w-2xl text-sm text-brand-plum/70 md:text-base">
+          <p className="mt-2 max-w-2xl text-sm text-[#4A3F47] md:text-base">
             Choose a broad topic to read general summaries and official links. This hub does not assess
             eligibility, recommend a visa, or provide immigration assistance.
           </p>
-          <p className="mt-3 max-w-2xl text-xs leading-relaxed text-brand-plum/60">
+          <p className="mt-3 max-w-2xl text-xs leading-relaxed text-[#5C515A]">
             {DEFAULT_COMPLIANCE.categoryPageBanner}
           </p>
         </div>
@@ -91,7 +91,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
           className="mt-5 grid gap-4 md:grid-cols-[1.15fr_0.85fr]"
         >
           <div className="rounded-2xl border border-brand-plum/10 bg-white p-5">
-            <p className="text-xs uppercase tracking-[0.15em] text-brand-plum/60">Selected topic</p>
+            <p className="text-xs uppercase tracking-[0.15em] text-[#5C515A]">Selected topic</p>
             <p className="mt-2 text-lg font-semibold text-brand-plum">{activeTopic.summary}</p>
             <ul className="mt-4 space-y-2 text-sm text-brand-plum/80">
               {(activeTopic.points ?? []).map((line) => (
@@ -104,7 +104,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
           </div>
 
           <div className="rounded-2xl border border-brand-plum/10 bg-white p-5">
-            <p className="text-xs uppercase tracking-[0.15em] text-brand-plum/60">Official / institutional links</p>
+            <p className="text-xs uppercase tracking-[0.15em] text-[#5C515A]">Official / institutional links</p>
             <ul className="mt-3 space-y-2 text-sm">
               {(activeTopic.officialLinks ?? []).length ? (
                 activeTopic.officialLinks.map((link) => (
@@ -120,7 +120,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
                   </li>
                 ))
               ) : (
-                <li className="text-brand-plum/70">Open the destination section for MinRosh summaries and source links.</li>
+                <li className="text-[#4A3F47]">Open the destination section for MinRosh summaries and source links.</li>
               )}
             </ul>
 
@@ -130,7 +130,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
             >
               View information section
             </Link>
-            <p className="mt-3 text-xs text-brand-plum/60">{DEFAULT_COMPLIANCE.categoryPageFooter}</p>
+            <p className="mt-3 text-xs text-[#5C515A]">{DEFAULT_COMPLIANCE.categoryPageFooter}</p>
           </div>
         </motion.div>
       </AnimatePresence>

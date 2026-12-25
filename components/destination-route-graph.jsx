@@ -34,7 +34,7 @@ export function DestinationRouteGraph({ destinationName, nodes = [], routes = []
       <h2 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">
         {destinationName} migration route map
       </h2>
-      <p className="mt-2 text-sm text-brand-plum/70 md:text-base">
+      <p className="mt-2 text-sm text-[#4A3F47] md:text-base">
         Visualize the likely path before you commit. Hover-free, tap-ready clarity for desktop and
         mobile.
       </p>
@@ -119,17 +119,17 @@ export function DestinationRouteGraph({ destinationName, nodes = [], routes = []
 
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         <div className="rounded-xl border border-brand-plum/10 bg-white px-4 py-3">
-          <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/55">Estimated runway</p>
+          <p className="text-xs uppercase tracking-[0.12em] text-[#5F4556]">Estimated runway</p>
           <p className="mt-1 text-lg font-semibold text-brand-plum">{activeRoute.eta}</p>
         </div>
         <div className="rounded-xl border border-brand-plum/10 bg-white px-4 py-3">
-          <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/55">Confidence signal</p>
+          <p className="text-xs uppercase tracking-[0.12em] text-[#5F4556]">Confidence signal</p>
           <p className="mt-1 text-lg font-semibold text-brand-plum">{activeRoute.certainty}/100</p>
         </div>
       </div>
 
       <div className="mt-4 rounded-2xl border border-brand-plum/10 bg-white p-4 md:p-5">
-        <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/55">Node drill-down</p>
+        <p className="text-xs uppercase tracking-[0.12em] text-[#5F4556]">Node drill-down</p>
         <h3 className="mt-1 text-lg font-semibold text-brand-plum">
           {nodeGuide?.title ?? activeNode?.label ?? "Route node insight"}
         </h3>

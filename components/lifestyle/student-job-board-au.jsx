@@ -48,7 +48,7 @@ export function StudentJobBoardAu({ data }) {
         <h3 id="job-board-heading" className="text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">
           {data.title}
         </h3>
-        {data.lead ? <p className="text-base leading-relaxed text-brand-plum/65">{data.lead}</p> : null}
+        {data.lead ? <p className="text-base leading-relaxed text-[#4A3F47]">{data.lead}</p> : null}
         {data.disclaimer ? <p className="text-xs leading-relaxed text-[#5F4556]">{data.disclaimer}</p> : null}
       </div>
 
@@ -149,17 +149,17 @@ export function StudentJobBoardAu({ data }) {
               </div>
               <h4 className="mt-4 text-lg font-semibold tracking-tight text-brand-plum">{job.title}</h4>
               <p className="mt-1 text-sm text-[#5F4556]">{job.employer}</p>
-              <dl className="mt-4 grid gap-2 text-sm text-brand-plum/70">
+              <dl className="mt-4 grid gap-2 text-sm text-[#4A3F47]">
                 <div className="flex justify-between gap-4 border-t border-brand-plum/10 pt-4">
-                  <dt className="text-brand-plum/45">Hours</dt>
+                  <dt className="text-[#5F4556]">Hours</dt>
                   <dd className="font-medium text-brand-plum">{job.hoursPerWeek}</dd>
                 </div>
                 <div className="flex justify-between gap-4">
-                  <dt className="text-brand-plum/45">Pay (illustrative)</dt>
+                  <dt className="text-[#5F4556]">Pay (illustrative)</dt>
                   <dd className="text-right font-medium text-brand-plum">{job.payBand}</dd>
                 </div>
               </dl>
-              <p className="mt-4 text-sm leading-relaxed text-brand-plum/65">{job.detail}</p>
+              <p className="mt-4 text-sm leading-relaxed text-[#4A3F47]">{job.detail}</p>
             </article>
           </motion.li>
         ))}

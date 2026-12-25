@@ -209,11 +209,11 @@ export function ContentPage({
             </p>
             <div className="grid gap-8 lg:grid-cols-2 items-start">
               <div>
-                <p className="text-sm font-bold text-brand-plum/40 uppercase tracking-widest mb-2">Who this is for</p>
+                <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#5F4556]">Who this is for</p>
                 <p className="text-base font-semibold text-brand-plum leading-relaxed">{summary}</p>
               </div>
               <div className="space-y-4">
-                <p className="text-sm font-bold text-brand-plum/40 uppercase tracking-widest mb-2">Top 3 actions</p>
+                <p className="mb-2 text-sm font-bold uppercase tracking-widest text-[#5F4556]">Top 3 actions</p>
                 <ul className="space-y-3">
                   {(takeaways?.length ? takeaways : [
                     "Read the official Home Affairs subclass page",
@@ -411,7 +411,7 @@ export function ContentPage({
                 Official Information Finder
               </Link>
             </div>
-            <p className="mt-4 text-[11px] leading-relaxed text-brand-plum/60">
+            <p className="mt-4 text-[11px] leading-relaxed text-[#5C515A]">
               MinRosh provides general information and education support only — not immigration assistance or legal advice.
             </p>
           </div>

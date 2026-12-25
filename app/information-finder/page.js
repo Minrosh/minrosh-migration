@@ -135,7 +135,7 @@ export default async function AssessmentPage() {
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {howItWorks.map((step) => (
               <PremiumGlassCard key={step.number} className="flex h-full flex-col p-6 md:p-7">
-                <p className="text-xs font-semibold uppercase tracking-wide text-brand-plum/60">Step {step.number}</p>
+                <p className="text-xs font-semibold uppercase tracking-wide text-[#5C515A]">Step {step.number}</p>
                 <h3 className="mt-3 text-xl font-bold text-brand-plum [font-family:var(--font-display),Georgia,serif]">{step.title}</h3>
                 <p className="mt-3 text-base leading-relaxed text-brand-plum/80">{step.description}</p>
               </PremiumGlassCard>

@@ -173,11 +173,11 @@ export function SmartNavigator({
           ) : (
             <form ref={emailFormRef} onSubmit={handleEmailSubmit} className="my-6">
               <div className="mb-6 p-4 rounded-2xl bg-brand-plum/5 border border-brand-plum/10 border-dashed text-center">
-                 <p className="text-[0.6rem] uppercase tracking-widest font-bold text-brand-plum/40 mb-2">Preliminary Assessment</p>
+                 <p className="mb-2 text-[0.6rem] font-bold uppercase tracking-widest text-[#5F4556]">Preliminary Assessment</p>
                  <p className="text-sm font-bold text-brand-plum mb-1">
                    Primary Pathway identified: <span className="text-brand-rose">{recommendation?.title || "Calculating..."}</span>
                  </p>
-                 <p className="text-xs text-brand-plum/60 italic">
+                 <p className="text-xs text-[#5C515A] italic">
                    We&apos;ve identified your preparation level and strategic roadmap.
                  </p>
               </div>
@@ -192,7 +192,7 @@ export function SmartNavigator({
                 className="w-full rounded-xl border border-brand-plum/20 bg-white/50 px-4 py-3 text-brand-plum focus:border-brand-rose focus:outline-none focus:ring-1 focus:ring-brand-rose"
                 defaultValue={answers.email || ""}
               />
-              <p className="text-xs text-brand-plum/60 mt-3">
+              <p className="text-xs text-[#5C515A] mt-3">
                 We&apos;ll securely send your personalised AI pathway analysis and confidence report.
               </p>
             </form>
@@ -282,7 +282,7 @@ export function SmartNavigator({
                 <div className="navigator-result-card navigator-result-card--alt">
                   <span className="navigator-result-card-label">Alternative Pathway</span>
                   <p className="navigator-result-mini">
-                    {recommendation.alternative.need} <span className="font-normal text-brand-plum/60">— {recommendation.alternative.reason}</span>
+                    {recommendation.alternative.need} <span className="font-normal text-[#5C515A]">— {recommendation.alternative.reason}</span>
                   </p>
                 </div>
               )}
@@ -300,7 +300,7 @@ export function SmartNavigator({
               <div className="insight-card mt-6">
                 <span className="insight-card__badge">Urgency & Timeline</span>
                 <p className="font-bold text-brand-plum mb-1">{recommendation.urgency}</p>
-                <p className="text-[0.7rem] text-brand-plum/60">Estimated: {recommendation.timelineExpectation}</p>
+                <p className="text-[0.7rem] text-[#5C515A]">Estimated: {recommendation.timelineExpectation}</p>
               </div>
 
               <div className="navigator-result-meta">

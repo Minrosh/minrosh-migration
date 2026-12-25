@@ -61,14 +61,14 @@ export default function BookInformationSessionPage() {
                 Reserve a short discussion to clarify publicly available information themes or education-course
                 options. This is not a visa strategy session, eligibility assessment, or immigration assistance.
               </p>
-              <p className="mt-3 max-w-2xl text-sm text-brand-plum/70">
+              <p className="mt-3 max-w-2xl text-sm text-[#4A3F47]">
                 Discussion slots are 30 minutes, with at least 24 hours&apos; notice. Available windows (Brisbane /
                 AEST): Monday–Friday 7:00 pm–10:00 pm; Saturday–Sunday 9:00 am–10:00 pm (last start 9:30 pm).
               </p>
               {siteData.consultationHoursNote ? (
                 <p className="content-hero__note">{siteData.consultationHoursNote}</p>
               ) : null}
-              <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-brand-plum/80">
+              <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-[#4A3F47]">
                 Review the session options shown in the form below and confirm any amount displayed before payment.
                 Checkout, if used, is only for an information or education discussion — never for immigration
                 assistance.

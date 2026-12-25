@@ -39,7 +39,7 @@ export function PathwayInfographics({ sections = [] }) {
     <section ref={ref} className="pathway-infographics bento-hover" aria-label="Strategy preparation indicators">
       <div className="mb-6 flex items-center justify-between">
         <h3 className="!mb-0 text-brand-plum">Preparation Indicators</h3>
-        <span className="text-[10px] font-bold uppercase tracking-widest text-brand-plum/40">
+        <span className="text-[10px] font-bold uppercase tracking-widest text-[#5F4556]">
           Planning prompts
         </span>
       </div>

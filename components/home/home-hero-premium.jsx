@@ -2,7 +2,7 @@ import Image from "next/image";
 import { HERO_BRISBANE_BLUR_DATA_URL } from "@/lib/marketing/hero-brisbane-blur";
 import { TrackedAnchor, TrackedLink } from "../tracked-link";
 
-/** LCP hero: Brisbane River, CBD skyline, CityCat (see `/public/images/hero-brisbane-river-cbd-hd.jpg`). */
+/** LCP hero: crisp Brisbane CBD / river skyline (≥1920px; see `/public/images/hero-brisbane-river-cbd-hd.jpg`). */
 const HERO_BRISBANE_IMAGE = {
   src: "/images/hero-brisbane-river-cbd-hd.jpg",
   alt: "Brisbane CBD skyline and Brisbane River view from high-rise",

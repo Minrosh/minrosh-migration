@@ -17,7 +17,7 @@ export function DestinationConfidenceStrip({ title, summary, metrics = [], proof
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-rose">Decision confidence</p>
           <h2 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl">{title}</h2>
-          <p className="mt-2 max-w-2xl text-sm text-brand-plum/70 md:text-base">{summary}</p>
+          <p className="mt-2 max-w-2xl text-sm text-[#4A3F47] md:text-base">{summary}</p>
         </div>
         <button
           type="button"
@@ -34,7 +34,7 @@ export function DestinationConfidenceStrip({ title, summary, metrics = [], proof
           const score = clamp(metric.value);
           return (
             <div key={metric.id} className="rounded-2xl border border-brand-plum/10 bg-white p-4">
-              <p className="text-xs uppercase tracking-[0.12em] text-brand-plum/60">{metric.label}</p>
+              <p className="text-xs uppercase tracking-[0.12em] text-[#5C515A]">{metric.label}</p>
               <p className="mt-1 text-lg font-semibold text-brand-plum">{score}/100</p>
               <div className="mt-2 h-2 overflow-hidden rounded-full bg-brand-plum/10">
                 <motion.div

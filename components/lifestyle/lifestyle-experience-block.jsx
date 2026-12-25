@@ -167,7 +167,7 @@ function CostOfLivingCalculator({ col }) {
             />
           ))}
         </div>
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-brand-plum/65">
+        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-[#4A3F47]">
           <span>
             <span className="font-semibold text-brand-plum/85">Fixed-ish spend:</span> {fmt(totalExp)}
           </span>
@@ -212,7 +212,7 @@ function DayInLifeBento({ items, reduce }) {
             >
               <p className="text-xs font-bold uppercase tracking-wide text-brand-rose">{item.time}</p>
               <h4 className="mt-2 text-lg font-semibold tracking-tight text-brand-plum">{item.title}</h4>
-              <p className="mt-3 text-sm leading-relaxed text-brand-plum/70">{item.body}</p>
+              <p className="mt-3 text-sm leading-relaxed text-[#4A3F47]">{item.body}</p>
             </motion.article>
           );
         })}
@@ -241,7 +241,7 @@ function ArrivalChecklist({ block }) {
                 </span>
               </span>
             </summary>
-            <ol className="mt-5 space-y-4 border-t border-brand-plum/10 pt-5 text-sm leading-relaxed text-brand-plum/70">
+            <ol className="mt-5 space-y-4 border-t border-brand-plum/10 pt-5 text-sm leading-relaxed text-[#4A3F47]">
               {g.steps.map((s) => (
                 <li key={s.label}>
                   <p className="font-semibold text-brand-plum/90">{s.label}</p>
@@ -258,12 +258,12 @@ function ArrivalChecklist({ block }) {
 
 function CityVsRegional({ block }) {
   return (
-    <div className={cn("overflow-hidden", cardShell)}>
+    <div className={cn("min-w-0 max-w-full overflow-hidden", cardShell)}>
       <div className="border-b border-brand-plum/10 bg-gradient-to-r from-brand-plum/[0.04] to-transparent px-8 py-6">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-rose/90">Place compare</p>
         <h3 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum">{block.title}</h3>
       </div>
-      <div className="overflow-x-auto">
+      <div className="min-w-0 max-w-full overflow-x-auto">
         <table className="min-w-full text-left text-sm">
           <thead>
             <tr className="border-b border-brand-plum/10 text-[#5F4556]">
@@ -278,8 +278,8 @@ function CityVsRegional({ block }) {
                 <th scope="row" className="px-6 py-4 font-semibold tracking-tight text-brand-plum">
                   {row.aspect}
                 </th>
-                <td className="px-6 py-4 leading-relaxed text-brand-plum/70">{row.city}</td>
-                <td className="px-6 py-4 leading-relaxed text-brand-plum/70">{row.regional}</td>
+                <td className="px-6 py-4 leading-relaxed text-[#4A3F47]">{row.city}</td>
+                <td className="px-6 py-4 leading-relaxed text-[#4A3F47]">{row.regional}</td>
               </tr>
             ))}
           </tbody>
@@ -310,7 +310,7 @@ function GlobalCompareCards({ guide }) {
         <h2 id="lifestyle-global-heading" className="text-3xl font-semibold tracking-tight text-brand-plum md:text-4xl">
           {guide.title}
         </h2>
-        <p className="text-lg leading-relaxed text-brand-plum/65">{guide.lead}</p>
+        <p className="text-lg leading-relaxed text-[#4A3F47]">{guide.lead}</p>
         <p className="text-sm leading-relaxed text-[#5F4556]">{guide.disclaimer}</p>
       </header>
       <div className="relative mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
@@ -323,7 +323,7 @@ function GlobalCompareCards({ guide }) {
             className="flex flex-col rounded-2xl border border-brand-plum/[0.08] bg-white/95 p-6 shadow-lux transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-rose/25 hover:shadow-lux-lg"
           >
             <h3 className="text-xl font-semibold tracking-tight text-brand-plum">{card.name}</h3>
-            <dl className="mt-5 flex flex-1 flex-col gap-5 text-sm leading-relaxed text-brand-plum/70">
+            <dl className="mt-5 flex flex-1 flex-col gap-5 text-sm leading-relaxed text-[#4A3F47]">
               <div>
                 <dt className="text-xs font-bold uppercase tracking-wide text-brand-rose/80">Rent feel</dt>
                 <dd className="mt-1.5">{card.rentBand}</dd>
@@ -381,7 +381,7 @@ function DestinationBundle({ guide, first14, transport, jobBoard }) {
           <h2 id="lifestyle-destination-heading" className="text-3xl font-semibold tracking-tight text-brand-plum md:text-4xl">
             {guide.title}
           </h2>
-          <p className="text-lg leading-relaxed text-brand-plum/65">{guide.lead}</p>
+          <p className="text-lg leading-relaxed text-[#4A3F47]">{guide.lead}</p>
           <p className="text-sm leading-relaxed text-[#5F4556]">{guide.disclaimer}</p>
         </motion.header>
       </section>

@@ -55,8 +55,8 @@ export default function PartnerVisaPage() {
         title={pageData.headline}
         intro={pageData.intro}
         heroImage={{
-          src: "/images/hero-brisbane-river-cbd-hd.jpg",
-          alt: "Brisbane CBD skyline and River at dusk for partner visa evidence planning guidance",
+          src: "/images/visual-strip-destinations.jpg",
+          alt: "Destination photography for partner visa evidence planning guidance",
         }}
         breadcrumbs={[
           { href: "/", label: "Home" },

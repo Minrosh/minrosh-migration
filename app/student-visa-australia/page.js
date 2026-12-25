@@ -34,7 +34,7 @@ export default function StudentVisaPage() {
       eyebrow="Student Visa Australia"
       title={pageData.headline}
       subtitle={pageData.intro}
-      bgImage="/images/hero-brisbane-river-cbd-hd.jpg"
+      bgImage="/images/visual-strip-planning.jpg"
       bgAlt="Brisbane CBD skyline and River at dusk for student visa planning guidance"
     />
   );
@@ -82,8 +82,8 @@ export default function StudentVisaPage() {
             title={pageData.headline}
             intro={pageData.intro}
             heroImage={{
-          src: "/images/hero-brisbane-river-cbd-hd.jpg",
-          alt: "Brisbane CBD skyline and River at dusk for student visa planning guidance",
+          src: "/images/visual-strip-planning.jpg",
+          alt: "Planning and study pathway photography for student visa guidance",
             }}
             breadcrumbs={[
           { href: "/", label: "Home" },

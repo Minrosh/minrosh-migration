@@ -40,7 +40,7 @@ export function OfficialInformationFinder() {
       className="rounded-[2rem] border border-brand-plum/20 bg-white p-6 shadow-[var(--shadow-lux-lg)] sm:p-8 md:p-10"
       aria-labelledby="information-finder-heading"
     >
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-plum/70">
+      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#4A3F47]">
         Official Information Finder
       </p>
       <h2 id="information-finder-heading" className="mt-2 text-2xl font-bold text-brand-plum [font-family:var(--font-display),Georgia,serif] md:text-3xl">
@@ -80,13 +80,13 @@ export function OfficialInformationFinder() {
                 <p className="font-semibold text-brand-plum">
                   {source.name}
                   {source.isOfficial === false ? (
-                    <span className="ml-2 text-xs font-medium text-brand-plum/60">(MinRosh summary)</span>
+                    <span className="ml-2 text-xs font-medium text-[#5C515A]">(MinRosh summary)</span>
                   ) : (
-                    <span className="ml-2 text-xs font-medium text-brand-plum/60">(Official / institutional)</span>
+                    <span className="ml-2 text-xs font-medium text-[#5C515A]">(Official / institutional)</span>
                   )}
                 </p>
-                <p className="mt-1 text-xs text-brand-plum/60">Last checked: {source.lastChecked}</p>
-                <p className="mt-1 text-xs text-brand-plum/60">
+                <p className="mt-1 text-xs text-[#5C515A]">Last checked: {source.lastChecked}</p>
+                <p className="mt-1 text-xs text-[#5C515A]">
                   Always verify the current official information before acting.
                 </p>
                 {source.url.startsWith("http") ? (

@@ -53,8 +53,10 @@ export function SiteFooterInteractive({ brand, children }) {
       {children}
 
       <div className="site-footer__newsletter">
-        <strong>Newsletter</strong>
-        <p>Get migration and visa updates by email.</p>
+        <div className="site-footer__newsletter-copy">
+          <strong>Newsletter</strong>
+          <p>Get migration and visa updates by email.</p>
+        </div>
         <NewsletterForm />
       </div>
     </>

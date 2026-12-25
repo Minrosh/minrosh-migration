@@ -93,7 +93,7 @@ export function ExitIntentPopup() {
           </Link>
           <button
             onClick={() => setIsVisible(false)}
-            className="mt-4 inline-flex min-h-[48px] touch-manipulation items-center justify-center text-sm font-semibold text-brand-plum/50 transition hover:text-brand-plum"
+            className="mt-4 inline-flex min-h-[48px] touch-manipulation items-center justify-center text-sm font-semibold text-[#5F4556] transition hover:text-brand-plum"
           >
             No thanks, I&apos;ll figure it out myself
           </button>

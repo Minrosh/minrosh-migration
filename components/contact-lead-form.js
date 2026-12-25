@@ -304,7 +304,7 @@ export function ContactLeadForm({
         <span className="sr-only">{label}</span>
         <div className="relative">
           {inputEl}
-          <span className="pointer-events-none absolute left-3 top-2 text-xs font-semibold uppercase tracking-[0.12em] text-brand-plum/60">
+          <span className="pointer-events-none absolute left-3 top-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#5C515A]">
             {label}
           </span>
         </div>
@@ -494,7 +494,7 @@ export function ContactLeadForm({
     <form ref={formRef} className={`contact-form bento-hover ${className}`.trim()} onSubmit={handleSubmit}>
       <div className="mb-8 border-b border-brand-plum/5 pb-6">
         <h3 className="text-2xl font-black text-brand-plum mb-2">Send an enquiry</h3>
-        <p className="text-sm text-brand-plum/60 font-medium mb-4">General information or education-course enquiries only. We usually reply within 1 business day.</p>
+        <p className="text-sm text-[#5C515A] font-medium mb-4">General information or education-course enquiries only. We usually reply within 1 business day.</p>
         
         <div className="flex flex-wrap gap-4">
           <div className="flex items-center gap-2 bg-brand-rose/5 px-3 py-1.5 rounded-full border border-brand-rose/10">
@@ -665,7 +665,7 @@ export function ContactLeadForm({
                     : "hint-consultation-hours"
                 }
               />
-              <span id="hint-consultation-hours" className="text-xs text-brand-plum/60 mt-1 block leading-relaxed">
+              <span id="hint-consultation-hours" className="text-xs text-[#5C515A] mt-1 block leading-relaxed">
                 Date and time are in your selected time zone; bookings need at least{" "}
                 {consultationMinAdvanceHours} hours&apos; notice. Available windows are enforced in{" "}
                 <strong className="font-semibold text-brand-plum/80">Brisbane (AEST)</strong>:
@@ -683,7 +683,7 @@ export function ContactLeadForm({
                 <option value="Australia/Brisbane">Australia/Brisbane (AEST)</option>
                 <option value="Asia/Colombo">Asia/Colombo (Sri Lanka)</option>
               </select>
-              <span className="text-xs text-brand-plum/60 mt-1 block">
+              <span className="text-xs text-[#5C515A] mt-1 block">
                 Discussion length is fixed at 30 minutes (matches calendar and payment). Windows above refer to
                 Brisbane local time even when another zone is selected for display.
               </span>
@@ -735,7 +735,7 @@ export function ContactLeadForm({
               aria-describedby={fieldErrors.message ? "err-message msg-char-count" : "msg-char-count"}
             />
           </label>
-          <p id="msg-char-count" className="mb-1 text-right text-xs font-semibold text-brand-plum/55" aria-live="polite">
+          <p id="msg-char-count" className="mb-1 text-right text-xs font-semibold text-[#5C515A]" aria-live="polite">
             {String(form.message || "").length} / {MAX_CONTACT_MESSAGE_CHARS}
           </p>
           {quizSummaryLine ? (
@@ -771,7 +771,7 @@ export function ContactLeadForm({
             aria-describedby={fieldErrors.formAcknowledgementAccepted ? "err-formAcknowledgementAccepted" : undefined}
             required
           />
-          <span className="text-xs font-medium text-brand-plum/70 leading-relaxed">{acknowledgementLabel}</span>
+          <span className="text-xs font-medium text-[#4A3F47] leading-relaxed">{acknowledgementLabel}</span>
         </label>
         {fieldErrors.formAcknowledgementAccepted ? (
           <p className="field-error -mt-4 px-4" id="err-formAcknowledgementAccepted" role="alert">
@@ -792,7 +792,7 @@ export function ContactLeadForm({
             aria-invalid={fieldErrors.privacyPolicyAccepted ? "true" : undefined}
             aria-describedby={fieldErrors.privacyPolicyAccepted ? "err-privacyPolicyAccepted" : undefined}
           />
-          <span className="text-xs font-medium text-brand-plum/70 leading-relaxed">
+          <span className="text-xs font-medium text-[#4A3F47] leading-relaxed">
             I have read the{" "}
             <Link href="/privacy-policy" className="text-brand-rose underline font-bold" onClick={(e) => e.stopPropagation()}>
               Privacy Policy
@@ -848,7 +848,7 @@ export function ContactLeadForm({
         <div className="contact-form__step-actions mt-4 flex items-center justify-between">
           <button
             type="button"
-            className="text-xs font-bold text-brand-plum/40 hover:text-brand-rose transition-colors"
+            className="text-xs font-bold text-[#5C515A] transition-colors hover:text-brand-rose"
             onClick={() => setCurrentStep((prev) => Math.max(0, prev - 1))}
             disabled={currentStep === 0 || state.status === "loading"}
           >
