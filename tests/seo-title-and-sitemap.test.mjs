@@ -74,13 +74,18 @@ describe("document titles", () => {
 });
 
 describe("public sitemap routes", () => {
-  it("keeps destination hubs and omits consolidated section/thin routes", () => {
-    const routes = buildPublicSitemapRoutes({
-      australia: {},
-      canada: {},
-      "new-zealand": {},
-      "united-kingdom": {},
-    });
+  it("keeps destination hubs and omits consolidated section/thin routes", async () => {
+    const { visaUpdateArticleRoutes } = await import("../lib/visa-update-articles.js");
+    const articleRoutes = visaUpdateArticleRoutes();
+    const routes = buildPublicSitemapRoutes(
+      {
+        australia: {},
+        canada: {},
+        "new-zealand": {},
+        "united-kingdom": {},
+      },
+      articleRoutes
+    );
     expect(routes).toContain("/destinations/australia");
     expect(routes).toContain("/australian-visas-official-sources");
     expect(routes).toContain("/information-finder");
@@ -95,7 +100,11 @@ describe("public sitemap routes", () => {
     expect(routes).not.toContain("/immigration-news");
     expect(routes).not.toContain("/assessment");
     expect(routes).not.toContain("/education-consultation");
-    expect(routes.length).toBe(40);
+    for (const path of articleRoutes) {
+      expect(routes).toContain(path);
+    }
+    expect(articleRoutes.length).toBe(8);
+    expect(routes.length).toBe(48);
   });
 
   it("does not stamp static routes with the current time", () => {

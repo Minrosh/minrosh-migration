@@ -3,12 +3,13 @@ import {
   buildPublicSitemapRoutes,
   staticSitemapEntry,
 } from "../lib/public-indexable-routes";
+import { visaUpdateArticleRoutes } from "../lib/visa-update-articles";
 
 /** Refresh sitemap frequently so deploy/content updates are reflected sooner. */
 export const revalidate = 300;
 
 export default function sitemap() {
-  const routes = buildPublicSitemapRoutes(destinations);
-  // News notes live as anchors on /updates (legacy /immigration-news/* 308s). Do not list redirecting URLs.
+  const routes = buildPublicSitemapRoutes(destinations, visaUpdateArticleRoutes());
+  // Legacy /immigration-news/* 308s stay off the sitemap; dedicated /updates/<slug> pages are listed.
   return routes.map((route) => staticSitemapEntry(route));
 }

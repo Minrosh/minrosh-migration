@@ -13,7 +13,8 @@ function escapeXml(value) {
 }
 
 /**
- * Minimal RSS 2.0 feed for immigration notes (canonical surface: /updates#slug).
+ * Minimal RSS 2.0 feed for immigration notes.
+ * Dedicated articles use `/updates/<slug>`; older notes keep `/updates#slug` anchors.
  */
 export async function GET() {
   const site = "https://minroshmigration.com.au";
@@ -21,7 +22,11 @@ export async function GET() {
     .filter((n) => n?.slug && n?.title)
     .slice(0, 40)
     .map((n) => {
-      const link = `${sitemapUrlForPath("/updates")}#${n.slug}`;
+      const href = String(n.href || "").trim();
+      const link =
+        href.startsWith("/updates/") && !href.includes("#")
+          ? sitemapUrlForPath(href.split(/[?#]/)[0])
+          : `${sitemapUrlForPath("/updates")}#${n.slug}`;
       const pubDate = n.date || n.updatedAt || "";
       let rfc822 = "";
       if (pubDate) {
