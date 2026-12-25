@@ -21,7 +21,8 @@ export function SiteFooterInteractive({ brand, children }) {
               width={48}
               height={48}
               sizes="48px"
-              className="brand__mark-img object-cover"
+              priority
+              className="brand__mark-img h-12 w-12 object-cover"
             />
           </span>
           <span className="brand__text">
