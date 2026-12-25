@@ -510,9 +510,8 @@ export function ContactLeadForm({
         <div className="mb-6 rounded-2xl border border-brand-plum/10 bg-brand-cream/50 p-4 text-sm text-brand-plum/80">
           <p className="font-semibold text-brand-plum">What this discussion covers</p>
           <p className="mt-1 leading-relaxed">
-            Book a general information discussion or education-course conversation. We do not assess visa eligibility,
-            recommend a visa, or prepare or lodge applications. For personalised immigration assistance, use a registered
-            migration agent or Australian legal practitioner.
+            Book a general information discussion or education-course conversation. Share questions about public
+            information themes or education options — not a personal eligibility assessment or visa application.
           </p>
         </div>
       ) : null}
