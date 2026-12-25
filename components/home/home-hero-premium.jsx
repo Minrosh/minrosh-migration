@@ -139,7 +139,7 @@ export function HomeHeroPremium({ whatsappHref }) {
             alt={HERO_BRISBANE_IMAGE.alt}
             fill
             className="object-cover object-[center_42%]"
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 1600px, 100vw"
+            sizes="100vw"
             decoding="async"
             placeholder="blur"
             blurDataURL={HERO_BRISBANE_BLUR_DATA_URL}

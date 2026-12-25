@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         sections={[
           {
             title: "Information we collect",
-            body: "MinRosh Migration may collect personal information that visitors provide through contact forms, WhatsApp links, email communication, and consultation requests. This may include your name, email address, phone number, destination preference, and information about your migration or study goals.",
+            body: "MinRosh Migration may collect personal information that visitors provide through contact forms, WhatsApp links, email communication, and information-session requests. This may include your name, email address, phone number, destination preference, and information about your migration or study goals.",
           },
           {
             title: "How information is used",

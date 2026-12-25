@@ -45,8 +45,8 @@ export default function CountryComparisonGuidePage() {
         title={guideData.headline}
         intro={guideData.intro}
         heroImage={{
-          src: "/images/hero-brisbane-river-cbd-hd.jpg",
-          alt: "Brisbane CBD skyline and River at dusk for country comparison guidance",
+          src: "/images/destinations/canada.webp",
+          alt: "Vancouver harbour and city skyline for Australia versus Canada migration comparison",
         }}
         breadcrumbs={[
           { href: "/", label: "Home" },

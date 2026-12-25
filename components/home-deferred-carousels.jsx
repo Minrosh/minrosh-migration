@@ -25,7 +25,7 @@ export function HomeDeferredCarousels({ newsItems = [] }) {
       <div className="home-band relative z-10 mx-auto w-full min-w-0">
         <div className="mb-6 flex flex-col justify-between gap-4 sm:mb-8 md:flex-row md:items-end">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
               Official sources
             </p>
             <h2

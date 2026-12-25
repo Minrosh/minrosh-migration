@@ -7,6 +7,7 @@ import destinationRouteGraphData from "../../../data/destination-route-graph.jso
 import destinationRouteNodeGuidesData from "../../../data/destination-route-node-guides.json";
 import destinationConfidenceStripData from "../../../data/destination-confidence-strip.json";
 import { ContentPage } from "../../../components/content-page";
+import { BreadcrumbsNav } from "../../../components/breadcrumbs-nav";
 import { HubAustraliaAside } from "../../../components/hub-australia-aside";
 import { SiteShell } from "../../../components/site-shell";
 import { StructuredData } from "../../../components/structured-data";
@@ -106,15 +107,19 @@ export default async function DestinationPage({ params }) {
           { name: page.name, path },
         ])}
       />
+      <BreadcrumbsNav
+        currentPath={path}
+        items={[
+          { label: "Home", href: "/" },
+          { label: page.name, href: path },
+        ]}
+      />
       <DestinationSectionSubnav slug={slug} name={page.name} />
       <ContentPage
         eyebrow={`${page.name} hub`}
         title={page.headline}
         intro={page.intro}
-        breadcrumbs={[
-          { href: "/", label: "Home" },
-          { href: path, label: page.name },
-        ]}
+        breadcrumbs={[]}
         officialResources={page.officialLinks}
         sections={page.sections}
         related={page.relatedSiteLinks}

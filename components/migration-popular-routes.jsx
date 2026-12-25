@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useRef } from "react";
 import { PublicFileImg } from "./public-file-img";
 
 const ROUTES = [
@@ -12,7 +15,7 @@ const ROUTES = [
     href: "/student-visa-australia",
     title: "Student visa",
     description: "Subclass 500 planning with Genuine Student evidence and course alignment.",
-    image: { src: "/images/hero-brisbane-river-cbd-hd.jpg", alt: "Education and visa planning context — Brisbane River" },
+    image: { src: "/images/brand-atmosphere-brisbane.jpg", alt: "Education and visa planning context — Brisbane atmosphere" },
   },
   {
     href: "/partner-visa-australia",
@@ -24,17 +27,21 @@ const ROUTES = [
     href: "/employer-sponsored-visas",
     title: "Employer-sponsored",
     description: "Where employer-backed nomination fits alongside your occupation story.",
-    image: { src: "/images/destinations/australia.webp", alt: "Australian destination context — employer-sponsored pathway" },
-  },
-  {
-    href: "/contact",
-    title: "Speak with the team",
-    description: "Share a non-sensitive enquiry about your questions — no passports or ID documents.",
-    image: { src: "/images/brisbane-skyline.jpg", alt: "Brisbane skyline — contact MinRosh Migration" },
+    image: { src: "/images/hero-sydney-real.v2.webp", alt: "Australian destination context — employer-sponsored pathway" },
   },
 ];
 
 export function MigrationPopularRoutes() {
+  const trackRef = useRef(null);
+
+  const scrollByCard = (direction) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const card = track.querySelector(".migration-popular-routes__card");
+    const amount = (card?.getBoundingClientRect().width || 280) + 18;
+    track.scrollBy({ left: direction * amount, behavior: "smooth" });
+  };
+
   return (
     <section className="migration-popular-routes" aria-labelledby="migration-popular-routes-heading">
       <div className="migration-popular-routes__head">
@@ -48,9 +55,51 @@ export function MigrationPopularRoutes() {
           before lodging.
         </p>
       </div>
-      <div className="migration-popular-routes__track no-scrollbar" role="list">
+
+      <div className="migration-popular-routes__shell">
+        <button
+          type="button"
+          className="migration-popular-routes__nav migration-popular-routes__nav--prev"
+          aria-label="Previous pathway cards"
+          onClick={() => scrollByCard(-1)}
+        >
+          ‹
+        </button>
+        <div className="migration-popular-routes__track no-scrollbar" role="list" ref={trackRef}>
+          {ROUTES.map((route) => (
+            <Link key={route.href} href={route.href} className="migration-popular-routes__card" role="listitem">
+              <div className="migration-popular-routes__thumb">
+                <PublicFileImg
+                  src={route.image.src}
+                  alt={route.image.alt}
+                  width={640}
+                  height={400}
+                  className="h-full w-full object-cover"
+                  sizes="300px"
+                />
+              </div>
+              <div className="migration-popular-routes__body">
+                <h3>{route.title}</h3>
+                <p>{route.description}</p>
+              </div>
+              <span className="migration-popular-routes__cta">Open hub →</span>
+            </Link>
+          ))}
+        </div>
+        <button
+          type="button"
+          className="migration-popular-routes__nav migration-popular-routes__nav--next"
+          aria-label="Next pathway cards"
+          onClick={() => scrollByCard(1)}
+        >
+          ›
+        </button>
+        <div className="migration-popular-routes__fade" aria-hidden />
+      </div>
+
+      <div className="migration-popular-routes__grid" role="list">
         {ROUTES.map((route) => (
-          <Link key={route.href} href={route.href} className="migration-popular-routes__card" role="listitem">
+          <Link key={`grid-${route.href}`} href={route.href} className="migration-popular-routes__card" role="listitem">
             <div className="migration-popular-routes__thumb">
               <PublicFileImg
                 src={route.image.src}
@@ -58,7 +107,7 @@ export function MigrationPopularRoutes() {
                 width={640}
                 height={400}
                 className="h-full w-full object-cover"
-                sizes="300px"
+                sizes="(max-width: 900px) 50vw, 25vw"
               />
             </div>
             <div className="migration-popular-routes__body">

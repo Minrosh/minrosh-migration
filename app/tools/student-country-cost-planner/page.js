@@ -32,7 +32,7 @@ export default function StudentCountryCostPlannerPage() {
       />
 
       <article className="content-page">
-        <nav className="content-breadcrumbs text-sm text-brand-plum/60" aria-label="Breadcrumb">
+        <nav className="content-breadcrumbs text-sm text-[#4A3F47]" aria-label="Breadcrumb">
           <Link href="/" className="hover:text-brand-rose">
             Home
           </Link>

@@ -9,11 +9,11 @@ import { StructuredData } from "../../components/structured-data";
 const path = "/referral-program";
 
 export const metadata = buildMetadata({
-  title: "Referral program",
+  title: "Partner & community referrals",
   description:
-    "Partner with MinRosh Migration and receive tracked referral links for education, employer and community lead introductions.",
+    "Introduce education, employer, or community contacts to MinRosh Migration. Simple partner referrals for general information and education-course support.",
   path,
-  keywords: ["migration referral program", "visa referral partner", "MinRosh referral"],
+  keywords: ["migration partner referral", "community referral partner", "MinRosh referral"],
 });
 
 export default function ReferralProgramPage() {
@@ -24,7 +24,7 @@ export default function ReferralProgramPage() {
       <StructuredData
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Referral program", path },
+          { name: "Partner & community referrals", path },
         ])}
       />
       <article className="content-page">
@@ -32,29 +32,30 @@ export default function ReferralProgramPage() {
           currentPath={path}
           items={[
             { label: "Home", href: "/" },
-            { label: "Referral program", href: path },
+            { label: "Partner & community referrals", href: path },
           ]}
         />
 
         <section className="content-hero">
           <div className="content-hero__grid">
             <div className="content-hero__copy">
-              <p className="section-label">Growth partnerships</p>
-              <h1>Referral program for agents, employers, and community leaders</h1>
+              <p className="section-label">Quiet partnerships</p>
+              <h1>Partner &amp; community referrals</h1>
               <p>
-                We partner with trusted introducers who support migrants with accurate guidance and clear next-step pathways.
-                You receive a tracked referral link so every lead can be attributed correctly.
+                We welcome trusted introducers who help people find clear, publicly available migration information
+                and education-course support. When someone reaches us through your introduction, we can recognise that
+                connection.
               </p>
             </div>
           </div>
         </section>
 
         <section className="content-section bento-hover">
-          <h2>How attribution works</h2>
+          <h2>How introductions work</h2>
           <ul className="feature-list">
-            <li>Each partner receives a unique tracked referral link issued during onboarding</li>
-            <li>Referral source and code are saved against enquiries and CRM leads automatically</li>
-            <li>Performance can be reviewed by pathway segment and conversion outcome</li>
+            <li>Share a simple partner introduction link after a short onboarding conversation</li>
+            <li>Enquiries can note your organisation so we understand how they found MinRosh</li>
+            <li>We stay within general information and education-course support — not immigration assistance</li>
           </ul>
         </section>
 
@@ -68,16 +69,17 @@ export default function ReferralProgramPage() {
         </section>
 
         <section className="content-section bento-hover">
-          <h2>Start as a referral partner</h2>
+          <h2>Start a partner conversation</h2>
           <p>
-            Send us your organisation details and target visa streams. We will issue your tracked link and onboarding summary.
+            Tell us about your organisation and the people you support. We will share next steps for introductions —
+            without promising visa outcomes or acting as a migration agent.
           </p>
           <div className="content-aside-card__actions">
             <Link href="/contact?ref=referral_program" className="btn btn-primary">
               Contact partnership desk
             </Link>
             <Link href="/book-information-session?ref=referral_program" className="btn btn-ghost">
-              Book partner call
+              Book a session
             </Link>
           </div>
         </section>

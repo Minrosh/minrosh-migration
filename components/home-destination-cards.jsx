@@ -38,7 +38,7 @@ export function HomeDestinationCards({ countries }) {
   return (
     <section className="home-section" aria-labelledby="home-destinations-heading">
       <div className="home-band relative isolate mx-auto w-full min-w-0">
-        <p className="relative z-10 text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+        <p className="relative z-10 text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
           Destination information hubs
         </p>
         <h2

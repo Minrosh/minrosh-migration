@@ -41,8 +41,8 @@ export default function VisaRefusalAppealGuidePage() {
         title={guideData.headline}
         intro={guideData.intro}
         heroImage={{
-          src: "/images/hero-brisbane-river-cbd-hd.jpg",
-          alt: "Brisbane CBD skyline and River at dusk for refusal and appeal guidance",
+          src: "/images/brand-atmosphere.webp",
+          alt: "Calm Brisbane atmosphere for visa refusal and ART review general information",
         }}
         breadcrumbs={[
           { href: "/", label: "Home" },

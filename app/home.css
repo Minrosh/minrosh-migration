@@ -200,7 +200,11 @@
 }
 
 /* Premium homepage: generous rhythm between bands (matches wide hero). */
-.portal-shell--premium-home .home-hero-premium-section + .home-section,
+.portal-shell--premium-home .home-hero-premium-section + div,
+.portal-shell--premium-home .home-hero-premium-section + .home-section {
+  margin-top: clamp(12px, 2.2vh, 26px); /* ~35% tighter hero → trust gap */
+}
+
 .portal-shell--premium-home .home-section + .home-section {
   margin-top: clamp(20px, 3.5vh, 40px);
 }
@@ -473,7 +477,16 @@
 
   .portal-shell--premium-home .home-hero-premium__lane {
     justify-content: flex-start;
-    padding-bottom: 1.25rem;
+    padding-bottom: calc(1.75rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .portal-shell--premium-home .home-hero-premium__glass-inner .flex.flex-col.gap-3,
+  .portal-shell--premium-home .home-hero-premium__cta {
+    margin-bottom: 0;
+  }
+
+  .portal-shell--premium-home .home-hero-premium__content-card {
+    margin-bottom: 0.35rem;
   }
 
   .portal-shell--premium-home .home-hero-premium__upper {
@@ -501,10 +514,10 @@
 
   /* Mobile hero: 3–4 clean H1 lines; full eyebrow visible; room above tab bar */
   .portal-shell--premium-home .home-hero-premium__heading {
-    font-size: clamp(1.35rem, 5.6vw, 1.75rem);
+    font-size: clamp(1.65rem, 7vw, 2.15rem);
     line-height: 1.12;
     letter-spacing: -0.025em;
-    max-width: 18ch;
+    max-width: 17ch;
   }
 
   .portal-shell--premium-home .home-hero-premium__badge {
@@ -689,7 +702,7 @@
   font-size: 0.6875rem;
   font-weight: 500;
   line-height: 1.3;
-  color: rgba(31, 16, 32, 0.55);
+  color: #5c515a; /* WCAG AA at ~11px on ivory */
   max-width: 16rem;
 }
 

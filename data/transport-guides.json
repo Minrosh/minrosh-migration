@@ -2,7 +2,7 @@
   "australia": {
     "eyebrow": "Move around",
     "title": "Public transport & driving, city by city",
-    "lead": "Weekly commute costs below are fictional planning bands (single zone or modest drive) — tune them to your suburb and campus or office postcode.",
+    "lead": "Weekly commute costs below are illustrative planning examples (single zone or modest drive) — tune them to your suburb and campus or office postcode.",
     "disclaimer": "Verify fares, tolls, and licence recognition with state transport authorities before you rely on any figure here.",
     "currency": "AUD",
     "symbol": "$",
@@ -39,7 +39,7 @@
   "canada": {
     "eyebrow": "Move around",
     "title": "Transit passes, winter detours, and plates",
-    "lead": "Weekly numbers are mock totals mixing transit pass amortisation and modest fuel — winter adds Uber spikes.",
+    "lead": "Weekly numbers are illustrative estimates mixing transit pass amortisation and modest fuel — winter adds Uber spikes.",
     "disclaimer": "Provinces issue driver licences; cities set transit fares. Confirm before you budget.",
     "currency": "CAD",
     "symbol": "$",
@@ -56,7 +56,7 @@
   "united-kingdom": {
     "eyebrow": "Move around",
     "title": "Railcards, zones, and the left seat",
-    "lead": "Mock weekly totals assume a mix of TfL or regional rail plus occasional taxi when late — London is its own league.",
+    "lead": "Illustrative weekly estimates assume a mix of TfL or regional rail plus occasional taxi when late — London is its own league.",
     "disclaimer": "ULEZ, LEZ, and clean-air zones change often—check before you buy a car.",
     "currency": "GBP",
     "symbol": "£",

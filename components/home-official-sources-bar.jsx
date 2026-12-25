@@ -31,7 +31,7 @@ export function HomeOfficialSourcesBar() {
       <div className="home-band border-y border-[var(--line)] bg-[var(--surface-stone)] py-5 sm:py-6">
         <p
           id="home-official-sources-heading"
-          className="text-center text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)] sm:text-[11px]"
+          className="text-center text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)] sm:text-[11px]"
         >
           Official government sources
         </p>

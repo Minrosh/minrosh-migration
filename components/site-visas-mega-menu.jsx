@@ -107,7 +107,7 @@ export function SiteVisasMegaMenu() {
             </Link>
           </div>
           <p className="visas-mega__disclaimer">
-            Topic tools provide general public information only and do not assess eligibility or provide immigration assistance.
+            General public information only — not eligibility advice or immigration assistance.
           </p>
         </div>
       </div>

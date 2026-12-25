@@ -29,10 +29,10 @@ export function StudentJobBoardAu({ data }) {
 
   const zoneClass =
     zone?.tone === "emerald"
-      ? "border-emerald-200/80 bg-emerald-50/70 text-emerald-900"
+      ? "border-[rgba(86,44,73,0.14)] bg-[#FAF8F5] text-[var(--brand-plum)]"
       : zone?.tone === "amber"
-        ? "border-amber-200/80 bg-amber-50/80 text-amber-950"
-        : "border-rose-200/80 bg-rose-50/80 text-rose-950";
+        ? "border-[rgba(184,146,84,0.4)] bg-[#FAF8F5] text-[var(--brand-plum)]"
+        : "border-[rgba(118,53,83,0.22)] bg-[#F2ECE8] text-[var(--brand-plum)]";
 
   if (!data) return null;
 
@@ -49,7 +49,7 @@ export function StudentJobBoardAu({ data }) {
           {data.title}
         </h3>
         {data.lead ? <p className="text-base leading-relaxed text-brand-plum/65">{data.lead}</p> : null}
-        {data.disclaimer ? <p className="text-xs leading-relaxed text-brand-plum/50">{data.disclaimer}</p> : null}
+        {data.disclaimer ? <p className="text-xs leading-relaxed text-[#5F4556]">{data.disclaimer}</p> : null}
       </div>
 
       {meter ? (
@@ -141,14 +141,14 @@ export function StudentJobBoardAu({ data }) {
                 {job.tags.map((t) => (
                   <span
                     key={t}
-                    className="rounded-full bg-brand-plum/[0.04] px-3 py-1 text-xs font-semibold uppercase tracking-wide text-brand-plum/55"
+                    className="rounded-full bg-brand-plum/[0.04] px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#5F4556]"
                   >
                     {t}
                   </span>
                 ))}
               </div>
               <h4 className="mt-4 text-lg font-semibold tracking-tight text-brand-plum">{job.title}</h4>
-              <p className="mt-1 text-sm text-brand-plum/50">{job.employer}</p>
+              <p className="mt-1 text-sm text-[#5F4556]">{job.employer}</p>
               <dl className="mt-4 grid gap-2 text-sm text-brand-plum/70">
                 <div className="flex justify-between gap-4 border-t border-brand-plum/10 pt-4">
                   <dt className="text-brand-plum/45">Hours</dt>
@@ -166,7 +166,7 @@ export function StudentJobBoardAu({ data }) {
       </ul>
 
       {!filtered.length ? (
-        <p className="mt-6 text-sm text-brand-plum/55">No sample roles in this filter—try All.</p>
+        <p className="mt-6 text-sm text-[#5F4556]">No sample roles in this filter—try All.</p>
       ) : null}
     </section>
   );

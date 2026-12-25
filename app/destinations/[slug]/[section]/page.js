@@ -4,6 +4,7 @@ import siteData from "../../../../data/site.json";
 import outcomeSimulatorData from "../../../../data/destination-outcome-simulator.json";
 import destinationConfidenceStripData from "../../../../data/destination-confidence-strip.json";
 import { ContentPage } from "../../../../components/content-page";
+import { BreadcrumbsNav } from "../../../../components/breadcrumbs-nav";
 import { SiteShell } from "../../../../components/site-shell";
 import { StructuredData } from "../../../../components/structured-data";
 import { buildMetadata, breadcrumbJsonLd } from "../../../../lib/seo";
@@ -99,16 +100,20 @@ export default async function DestinationSectionPage({ params }) {
       {jsonLd.map((item, i) => (
         <StructuredData key={i} data={item} />
       ))}
+      <BreadcrumbsNav
+        currentPath={path}
+        items={[
+          { label: "Home", href: "/" },
+          { label: hub.name, href: hubPath },
+          { label: sectionLabel, href: path },
+        ]}
+      />
       <DestinationSectionSubnav slug={slug} name={hub.name} currentSection={section} />
       <ContentPage
         eyebrow={data.eyebrow}
         title={data.headline}
         intro={data.intro}
-        breadcrumbs={[
-          { href: "/", label: "Home" },
-          { href: hubPath, label: hub.name },
-          { href: path, label: sectionLabel },
-        ]}
+        breadcrumbs={[]}
         officialResources={data.officialResources ?? []}
         mainLead={
           <>

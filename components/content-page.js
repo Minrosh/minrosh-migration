@@ -180,7 +180,7 @@ export function ContentPage({
                 className="h-full w-full object-cover"
                 priority
                 fetchPriority="high"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 1600px, 100vw"
+                sizes="(max-width: 768px) 100vw, (max-width: 1100px) 100vw, 55vw"
               />
             </div>
           </div>

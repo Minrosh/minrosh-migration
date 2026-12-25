@@ -4,7 +4,7 @@ import Link from "next/link";
 const HUB_ANCHORS = [
   { id: "pathways", label: "Pathways" },
   { id: "study", label: "Study" },
-  { id: "official-sources", label: "Official sources" },
+  { id: "official-sources", label: "Sources" },
   { id: "living", label: "Living" },
 ];
 

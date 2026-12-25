@@ -7,9 +7,9 @@ import { motion } from "framer-motion";
 const TONE_CLASS = {
   rose: "bg-brand-rose",
   plum: "bg-brand-plum",
-  gold: "bg-[#caa64d]",
-  emerald: "bg-emerald-500",
-  sky: "bg-sky-500",
+  gold: "bg-[var(--brand-gold)]",
+  emerald: "bg-[var(--brand-burgundy)]",
+  sky: "bg-[var(--brand-plum)]",
 };
 
 export function DestinationRouteGraph({ destinationName, nodes = [], routes = [], nodeGuides = {} }) {

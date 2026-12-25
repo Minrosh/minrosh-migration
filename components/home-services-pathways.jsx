@@ -66,7 +66,7 @@ export function HomeServicesPathways() {
               <li key={tile.href} className="min-w-0">
                 <div className="relative flex h-full min-h-full flex-col overflow-hidden border border-[var(--line)] bg-white p-5 sm:p-7">
                   <span
-                    className="mb-3 block text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]"
+                    className="mb-3 block text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]"
                     aria-hidden="true"
                   >
                     {String(i + 1).padStart(2, "0")}

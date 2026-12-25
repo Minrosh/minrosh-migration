@@ -1188,6 +1188,10 @@ a.brand:hover .brand__mark {
   .portal-main {
     padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
   }
+
+  .portal-shell--mobile-tab-bar > main.portal-main {
+    padding-bottom: calc(var(--site-mobile-tab-stack, 4.75rem) + env(safe-area-inset-bottom, 0px) + 24px);
+  }
 }
 
 /* Editorial-style home rhythm: full-viewport hero moments + scroll anchors */
@@ -1363,12 +1367,17 @@ a.brand:hover .brand__mark {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brand-gold);
+  color: var(--brand-burgundy); /* Mulberry — WCAG AA on Pearl Ivory */
 }
 
 .content-hero .eyebrow,
 .content-hero .section-label {
-  color: var(--brand-gold);
+  color: var(--brand-burgundy);
+}
+
+.home-final-cta .eyebrow,
+.home-final-cta .section-label {
+  color: var(--brand-gold-bright);
 }
 
 .hero h1,
@@ -2990,13 +2999,18 @@ h2 {
   scroll-margin-top: calc(var(--site-header-chrome-height, 88px) + 16px);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .content-page--aus-visas-hub .content-hero__grid {
+    grid-template-columns: 1fr;
     gap: 16px;
   }
 
   .content-page--aus-visas-hub .content-hero__media {
     margin-left: 0;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: 16 / 9;
   }
 
   .content-page--aus-visas-hub .content-hero__copy::after {
@@ -4873,9 +4887,27 @@ h2 {
 }
 
 .site-footer__inner--rich {
-  grid-template-columns: 1.3fr 0.72fr 0.72fr 0.72fr 0.6fr 1.7fr;
+  grid-template-columns: 1.35fr repeat(4, minmax(0, 0.85fr));
   padding: 32px 5vw 22px;
   gap: 20px;
+}
+
+/* Newsletter as a balanced full-width band under link columns (no lonely left void). */
+.site-footer__inner--rich > .site-footer__newsletter {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr);
+  gap: 16px 28px;
+  align-items: start;
+  margin-top: 8px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(201, 166, 107, 0.22);
+}
+
+@media (max-width: 720px) {
+  .site-footer__inner--rich > .site-footer__newsletter {
+    grid-template-columns: 1fr;
+  }
 }
 
 .footer-brand {
@@ -7577,9 +7609,18 @@ body.immersive-theme {
   position: sticky;
   top: var(--site-header-chrome-height, var(--header-height, 88px));
   z-index: 40;
+  margin-top: 0.5rem;
   margin-bottom: 1rem;
   border-bottom: 1px solid rgba(61, 36, 50, 0.08);
   background: rgba(250, 248, 245, 0.96);
+}
+
+/* Breadcrumbs sit above sticky tabs with clear air (match guide pages). */
+.portal-shell--destination-hub .breadcrumbs {
+  position: relative;
+  z-index: 41;
+  margin-bottom: 0.35rem;
+  padding-top: 0.25rem;
 }
 
 .destination-section-subnav__inner {
@@ -7589,8 +7630,18 @@ body.immersive-theme {
   margin-inline: auto;
   padding: 12px var(--content-pad, 1.25rem) 10px;
   overflow-x: auto;
+  scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
+  mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 28px), transparent 100%);
+}
+
+@media (min-width: 720px) {
+  .destination-section-subnav__inner {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
 }
 
 /* Clearance between sticky destination tabs and the hero/card below */
@@ -7612,6 +7663,7 @@ body.immersive-theme {
   font-weight: 650;
   text-decoration: none;
   white-space: nowrap;
+  scroll-snap-align: start;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -8126,8 +8178,9 @@ body.immersive-theme {
   margin: 2px 0 0;
   flex: 1 1 100%;
   font-size: 0.68rem;
-  line-height: 1.4;
+  line-height: 1.35;
   color: var(--muted);
+  max-width: 36rem;
 }
 
 .form-security-note {
@@ -8175,7 +8228,7 @@ button.glossary-term:focus-visible {
 .glossary-term__tip {
   position: absolute;
   left: 0;
-  top: calc(100% + 6px);
+  top: calc(100% + 10px);
   z-index: 40;
   width: max-content;
   max-width: min(320px, 86vw);
@@ -8188,6 +8241,13 @@ button.glossary-term:focus-visible {
   line-height: 1.45;
   color: var(--ink);
   pointer-events: none;
+  box-shadow: 0 8px 24px rgba(30, 20, 27, 0.08);
+}
+
+/* Keep FAQ glossary tips clear of accordion paragraph lines */
+.faq-grid .glossary-term__tip,
+.content-page .glossary-term__tip {
+  transform: translateY(2px);
 }
 
 /* Stage 1 — mobile readability (priority routes share SiteShell + ContentPage). */
@@ -8342,13 +8402,77 @@ button.glossary-term:focus-visible {
   line-height: 1.65;
 }
 
+.migration-popular-routes__shell {
+  position: relative;
+  display: block;
+}
+
+.migration-popular-routes__grid {
+  display: none;
+}
+
+@media (min-width: 1100px) {
+  .migration-popular-routes__shell {
+    display: none;
+  }
+
+  .migration-popular-routes__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
 .migration-popular-routes__track {
   display: flex;
   gap: 18px;
   overflow-x: auto;
   padding-bottom: 10px;
+  padding-inline: 4px 28px;
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
+}
+
+.migration-popular-routes__fade {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 10px;
+  width: 48px;
+  background: linear-gradient(to right, rgba(250, 248, 245, 0), #faf8f5 78%);
+}
+
+.migration-popular-routes__nav {
+  position: absolute;
+  top: 42%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(86, 44, 73, 0.16);
+  background: rgba(250, 248, 245, 0.96);
+  color: #562c49;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(30, 20, 27, 0.08);
+}
+
+.migration-popular-routes__nav--prev {
+  left: 0;
+}
+
+.migration-popular-routes__nav--next {
+  right: 0;
+}
+
+.migration-popular-routes__nav:hover,
+.migration-popular-routes__nav:focus-visible {
+  border-color: rgba(86, 44, 73, 0.28);
+  outline: none;
 }
 
 .migration-popular-routes__card {
@@ -8807,9 +8931,10 @@ button.glossary-term:focus-visible {
   display: grid;
   place-items: center;
   padding: clamp(28px, 6vw, 64px) clamp(18px, 4vw, 32px);
+  padding-bottom: calc(clamp(28px, 6vw, 64px) + var(--site-mobile-tab-stack, 4.75rem) + env(safe-area-inset-bottom, 0px));
   background:
     radial-gradient(circle at 50% 120%, rgba(74, 24, 48, 0.08), transparent 45%),
-    linear-gradient(180deg, var(--brand-cream) 0%, #fffefb 100%);
+    linear-gradient(180deg, #faf8f5 0%, #f2ece8 100%);
 }
 
 .not-found-premium__card {
@@ -8818,7 +8943,7 @@ button.glossary-term:focus-visible {
   padding: clamp(32px, 5vw, 48px);
   border-radius: var(--radius-xl);
   border: 1px solid rgba(74, 24, 48, 0.1);
-  background: linear-gradient(165deg, #ffffff 0%, rgba(251, 246, 244, 0.85) 100%);
+  background: linear-gradient(165deg, #ffffff 0%, rgba(250, 248, 245, 0.95) 100%);
   box-shadow: var(--shadow-lux-lg);
 }
 
@@ -8830,14 +8955,18 @@ button.glossary-term:focus-visible {
   color: #1f1020;
 }
 
+.not-found-premium__mark {
+  border-radius: 999px;
+  border: 1px solid rgba(86, 44, 73, 0.12);
+  background: #faf8f5;
+}
+
+.not-found-premium__actions {
+  padding-bottom: 0.5rem;
+}
+
 .not-found-premium__photo {
-  display: block;
-  width: 100%;
-  height: 140px;
-  margin: 0 0 16px;
-  object-fit: cover;
-  object-position: center 58%;
-  border-radius: 1rem;
+  display: none;
 }
 
 .site-footer.site-footer--rich {
@@ -9073,6 +9202,18 @@ button.glossary-term:focus-visible {
   .portal-shell:not(.portal-shell--premium-header):not(.portal-shell--premium-home) .site-header--backdrop {
     position: static;
     top: auto;
+  }
+}
+
+/* Mobile public H1: keep 3–4 clean lines without losing hierarchy */
+@media (max-width: 767px) {
+  .content-hero h1,
+  .premium-page-hero h1,
+  .guide-page-hero-strip h1,
+  .content-page--premium-guide h1 {
+    font-size: clamp(1.65rem, 7vw, 2.15rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
   }
 }
 

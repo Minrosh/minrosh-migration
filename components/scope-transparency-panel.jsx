@@ -21,7 +21,7 @@ export function ScopeTransparencyPanel({ className = "", headingId = "scope-tran
   return (
     <section className={`home-section ${className}`.trim()} aria-labelledby={headingId}>
       <div className="home-band mx-auto w-full min-w-0">
-        <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+        <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
           Scope transparency
         </p>
         <h2
@@ -37,7 +37,7 @@ export function ScopeTransparencyPanel({ className = "", headingId = "scope-tran
 
         <div className="mt-8 grid gap-0 border border-[var(--line)] bg-white md:grid-cols-2">
           <div className="border-b border-[var(--line)] p-5 sm:p-7 md:border-b-0 md:border-r">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-[var(--brand-gold)]">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-[var(--brand-burgundy)]">
               What MinRosh provides
             </h3>
             <ul className="mt-4 list-none space-y-3 pl-0">
@@ -50,7 +50,7 @@ export function ScopeTransparencyPanel({ className = "", headingId = "scope-tran
             </ul>
           </div>
           <div className="p-5 sm:p-7">
-            <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-[var(--brand-gold)]">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-[var(--brand-burgundy)]">
               What requires an authorised practitioner
             </h3>
             <ul className="mt-4 list-none space-y-3 pl-0">

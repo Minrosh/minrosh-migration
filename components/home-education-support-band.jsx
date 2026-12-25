@@ -6,7 +6,7 @@ export function HomeEducationSupportBand() {
     <section className="home-section" aria-labelledby="home-education-support-heading">
       <div className="home-band relative isolate mx-auto w-full min-w-0">
         <div className="relative z-10 mx-auto w-full min-w-0 border border-[var(--line)] bg-[var(--surface-stone)] px-5 py-8 sm:px-8 sm:py-10">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
             Study &amp; education
           </p>
           <h2

@@ -9,12 +9,12 @@ import { TransportMoveStrip } from "./transport-move-strip";
 import { StudentJobBoardAu } from "./student-job-board-au";
 
 const accentRing = {
-  dawn: "border-amber-300/50 bg-gradient-to-br from-amber-50/95 to-white shadow-[0_6px_28px_rgba(217,119,6,0.08)]",
+  dawn: "border-[rgba(184,146,84,0.45)] bg-gradient-to-br from-[#FAF8F5] to-white shadow-[0_6px_28px_rgba(184,146,84,0.08)]",
   transit: "border-[rgba(86,44,73,0.18)] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_6px_28px_rgba(86,44,73,0.08)]",
-  food: "border-[#caa64d]/45 bg-gradient-to-br from-[#fdf6e8] to-white shadow-[0_6px_28px_rgba(202,166,77,0.1)]",
-  nature: "border-emerald-300/45 bg-gradient-to-br from-emerald-50/95 to-white shadow-[0_6px_28px_rgba(5,150,105,0.08)]",
-  admin: "border-slate-200/90 bg-gradient-to-br from-slate-50/95 to-white shadow-[0_6px_28px_rgba(15,23,42,0.06)]",
-  rest: "border-violet-200/70 bg-gradient-to-br from-violet-50/95 to-white shadow-[0_6px_28px_rgba(124,58,237,0.07)]",
+  food: "border-[rgba(184,146,84,0.4)] bg-gradient-to-br from-[#FAF8F5] to-white shadow-[0_6px_28px_rgba(184,146,84,0.1)]",
+  nature: "border-[rgba(86,44,73,0.14)] bg-gradient-to-br from-[#F2ECE8] to-white shadow-[0_6px_28px_rgba(86,44,73,0.06)]",
+  admin: "border-[#E4DCD7] bg-gradient-to-br from-[#FAF8F5] to-white shadow-[0_6px_28px_rgba(86,44,73,0.05)]",
+  rest: "border-[rgba(118,53,83,0.2)] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_6px_28px_rgba(118,53,83,0.07)]",
 };
 
 const cardShell =
@@ -75,14 +75,14 @@ function CostOfLivingCalculator({ col }) {
     const safe = Math.max(income, 1);
     return [
       { key: "rent", label: "Rent", value: rent, pct: (rent / safe) * 100, tone: "bg-brand-rose/85" },
-      { key: "food", label: "Groceries", value: groceries, pct: (groceries / safe) * 100, tone: "bg-[#caa64d]/90" },
+      { key: "food", label: "Groceries", value: groceries, pct: (groceries / safe) * 100, tone: "bg-[var(--brand-gold)]/90" },
       { key: "move", label: "Transport", value: transport, pct: (transport / safe) * 100, tone: "bg-brand-plum/55" },
       {
         key: "surplus",
         label: surplus >= 0 ? "Buffer" : "Shortfall",
         value: Math.abs(surplus),
         pct: (Math.abs(surplus) / safe) * 100,
-        tone: surplus >= 0 ? "bg-emerald-500/80" : "bg-red-500/85",
+        tone: surplus >= 0 ? "bg-[var(--brand-burgundy)]/80" : "bg-[var(--brand-plum)]/85",
       },
     ];
   }, [income, rent, groceries, transport, surplus]);
@@ -92,7 +92,7 @@ function CostOfLivingCalculator({ col }) {
       <div className="mb-8 flex flex-col gap-2">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-rose/90">Cost of living lab</p>
         <h3 className="text-2xl font-semibold tracking-tight text-brand-plum">Income vs everyday spend</h3>
-        <p className="text-base leading-relaxed text-brand-plum/60">{col.period}</p>
+        <p className="text-base leading-relaxed text-[#5F4556]">{col.period}</p>
       </div>
 
       <div className="mb-8 flex flex-wrap gap-3">
@@ -171,14 +171,14 @@ function CostOfLivingCalculator({ col }) {
           <span>
             <span className="font-semibold text-brand-plum/85">Fixed-ish spend:</span> {fmt(totalExp)}
           </span>
-          <span className={surplus >= 0 ? "font-medium text-emerald-700" : "font-medium text-red-700"}>
+          <span className={surplus >= 0 ? "font-medium text-[var(--brand-burgundy)]" : "font-medium text-[var(--brand-plum)]"}>
             After bills: {fmt(surplus)}
           </span>
         </div>
       </div>
 
       {col.contextNote ? (
-        <p className="mt-8 border-t border-brand-plum/10 pt-6 text-sm leading-relaxed text-brand-plum/55">{col.contextNote}</p>
+        <p className="mt-8 border-t border-brand-plum/10 pt-6 text-sm leading-relaxed text-[#5F4556]">{col.contextNote}</p>
       ) : null}
     </div>
   );
@@ -226,7 +226,7 @@ function ArrivalChecklist({ block }) {
     <div className={cn(cardShell, "bg-gradient-to-b from-brand-cream/50 to-white/90 p-8")}>
       <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-rose/90">Arrival checklist</p>
       <h3 className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum">{block.title}</h3>
-      {block.subtitle ? <p className="mt-3 text-base leading-relaxed text-brand-plum/60">{block.subtitle}</p> : null}
+      {block.subtitle ? <p className="mt-3 text-base leading-relaxed text-[#5F4556]">{block.subtitle}</p> : null}
       <div className="mt-8 grid gap-6 md:grid-cols-2">
         {block.groups.map((g) => (
           <details
@@ -266,7 +266,7 @@ function CityVsRegional({ block }) {
       <div className="overflow-x-auto">
         <table className="min-w-full text-left text-sm">
           <thead>
-            <tr className="border-b border-brand-plum/10 text-brand-plum/50">
+            <tr className="border-b border-brand-plum/10 text-[#5F4556]">
               <th className="whitespace-nowrap px-6 py-4 font-semibold">Aspect</th>
               <th className="whitespace-nowrap px-6 py-4 font-semibold">{block.columns[0]}</th>
               <th className="whitespace-nowrap px-6 py-4 font-semibold">{block.columns[1]}</th>
@@ -311,7 +311,7 @@ function GlobalCompareCards({ guide }) {
           {guide.title}
         </h2>
         <p className="text-lg leading-relaxed text-brand-plum/65">{guide.lead}</p>
-        <p className="text-sm leading-relaxed text-brand-plum/50">{guide.disclaimer}</p>
+        <p className="text-sm leading-relaxed text-[#5F4556]">{guide.disclaimer}</p>
       </header>
       <div className="relative mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
         {guide.compareCards.map((card, i) => (
@@ -382,7 +382,7 @@ function DestinationBundle({ guide, first14, transport, jobBoard }) {
             {guide.title}
           </h2>
           <p className="text-lg leading-relaxed text-brand-plum/65">{guide.lead}</p>
-          <p className="text-sm leading-relaxed text-brand-plum/50">{guide.disclaimer}</p>
+          <p className="text-sm leading-relaxed text-[#5F4556]">{guide.disclaimer}</p>
         </motion.header>
       </section>
 

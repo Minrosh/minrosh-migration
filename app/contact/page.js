@@ -67,7 +67,7 @@ export default function ContactPage() {
                   key={item.id}
                   className={`min-w-0 px-4 py-4 ${idx > 0 ? "border-t border-[var(--line)] sm:border-t-0 sm:border-l" : ""}`}
                 >
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
                     {item.value}
                   </p>
                   <p className="mt-2 text-sm font-medium leading-relaxed text-[var(--muted)]">{item.label}</p>
@@ -116,7 +116,7 @@ export default function ContactPage() {
 
             <div className="mt-6 grid gap-0 border border-[var(--line)] sm:grid-cols-2">
               <div className="border-b border-[var(--line)] p-4 sm:border-b-0 sm:border-r">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Email</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">Email</p>
                 <a
                   href={`mailto:${supportEmailLabel}`}
                   className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
@@ -126,7 +126,7 @@ export default function ContactPage() {
               </div>
               {siteData.brand.phone ? (
                 <div className="p-4">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Phone</p>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">Phone</p>
                   <a
                     href={telHref(siteData.brand.phone)}
                     className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
@@ -136,7 +136,7 @@ export default function ContactPage() {
                 </div>
               ) : null}
               <div className="border-t border-[var(--line)] p-4 sm:col-span-2">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Social</p>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">Social</p>
                 <div className="mt-2">
                   <SiteSocialIcons brand={siteData.brand} variant="contact" includeWhatsApp={false} />
                 </div>

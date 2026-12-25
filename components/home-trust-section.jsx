@@ -32,7 +32,7 @@ export function HomeTrustSection() {
     <section className="home-section" aria-labelledby="home-trust-heading">
       <div className="home-band relative isolate mx-auto w-full min-w-0">
         <div className="relative z-10 mx-auto w-full min-w-0">
-          <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+          <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
             Why read with MinRosh
           </p>
           <h2

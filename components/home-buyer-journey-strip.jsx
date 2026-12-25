@@ -32,7 +32,7 @@ export function HomeBuyerJourneyStrip() {
     <section className="home-section" aria-labelledby="home-journey-heading">
       <div className="home-band relative isolate mx-auto w-full min-w-0">
         <div className="relative z-10 mx-auto w-full min-w-0">
-          <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+          <p className="text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">
             General information first
           </p>
           <h2
@@ -54,7 +54,7 @@ export function HomeBuyerJourneyStrip() {
                 </span>
                 <h3 className="mt-3 text-base font-bold text-[var(--ink)] sm:text-lg">{step.title}</h3>
                 <p className="mt-2 text-sm font-medium leading-relaxed text-[var(--muted)]">{step.body}</p>
-                <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.12em] text-[var(--brand-gold)]/90">
+                <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.12em] text-[var(--brand-burgundy)]/90">
                   {step.meta}
                 </p>
               </li>

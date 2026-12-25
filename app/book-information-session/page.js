@@ -69,9 +69,9 @@ export default function BookInformationSessionPage() {
                 <p className="content-hero__note">{siteData.consultationHoursNote}</p>
               ) : null}
               <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-brand-plum/80">
-                The form may offer an introductory discussion option labelled “first 15 minutes free.” That wording
-                matches the live booking option — confirm any amount shown before payment. Stripe checkout, if used,
-                is only for a paid information/education discussion, never for immigration assistance.
+                Review the session options shown in the form below and confirm any amount displayed before payment.
+                Checkout, if used, is only for an information or education discussion — never for immigration
+                assistance.
               </p>
             </section>
 

@@ -5,11 +5,11 @@ import { useRef } from "react";
 import { cn } from "../../lib/utils";
 
 const toneStyles = {
-  violet: "border-violet-200/80 bg-gradient-to-br from-violet-50/90 to-white shadow-[0_8px_30px_rgba(91,33,182,0.06)]",
+  violet: "border-[#E4DCD7] bg-gradient-to-br from-[#FAF8F5] to-white shadow-[0_8px_30px_rgba(86,44,73,0.06)]",
   rose: "border-[rgba(86,44,73,0.16)] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_8px_30px_rgba(86,44,73,0.07)]",
-  amber: "border-amber-200/80 bg-gradient-to-br from-amber-50/90 to-white shadow-[0_8px_30px_rgba(217,119,6,0.06)]",
-  emerald: "border-emerald-200/80 bg-gradient-to-br from-emerald-50/90 to-white shadow-[0_8px_30px_rgba(5,150,105,0.06)]",
-  sky: "border-sky-200/80 bg-gradient-to-br from-sky-50/90 to-white shadow-[0_8px_30px_rgba(2,132,199,0.06)]",
+  amber: "border-[rgba(184,146,84,0.45)] bg-gradient-to-br from-[#FAF8F5] to-white shadow-[0_8px_30px_rgba(184,146,84,0.08)]",
+  emerald: "border-[rgba(86,44,73,0.14)] bg-gradient-to-br from-[#F2ECE8] to-white shadow-[0_8px_30px_rgba(86,44,73,0.06)]",
+  sky: "border-[#E4DCD7] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_8px_30px_rgba(86,44,73,0.05)]",
 };
 
 /**
@@ -83,7 +83,7 @@ export function First14DaysTimeline({ data }) {
       </ol>
 
       {data.footnote ? (
-        <p className="relative mt-2 text-xs leading-relaxed text-brand-plum/55">{data.footnote}</p>
+        <p className="relative mt-2 text-xs leading-relaxed text-[#5F4556]">{data.footnote}</p>
       ) : null}
     </section>
   );

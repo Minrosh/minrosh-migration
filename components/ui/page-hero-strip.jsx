@@ -25,7 +25,7 @@ export function PageHeroStrip({
         fill
         priority
         fetchPriority="high"
-        sizes="(max-width: 768px) 100vw, 1600px"
+        sizes="100vw"
         className="object-cover object-[center_42%]"
         placeholder={resolvedBlurDataURL ? "blur" : "empty"}
         {...(resolvedBlurDataURL ? { blurDataURL: resolvedBlurDataURL } : {})}

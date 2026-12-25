@@ -501,7 +501,7 @@ export function ContactLeadForm({
             <span className="text-[10px] font-black uppercase tracking-wider text-brand-rose">General information</span>
           </div>
           <div className="flex items-center gap-2 bg-brand-gold/5 px-3 py-1.5 rounded-full border border-brand-gold/10">
-            <span className="text-[10px] font-black uppercase tracking-wider text-brand-gold">Fast Response</span>
+            <span className="text-[10px] font-black uppercase tracking-wider text-[var(--brand-burgundy)]">Fast Response</span>
           </div>
         </div>
       </div>
