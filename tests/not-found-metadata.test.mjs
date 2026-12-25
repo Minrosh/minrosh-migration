@@ -25,7 +25,7 @@ describe("404 metadata", () => {
     expect(source).toContain("<SiteShell");
     expect(source).toContain("<h1>Page not found</h1>");
     expect(source).toContain('href="/"');
-    expect(source).toContain('src="/images/hero-brisbane-river-cbd-hd.jpg"');
+    expect(source).toContain('src="/images/minrosh-globe-mark.webp"');
     expect(source).toContain("../lib/not-found-metadata");
   });
 });
