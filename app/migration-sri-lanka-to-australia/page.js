@@ -46,7 +46,7 @@ export default function SriLankaMigrationPage() {
         faq={pageData.faq}
         heroImage={{
           src: "/images/destinations/australia.jpg",
-          alt: "Australian destination photography for migration from Sri Lanka guidance",
+          alt: "Brisbane River and CBD skyline at sunset with CityCat ferry",
         }}
         related={[
           ...(pageData.relatedGuides || []),

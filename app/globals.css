@@ -6510,7 +6510,8 @@ body:has(#main-content) .loading-screen--route-boundary {
     box-sizing: border-box;
     padding: 4px clamp(12px, 4vw, 20px) 8px;
     border-top: 1px solid rgba(74, 29, 66, 0.08);
-    background: rgba(253, 251, 247, 0.72);
+    /* Solid Pearl Ivory — scrolled body text must not show through Destinations/contact row */
+    background: #faf8f5;
   }
 
   /* Social icons already live in the footer. Keeping them here wraps the header onto a second row (~225px). */
@@ -9296,43 +9297,12 @@ button.glossary-term:focus-visible {
     font-size: 0.78rem;
   }
 
-  .mobile-sticky-quiz-cta-shell {
-    display: block;
-    position: fixed;
-    left: max(10px, env(safe-area-inset-left, 0px));
-    bottom: calc(var(--site-mobile-tab-stack) + 14px);
-    z-index: 70;
-    max-width: min(46vw, 11.5rem);
-  }
-
-  .mobile-sticky-quiz-cta-shell .mobile-sticky-quiz-cta {
-    position: static;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    max-width: 100%;
-    padding: 0 12px;
-    border-radius: 999px;
-    border: 0;
-    color: #fffaf8;
-    background: linear-gradient(135deg, var(--brand-rose) 0%, #8b1d41 100%);
-    box-shadow: 0 14px 28px rgba(139, 29, 65, 0.28);
-    font-weight: 800;
-    font-size: 0.68rem;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    text-decoration: none;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .mobile-sticky-quiz-cta-shell .mobile-sticky-quiz-cta:focus-visible {
-    outline: none;
-    box-shadow:
-      0 14px 28px rgba(139, 29, 65, 0.28),
-      0 0 0 3px rgba(139, 29, 65, 0.28);
+  /* Luxury editorial: never float a FINDER pill over body text (nav already covers Finder). */
+  .mobile-sticky-quiz-cta-shell,
+  .mobile-sticky-quiz-cta {
+    display: none !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
   }
 }
 

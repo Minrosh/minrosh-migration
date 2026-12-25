@@ -35,7 +35,7 @@ export default function StudentVisaPage() {
       title={pageData.headline}
       subtitle={pageData.intro}
       bgImage="/images/visual-strip-planning.jpg"
-      bgAlt="Brisbane CBD skyline and River at dusk for student visa planning guidance"
+      bgAlt="Students collaborating on laptops at a shared study table"
     />
   );
 
@@ -83,7 +83,7 @@ export default function StudentVisaPage() {
             intro={pageData.intro}
             heroImage={{
           src: "/images/visual-strip-planning.jpg",
-          alt: "Planning and study pathway photography for student visa guidance",
+          alt: "Students collaborating on laptops at a shared study table",
             }}
             breadcrumbs={[
           { href: "/", label: "Home" },

@@ -56,7 +56,7 @@ export default function PartnerVisaPage() {
         intro={pageData.intro}
         heroImage={{
           src: "/images/visual-strip-destinations.jpg",
-          alt: "Destination photography for partner visa evidence planning guidance",
+          alt: "Airplane wing above clouds at sunset — international travel for partner visa planning",
         }}
         breadcrumbs={[
           { href: "/", label: "Home" },

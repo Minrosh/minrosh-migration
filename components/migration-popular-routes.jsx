@@ -27,7 +27,10 @@ const ROUTES = [
     href: "/employer-sponsored-visas",
     title: "Employer-sponsored",
     description: "Where employer-backed nomination fits alongside your occupation story.",
-    image: { src: "/images/destinations/canada.jpg", alt: "Overseas destination context — employer-sponsored pathway planning" },
+    image: {
+      src: "/images/brochure-passport-compass.png",
+      alt: "Passport and compass on a map — employer-sponsored pathway planning",
+    },
   },
 ];
 
