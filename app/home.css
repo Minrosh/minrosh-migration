@@ -499,19 +499,26 @@
     line-height: 1.2;
   }
 
-  /* Mobile hero: 3–4 clean H1 lines; eyebrow stays one line; room above tab bar */
+  /* Mobile hero: 3–4 clean H1 lines; full eyebrow visible; room above tab bar */
   .portal-shell--premium-home .home-hero-premium__heading {
-    font-size: clamp(1.55rem, 6.4vw, 2.05rem);
-    line-height: 1.14;
+    font-size: clamp(1.35rem, 5.6vw, 1.75rem);
+    line-height: 1.12;
     letter-spacing: -0.025em;
-    max-width: 16ch;
+    max-width: 18ch;
   }
 
   .portal-shell--premium-home .home-hero-premium__badge {
-    white-space: nowrap;
+    white-space: normal;
     max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.25;
+    padding-inline: clamp(10px, 3vw, 14px);
+    font-size: clamp(0.62rem, 2.7vw, 0.72rem);
+  }
+
+  .portal-shell--premium-home .home-hero-premium__badge > span:last-child {
+    white-space: normal;
   }
 
   .portal-shell--mobile-tab-bar.portal-shell--premium-home .home-hero-premium__lane {
@@ -526,7 +533,28 @@
   padding-top: 0 !important;
   padding-left: 0;
   padding-right: 0;
+  padding-bottom: 0 !important;
   box-sizing: border-box;
+}
+
+/* Seamlessly join closing CTA into dark footer (no cream gap). */
+.portal-shell--premium-home .home-final-cta-bleed {
+  margin-bottom: 0;
+}
+
+.portal-shell--premium-home .home-final-cta {
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.portal-shell--premium-home .site-footer.site-footer--rich {
+  margin-top: 0 !important;
+  border-top: 0;
+  padding-top: 0;
+}
+
+.portal-shell--premium-home > main#main-content.portal-main.portal-main--immersive + .site-footer {
+  margin-top: 0 !important;
 }
 
 @media (max-width: 720px) {
@@ -722,9 +750,10 @@
   .portal-shell--premium-header .site-nav__group--main .site-nav__mega-host,
   .portal-shell--premium-home .site-nav__group--main .site-nav__link--header,
   .portal-shell--premium-home .site-nav__group--main .site-nav__mega-host {
-    flex: 1 1 0;
+    flex: 0 0 auto;
     justify-content: center;
     text-align: center;
+    white-space: nowrap;
   }
 
   .portal-shell--premium-header .site-nav__link--header,
@@ -754,14 +783,20 @@
   .portal-shell--premium-header .site-nav__group--main .site-nav__mega-host,
   .portal-shell--premium-home .site-nav__group--main .site-nav__link--header,
   .portal-shell--premium-home .site-nav__group--main .site-nav__mega-host {
-    flex: 0 1 auto;
+    flex: 0 0 auto;
+    white-space: nowrap;
   }
 
   .portal-shell--premium-header .site-nav__link--header,
-  .portal-shell--premium-home .site-nav__link--header {
+  .portal-shell--premium-home .site-nav__link--header,
+  .portal-shell--premium-header .destinations-mega__summary,
+  .portal-shell--premium-home .destinations-mega__summary,
+  .portal-shell--premium-header .visas-mega__summary,
+  .portal-shell--premium-home .visas-mega__summary {
     padding: 6px 5px 8px;
     font-size: 0.75rem;
     letter-spacing: -0.01em;
+    white-space: nowrap;
   }
 }
 

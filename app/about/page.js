@@ -21,7 +21,7 @@ import "../home.css";
 export const metadata = buildMetadata({
   title: "About MinRosh Migration | Information & Education Support",
   description:
-    "MinRosh Migration makes complex, publicly available migration and education information easier to navigate. We are not registered migration agents and do not provide immigration assistance.",
+    "MinRosh organises publicly available migration and education information. We are not registered migration agents and do not provide immigration assistance.",
   path: "/about",
   keywords: [
     "about MinRosh Migration",

@@ -107,21 +107,36 @@
 .page-hero-strip__fog {
   background: linear-gradient(
     to right,
-    #ffffff 0%,
-    rgba(255, 255, 255, 0.92) 20%,
-    rgba(255, 255, 255, 0.45) 42%,
-    rgba(255, 255, 255, 0) 60%
+    #faf8f5 0%,
+    rgba(250, 248, 245, 0.99) 24%,
+    rgba(250, 248, 245, 0.96) 42%,
+    rgba(250, 248, 245, 0.82) 58%,
+    rgba(250, 248, 245, 0.4) 76%,
+    rgba(250, 248, 245, 0) 92%
+  );
+}
+
+.guide-page-hero-strip__overlay {
+  background: linear-gradient(
+    to right,
+    #faf8f5 0%,
+    rgba(250, 248, 245, 0.99) 28%,
+    rgba(250, 248, 245, 0.96) 46%,
+    rgba(250, 248, 245, 0.84) 62%,
+    rgba(250, 248, 245, 0.42) 78%,
+    rgba(250, 248, 245, 0) 94%
   );
 }
 
 @media (max-width: 720px) {
-  .page-hero-strip__fog {
+  .page-hero-strip__fog,
+  .guide-page-hero-strip__overlay {
     background: linear-gradient(
       to bottom,
-      #ffffff 0%,
-      rgba(255, 255, 255, 0.96) 38%,
-      rgba(255, 255, 255, 0.88) 68%,
-      rgba(255, 255, 255, 0.62) 100%
+      #faf8f5 0%,
+      rgba(250, 248, 245, 0.98) 42%,
+      rgba(250, 248, 245, 0.9) 72%,
+      rgba(250, 248, 245, 0.72) 100%
     );
   }
 }
@@ -225,9 +240,9 @@ body {
   overflow-x: hidden;
   color: var(--ink);
   background:
-    radial-gradient(circle at top left, rgba(202, 166, 77, 0.1), transparent 24%),
-    radial-gradient(circle at top right, rgba(139, 29, 65, 0.08), transparent 26%),
-    linear-gradient(180deg, #fffefb 0%, var(--brand-cream) 32%, #f5ebe6 100%);
+    radial-gradient(circle at top left, rgba(216, 185, 126, 0.08), transparent 24%),
+    radial-gradient(circle at top right, rgba(86, 44, 73, 0.04), transparent 26%),
+    linear-gradient(180deg, #faf8f5 0%, var(--brand-cream) 42%, #f2ece8 100%);
   font-family: var(--font-sans), sans-serif;
   font-weight: 400;
   line-height: 1.6;
@@ -5218,26 +5233,34 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 10px 16px;
+  justify-content: flex-start;
+  column-gap: 12px;
+  row-gap: 8px;
 }
 
 @media (min-width: 1280px) {
   .site-footer__legalbar {
     flex-wrap: nowrap;
-    white-space: nowrap;
-    overflow-x: auto;
-    gap: 10px 14px;
+    justify-content: space-between;
+    column-gap: 6px;
+    max-width: none;
+    width: 100%;
+    padding-inline: clamp(10px, 1.5vw, 20px);
+    overflow: visible;
   }
 
   .site-footer__legalbar a {
     flex: 0 0 auto;
+    font-size: 0.64rem;
+    letter-spacing: 0.005em;
+    white-space: nowrap;
   }
 }
 
 .site-footer__legalbar a {
   color: rgba(250, 247, 242, 0.7);
   text-decoration: none;
-  font-size: 0.84rem;
+  font-size: 0.8rem;
 }
 
 .site-footer__legalbar a:hover {
@@ -6771,9 +6794,22 @@ body.immersive-theme {
   pointer-events: none;
   z-index: -1;
   background:
-    radial-gradient(circle at 20% 20%, rgba(202, 166, 77, 0.08), transparent 30%),
-    radial-gradient(circle at 80% 35%, rgba(155, 74, 108, 0.08), transparent 32%);
+    radial-gradient(circle at 20% 20%, rgba(216, 185, 126, 0.06), transparent 30%),
+    radial-gradient(circle at 80% 35%, rgba(86, 44, 73, 0.04), transparent 32%);
   filter: blur(36px);
+}
+
+/* Destination hubs + education enquiry: Pearl Ivory canvas (no lilac/pink wash). */
+.portal-shell--destination-hub,
+.portal-shell--education-enquiry {
+  background: #faf8f5;
+}
+
+.portal-shell--destination-hub > main.portal-main--immersive::before,
+.portal-shell--education-enquiry > main.portal-main--immersive::before {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(242, 236, 232, 0.7), transparent 34%),
+    radial-gradient(circle at 82% 20%, rgba(250, 248, 245, 0.9), transparent 36%);
 }
 
 .site-header.is-scrolled .site-header__chrome {
@@ -7473,6 +7509,7 @@ body.immersive-theme {
   color: rgba(31, 16, 32, 0.72);
   border-radius: 0;
   user-select: none;
+  white-space: nowrap;
 }
 
 .destinations-mega__summary::-webkit-details-marker {
@@ -7540,8 +7577,9 @@ body.immersive-theme {
   position: sticky;
   top: var(--site-header-chrome-height, var(--header-height, 88px));
   z-index: 40;
+  margin-bottom: 1rem;
   border-bottom: 1px solid rgba(61, 36, 50, 0.08);
-  background: rgba(255, 253, 251, 0.94);
+  background: rgba(250, 248, 245, 0.96);
 }
 
 .destination-section-subnav__inner {
@@ -7549,10 +7587,16 @@ body.immersive-theme {
   gap: 6px;
   max-width: var(--content-max, 1120px);
   margin-inline: auto;
-  padding: 8px var(--content-pad, 1.25rem);
+  padding: 12px var(--content-pad, 1.25rem) 10px;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
+}
+
+/* Clearance between sticky destination tabs and the hero/card below */
+.destination-section-subnav + * {
+  margin-top: 1rem;
+  padding-top: 1rem;
 }
 
 .destination-section-subnav__link {
@@ -7672,6 +7716,46 @@ body.immersive-theme {
 
 .visas-mega > summary::-webkit-details-marker {
   display: none;
+}
+
+/* Keep desktop mega triggers on one line at 1280px across all routes (not only pages that import home.css). */
+@media (min-width: 921px) {
+  .portal-shell--premium-header .site-nav__group--main,
+  .portal-shell--premium-home .site-nav__group--main {
+    flex-wrap: nowrap;
+  }
+
+  .portal-shell--premium-header .site-nav__link--header,
+  .portal-shell--premium-home .site-nav__link--header,
+  .portal-shell--premium-header .destinations-mega__summary,
+  .portal-shell--premium-home .destinations-mega__summary,
+  .portal-shell--premium-header .visas-mega__summary,
+  .portal-shell--premium-home .visas-mega__summary {
+    white-space: nowrap;
+  }
+
+  .portal-shell--premium-header .site-nav__group--main .site-nav__mega-host,
+  .portal-shell--premium-home .site-nav__group--main .site-nav__mega-host {
+    flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 921px) and (max-width: 1320px) {
+  .portal-shell--premium-header .site-nav__group--main,
+  .portal-shell--premium-home .site-nav__group--main {
+    column-gap: 2px;
+    padding-inline: 4px;
+  }
+
+  .portal-shell--premium-header .site-nav__link--header,
+  .portal-shell--premium-home .site-nav__link--header,
+  .portal-shell--premium-header .destinations-mega__summary,
+  .portal-shell--premium-home .destinations-mega__summary,
+  .portal-shell--premium-header .visas-mega__summary,
+  .portal-shell--premium-home .visas-mega__summary {
+    padding-inline: 5px;
+    font-size: 0.74rem;
+  }
 }
 
 .visas-mega__summary {

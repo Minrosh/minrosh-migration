@@ -58,7 +58,7 @@ export default function ContactPage() {
         <PremiumPageHero
           eyebrow="Get in touch"
           title="Contact MinRosh"
-          lead="Ask a general information question or send an education-course enquiry. Brisbane AEST response window — no physical address or map required."
+          lead="Ask a general information question or send an education-course enquiry. Online enquiries — Brisbane (AEST) response window."
         >
           {trustSignals.length ? (
             <ul className="mt-6 grid list-none gap-0 border border-[var(--line)] bg-white pl-0 sm:grid-cols-3">

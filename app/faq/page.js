@@ -8,7 +8,7 @@ import { mergedFaqItems } from "../../lib/intelligence/faq";
 export const metadata = buildMetadata({
   title: "Migration FAQ | MinRosh Migration",
   description:
-    "Read MinRosh Migration's frequently asked questions covering Australian visa timing, costs, official sources, and when to seek a registered migration agent or Australian legal practitioner.",
+    "FAQ on Australian visa timing, costs, official sources, and when to seek a registered migration agent or Australian legal practitioner.",
   path: "/faq",
   keywords: [
     "migration FAQ Australia",

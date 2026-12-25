@@ -12,9 +12,9 @@ import { buildMetadata } from "../lib/seo";
 const { siteData, homeHeroWhatsAppHref } = getHomePagePreparedData(siteDataStatic);
 
 export const metadata = buildMetadata({
-  title: "MinRosh Migration | General Migration Information & Education Support",
+  title: "MinRosh Migration | Migration Information & Education Support",
   description:
-    "Explore general Australian migration information from publicly available sources and receive education-course enquiry support. MinRosh does not provide immigration assistance or legal advice.",
+    "Australian migration information from public sources and education-course enquiry support. MinRosh does not provide immigration assistance or legal advice.",
   path: "/",
   keywords: [
     "Australian migration information",

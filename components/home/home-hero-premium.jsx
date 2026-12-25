@@ -168,11 +168,11 @@ export function HomeHeroPremium({ whatsappHref }) {
                     >
                       <IconLocationPin className="h-3.5 w-3.5 sm:h-[18px] sm:w-[18px]" stroke={plumMid} />
                     </span>
-                    <span className="min-w-0 shrink tracking-[0.08em] sm:tracking-[0.12em]" style={{ color: charcoal }}>
+                    <span className="min-w-0 tracking-[0.06em] sm:tracking-[0.12em]" style={{ color: charcoal }}>
                       <strong className="font-bold" style={{ color: plumMid }}>
-                        PUBLIC INFORMATION
+                        PUBLIC INFO
                       </strong>
-                      <span className="font-semibold"> • CLEAR EXPLANATIONS</span>
+                      <span className="font-semibold"> · CLEAR EXPLANATIONS</span>
                     </span>
                   </p>
 

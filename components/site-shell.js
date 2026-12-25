@@ -33,6 +33,9 @@ export function SiteShell({
   const brandAria = "Go to MinRosh homepage";
 
   const isPremiumHome = currentPath === "/";
+  const isDestinationHub =
+    typeof currentPath === "string" && currentPath.startsWith("/destinations/");
+  const isEducationEnquiry = currentPath === "/education-course-enquiry";
   const backdropModifier = "site-header--backdrop-none";
 
   const shellClassName = [
@@ -40,6 +43,8 @@ export function SiteShell({
     "portal-shell--mobile-tab-bar",
     isPremiumHome ? "portal-shell--premium-home" : "",
     "portal-shell--premium-header",
+    isDestinationHub ? "portal-shell--destination-hub" : "",
+    isEducationEnquiry ? "portal-shell--education-enquiry" : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -58,10 +63,10 @@ export function SiteShell({
             className="brand hover:scale-105 transition-transform duration-300"
             aria-label={brandAria}
           >
-            <span className="brand__mark brand__mark--globe" aria-hidden="true">
+            <span className="brand__mark brand__mark--globe">
               <Image
                 src="/images/minrosh-globe-mark.webp"
-                alt=""
+                alt="MinRosh Migration"
                 width={48}
                 height={48}
                 priority
