@@ -12,12 +12,15 @@ export function normalizePathname(p) {
  * Accessible breadcrumb trail: last segment is plain text when it matches `currentPath` or `current: true`.
  * @param {{ items: Array<{ label: string; href?: string; current?: boolean }>; currentPath?: string }} props
  */
-export function BreadcrumbsNav({ items, currentPath = "" }) {
+export function BreadcrumbsNav({ items, currentPath = "", className = "" }) {
   if (!items?.length) return null;
   const here = normalizePathname(currentPath);
+  const navClass = ["breadcrumbs", "mx-auto", "w-full", "min-w-0", "max-w-7xl", "px-4", "sm:px-6", "lg:px-8", className]
+    .filter(Boolean)
+    .join(" ");
 
   return (
-    <nav className="breadcrumbs mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Breadcrumb">
+    <nav className={navClass} aria-label="Breadcrumb">
       <ol className="breadcrumbs__list">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;

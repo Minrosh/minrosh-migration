@@ -13,12 +13,6 @@ import { articleJsonLd, breadcrumbJsonLd, buildMetadata } from "../../../lib/seo
 
 export const revalidate = 300;
 
-function breadcrumbArticleLabel(title) {
-  const t = String(title || "").trim();
-  if (t.length <= 58) return t;
-  return `${t.slice(0, 57)}…`;
-}
-
 export function generateStaticParams() {
   return listVisaUpdateArticleSlugs().map((slug) => ({ slug }));
 }
@@ -64,10 +58,11 @@ export default async function VisaUpdateArticlePage({ params }) {
         <div className="mx-auto w-full max-w-[720px] min-w-0 px-4 pt-4 sm:px-6 md:px-8">
           <BreadcrumbsNav
             currentPath={path}
+            className="!mx-0 !max-w-none !px-0"
             items={[
               { label: "Home", href: "/" },
               { label: "Visa updates", href: "/updates" },
-              { label: breadcrumbArticleLabel(article.title), current: true },
+              { label: article.title, current: true },
             ]}
           />
         </div>

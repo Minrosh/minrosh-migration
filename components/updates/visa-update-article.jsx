@@ -20,14 +20,15 @@ export function VisaUpdateArticle({ article }) {
   return (
     <article className="visa-update-article mx-auto w-full max-w-[720px] min-w-0 px-4 pb-16 pt-2 sm:px-6 md:px-8">
       <header className="visa-update-article__hero">
-        <p className="inline-flex rounded-full border border-brand-plum/15 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-plum">
-          {article.country || "Australia"}
-        </p>
         {article.category ? (
-          <p className="mt-3 text-xs font-semibold uppercase tracking-[0.12em] text-brand-plum/55">
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-plum/55">
             {article.category}
           </p>
-        ) : null}
+        ) : (
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-brand-plum/55">
+            {article.country || "Australia"}
+          </p>
+        )}
         <h1 className="mt-3 text-[1.65rem] font-bold leading-tight tracking-tight text-brand-plum [font-family:var(--font-display),Georgia,serif] sm:text-[2rem] md:text-[2.15rem]">
           {article.title}
         </h1>
