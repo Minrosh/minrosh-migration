@@ -33,7 +33,7 @@ export function PageHeroStrip({
       <div className={`page-hero-strip__fog absolute inset-0 ${overlayClassName}`.trim()} aria-hidden />
       <div className={`relative z-10 mx-auto w-full max-w-[var(--content-max)] px-[var(--content-pad)] py-10 text-left text-[#1f1020] ${contentClassName}`.trim()}>
         {eyebrow ? (
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#881337]">{eyebrow}</p>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#562c49]">{eyebrow}</p>
         ) : null}
         <h1 className="max-w-3xl text-balance font-serif text-[clamp(1.875rem,4vw,3rem)] font-extrabold leading-[1.12] tracking-tight text-[#1f1020]">{title}</h1>
         {subtitle ? <p className="mt-4 max-w-3xl text-sm leading-relaxed text-[#1f1020]/80 sm:text-base">{subtitle}</p> : null}

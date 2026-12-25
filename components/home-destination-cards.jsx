@@ -72,7 +72,7 @@ export function HomeDestinationCards({ countries }) {
                       loading="lazy"
                     />
                     <div
-                      className="absolute inset-0 bg-gradient-to-t from-[#1a1517]/60 via-transparent to-transparent opacity-90"
+                      className="absolute inset-0 bg-gradient-to-t from-[#1e141b]/60 via-transparent to-transparent opacity-90"
                       aria-hidden
                     />
                     <p className="absolute bottom-3 left-4 right-4 text-lg font-semibold text-white drop-shadow-sm">

@@ -43,8 +43,8 @@ export function PopularRoutesHub({ routes }) {
             type="button"
             className={`min-h-[44px] rounded-full border px-4 text-[11px] font-black uppercase tracking-wider transition-all sm:px-5 ${
               filter === f.value
-                ? "border-[#881337] bg-gradient-to-br from-[#881337] to-brand-plum text-white shadow-md"
-                : "border-brand-plum/15 bg-white text-brand-plum/70 hover:border-[#881337]/35 hover:text-brand-plum"
+                ? "border-[#562c49] bg-gradient-to-br from-[#562c49] to-brand-plum text-white shadow-md"
+                : "border-brand-plum/15 bg-white text-brand-plum/70 hover:border-[#562c49]/35 hover:text-brand-plum"
             }`}
             aria-pressed={filter === f.value}
             onClick={() => setFilter(f.value)}
@@ -57,7 +57,7 @@ export function PopularRoutesHub({ routes }) {
       <ul className="m-0 flex list-none flex-col gap-4 p-0 sm:gap-5">
         {filtered.map((item) => (
           <li key={item.id}>
-            <article className="group flex flex-col overflow-hidden rounded-[1.5rem] border border-brand-plum/10 bg-white shadow-sm transition-all duration-300 hover:border-[#881337]/22 hover:shadow-md sm:flex-row sm:items-stretch">
+            <article className="group flex flex-col overflow-hidden rounded-[1.5rem] border border-brand-plum/10 bg-white shadow-sm transition-all duration-300 hover:border-[#562c49]/22 hover:shadow-md sm:flex-row sm:items-stretch">
               <Link
                 href={item.href}
                 className="relative aspect-[16/10] w-full shrink-0 sm:aspect-auto sm:h-auto sm:w-[min(38%,280px)]"
@@ -74,7 +74,7 @@ export function PopularRoutesHub({ routes }) {
               </Link>
               <div className="flex min-w-0 flex-1 flex-col justify-center gap-3 p-5 sm:p-7">
                 <h2 className="text-xl font-black tracking-tight text-brand-plum sm:text-2xl">
-                  <Link href={item.href} className="text-brand-plum transition-colors hover:text-[#881337]">
+                  <Link href={item.href} className="text-brand-plum transition-colors hover:text-[#562c49]">
                     {item.title}
                   </Link>
                 </h2>
@@ -82,7 +82,7 @@ export function PopularRoutesHub({ routes }) {
                 <div>
                   <Link
                     href={item.href}
-                    className="inline-flex min-h-[44px] items-center gap-2 text-sm font-black text-[#881337] underline decoration-2 underline-offset-8 transition-all hover:gap-3"
+                    className="inline-flex min-h-[44px] items-center gap-2 text-sm font-black text-[#562c49] underline decoration-2 underline-offset-8 transition-all hover:gap-3"
                   >
                     Learn more <span aria-hidden="true">→</span>
                   </Link>
@@ -100,7 +100,7 @@ export function PopularRoutesHub({ routes }) {
       ) : null}
 
       <section
-        className="popular-routes-hub__cta mt-12 rounded-[2rem] border border-[#881337]/15 bg-gradient-to-br from-brand-cream via-[#fff7f9] to-brand-cream px-6 py-10 text-center shadow-inner sm:px-10 sm:py-12"
+        className="popular-routes-hub__cta mt-12 rounded-[2rem] border border-[#562c49]/15 bg-gradient-to-br from-brand-cream via-[#faf8f5] to-brand-cream px-6 py-10 text-center shadow-inner sm:px-10 sm:py-12"
         aria-labelledby="popular-routes-cta-heading"
       >
         <h2 id="popular-routes-cta-heading" className="text-xl font-black tracking-tight text-brand-plum sm:text-2xl">

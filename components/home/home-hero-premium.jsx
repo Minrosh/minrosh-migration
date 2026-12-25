@@ -8,8 +8,8 @@ const HERO_BRISBANE_IMAGE = {
   alt: "Brisbane CBD skyline and Brisbane River view from high-rise",
 };
 
-const plumDark = "#1a1517";
-const plumMid = "#4c1028";
+const plumDark = "#1e141b";
+const plumMid = "#562c49";
 const charcoal = "#1F1020";
 const iconSoft = "#F5EAF0";
 
@@ -211,7 +211,7 @@ export function HomeHeroPremium({ whatsappHref }) {
                           destination: "/information-finder",
                         }}
                         aria-label="Explore general information"
-                        className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-none outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#4c1028]/45 lg:w-auto lg:min-w-[260px]"
+                        className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-none outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#562c49]/45 lg:w-auto lg:min-w-[260px]"
                         style={{ backgroundColor: plumMid }}
                       >
                         Explore General Information →
@@ -244,7 +244,7 @@ export function HomeHeroPremium({ whatsappHref }) {
                       eventName="whatsapp_clicked"
                       eventParams={{ cta_id: "hero_whatsapp", cta_location: "home_hero", destination: "whatsapp" }}
                       aria-label="Ask a general information question on WhatsApp"
-                      className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-[#4c1028] underline decoration-[#4c1028]/35 underline-offset-4 outline-none ring-offset-2 focus-visible:ring-2 focus-visible:ring-[#4c1028]/40"
+                      className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-[#562c49] underline decoration-[#562c49]/35 underline-offset-4 outline-none ring-offset-2 focus-visible:ring-2 focus-visible:ring-[#562c49]/40"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

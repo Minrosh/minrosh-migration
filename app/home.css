@@ -151,15 +151,15 @@
 .home-hero-premium__cta--secondary {
   background-image: none !important;
   background-color: rgba(255, 255, 255, 0.92) !important;
-  color: #4c1028 !important;
-  border-color: rgba(76, 16, 40, 0.28) !important;
+  color: #562c49 !important;
+  border-color: rgba(86, 44, 73, 0.28) !important;
 }
 
 .home-hero-premium__cta--secondary:hover {
   background-image: none !important;
   background-color: #ffffff !important;
-  border-color: rgba(76, 16, 40, 0.42) !important;
-  color: #3a0b1e !important;
+  border-color: rgba(86, 44, 73, 0.42) !important;
+  color: #3e1d34 !important;
 }
 
 @media (max-width: 920px) {
@@ -739,9 +739,9 @@
 
 .portal-shell--premium-header .site-nav__cta--primary,
 .portal-shell--premium-home .site-nav__cta--primary {
-  background: #4c1028 !important;
+  background: #562c49 !important;
   background-image: none !important;
-  border-color: #4c1028 !important;
+  border-color: #562c49 !important;
   color: #fff !important;
   border-radius: 999px !important;
   font-weight: 700 !important;
@@ -749,18 +749,18 @@
 
 .portal-shell--premium-header .site-nav__cta--primary:hover,
 .portal-shell--premium-home .site-nav__cta--primary:hover {
-  background: #3a0b1e !important;
-  border-color: #3a0b1e !important;
+  background: #3e1d34 !important;
+  border-color: #3e1d34 !important;
   filter: none !important;
 }
 
 .portal-shell--premium-header .site-nav__link--header.is-active,
 .portal-shell--premium-home .site-nav__link--header.is-active {
   background: transparent !important;
-  color: #4c1028 !important;
+  color: #562c49 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  border-bottom: 2px solid #a8854c !important;
+  border-bottom: 2px solid #b89254 !important;
 }
 
 .portal-shell--premium-home .home-hero-premium__heading {
@@ -823,12 +823,12 @@
 
 .portal-shell--premium-home .home-hero-premium__cta:not(.home-hero-premium__cta--secondary) {
   background-image: none !important;
-  background-color: #4c1028 !important;
+  background-color: #562c49 !important;
 }
 
 .portal-shell--premium-home .home-hero-premium__cta:not(.home-hero-premium__cta--secondary):hover {
   background-image: none !important;
-  background-color: #3a0b1e !important;
+  background-color: #3e1d34 !important;
   background-position: inherit !important;
 }
 

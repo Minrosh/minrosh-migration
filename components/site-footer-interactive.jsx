@@ -14,17 +14,18 @@ export function SiteFooterInteractive({ brand, children }) {
     <>
       <div className="site-footer__brand-col">
         <Link href="/" className="brand footer-brand" aria-label="Go to MinRosh homepage">
-          <span className="brand__mark" aria-hidden="true">
+          <span className="brand__mark brand__mark--globe brand__mark--medallion" aria-hidden="true">
             <PublicFileImg
-              src="/images/minrosh-logo.v2.webp"
-              alt="MinRosh Migration logo"
-              width={52}
-              height={52}
-              sizes="52px"
+              src="/images/minrosh-globe-mark-medallion.webp"
+              alt=""
+              width={48}
+              height={48}
+              sizes="48px"
+              className="brand__mark-img object-cover"
             />
           </span>
           <span className="brand__text">
-            <strong>{brand.name}</strong>
+            <strong>MinRosh Migration</strong>
             <span>Unlock New Horizons for a better tomorrow</span>
           </span>
         </Link>
