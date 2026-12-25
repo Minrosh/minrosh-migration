@@ -6145,7 +6145,10 @@ body:has(#main-content) .loading-screen--route-boundary {
   }
 
   .site-nav__link--visas-mobile,
-  .site-nav__link--destinations-mobile {
+  .site-nav__link--destinations-mobile,
+  .site-nav__link--study-mobile,
+  .site-nav__link--guides-mobile,
+  .site-nav__link--about-mobile {
     display: flex;
   }
 
@@ -7446,7 +7449,10 @@ body.immersive-theme {
 }
 
 .site-nav__link--visas-mobile,
-.site-nav__link--destinations-mobile {
+.site-nav__link--destinations-mobile,
+.site-nav__link--study-mobile,
+.site-nav__link--guides-mobile,
+.site-nav__link--about-mobile {
   display: none;
 }
 
@@ -7589,7 +7595,10 @@ body.immersive-theme {
   }
 
   .site-nav__link--visas-mobile,
-  .site-nav__link--destinations-mobile {
+  .site-nav__link--destinations-mobile,
+  .site-nav__link--study-mobile,
+  .site-nav__link--guides-mobile,
+  .site-nav__link--about-mobile {
     display: none !important;
   }
 
