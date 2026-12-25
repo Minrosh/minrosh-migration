@@ -85,8 +85,10 @@ export function ContentPage({
   ctaBody = "",
   /** Optional tools/widgets in the aside (e.g. TSMIT calculator). */
   asideTools = null,
-  /** Optional rich block after official sources (e.g. lifestyle experience). */
+  /** Optional rich block after official sources (e.g. hub navigators). */
   mainLead = null,
+  /** Optional rich block after accordion sections (e.g. lifestyle below requirements). */
+  mainTrail = null,
   /** Optional quick summary for the top of the page. */
   summary = null,
   /** Optional top 3 action steps for the takeaways box. */
@@ -255,7 +257,7 @@ export function ContentPage({
           ) : null}
 
           {officialResources.length ? (
-            <section className="official-resources" aria-label="Official government sources">
+            <section id="official-sources" className="official-resources" aria-label="Official government sources">
               <h2>Official sources to verify requirements</h2>
               <ul>
                 {officialResources.map((item) => (
@@ -348,6 +350,8 @@ export function ContentPage({
             </MotionItem>
           ))}
           </MotionStagger>
+
+          {mainTrail}
 
           {faq.length ? (
             <>

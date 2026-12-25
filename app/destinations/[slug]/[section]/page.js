@@ -15,7 +15,7 @@ import {
 } from "../../../../lib/destination-nav";
 import { getDestinationSectionPage } from "../../../../lib/destination-section-content";
 import { getLifestyleGuide } from "../../../../lib/lifestyle-guides";
-import { getFirst14Days, getStudentJobBoardAu, getTransportGuide } from "../../../../lib/experience-data";
+import { getFirst14Days, getTransportGuide } from "../../../../lib/experience-data";
 import { LifestyleExperienceBlock } from "../../../../components/lifestyle/lifestyle-experience-block";
 import { DestinationOutcomeSimulator } from "../../../../components/destination-outcome-simulator";
 import { DestinationConfidenceStrip } from "../../../../components/destination-confidence-strip";
@@ -80,8 +80,6 @@ export default async function DestinationSectionPage({ params }) {
   const first14 =
     section === "student" ? getFirst14Days(slug === "australia" ? "student-australia" : slug) : null;
   const transport = section === "student" ? getTransportGuide(slug) : null;
-  const jobBoard =
-    section === "student" && slug === "australia" ? getStudentJobBoardAu() : null;
 
   const jsonLd = [
     breadcrumbJsonLd([
@@ -137,7 +135,6 @@ export default async function DestinationSectionPage({ params }) {
               guide={lifestyleGuide}
               first14={first14}
               transport={transport}
-              jobBoard={jobBoard}
             />
           </>
         }

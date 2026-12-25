@@ -121,46 +121,52 @@ export default async function DestinationPage({ params }) {
         asideTools={slug === "australia" ? <HubAustraliaAside /> : null}
         mainLead={
           <>
-            <DestinationCommandCenter
-              slug={slug}
-              destinationName={page.name}
-              topics={hubTopics}
-            />
-            {SHOW_DESTINATION_CONFIDENCE_TOOLS ? (
-              <DestinationConfidenceStrip
-                title={confidenceStrip.title ?? "Decision Confidence Strip"}
-                summary={
-                  confidenceStrip.summary ??
-                  `Use this strip to stay momentum-led while planning your ${page.name} pathway.`
-                }
-                metrics={confidenceStrip.metrics ?? []}
-                proof={confidenceStrip.proof ?? []}
-                nextMilestones={confidenceStrip.nextMilestones ?? []}
-              />
-            ) : null}
-            <DestinationCommandPalette
-              destinationName={page.name}
-              links={paletteLinks}
-              prompts={destinationCommandPaletteData.defaultPrompts ?? []}
-              intentHints={destinationCommandPaletteData.intentHints ?? {}}
-            />
-            {SHOW_DESTINATION_ROUTE_STRATEGY_TOOLS ? (
-              <DestinationRouteGraph
+            <div id="pathways">
+              <DestinationCommandCenter
+                slug={slug}
                 destinationName={page.name}
-                nodes={routeGraph.nodes}
-                routes={routeGraph.routes}
-                nodeGuides={routeNodeGuides}
+                topics={hubTopics}
               />
-            ) : null}
-            <LifestyleExperienceBlock
-              guide={lifestyleGuide}
-              first14={first14}
-              transport={transport}
-            />
-            <DestinationPlanningBlocks
-              destinationName={page.name}
-              blocks={destinationPlanningBlocks[slug] ?? []}
-            />
+              {SHOW_DESTINATION_CONFIDENCE_TOOLS ? (
+                <DestinationConfidenceStrip
+                  title={confidenceStrip.title ?? "Decision Confidence Strip"}
+                  summary={
+                    confidenceStrip.summary ??
+                    `Use this strip to stay momentum-led while planning your ${page.name} pathway.`
+                  }
+                  metrics={confidenceStrip.metrics ?? []}
+                  proof={confidenceStrip.proof ?? []}
+                  nextMilestones={confidenceStrip.nextMilestones ?? []}
+                />
+              ) : null}
+              <DestinationCommandPalette
+                destinationName={page.name}
+                links={paletteLinks}
+                prompts={destinationCommandPaletteData.defaultPrompts ?? []}
+                intentHints={destinationCommandPaletteData.intentHints ?? {}}
+              />
+              {SHOW_DESTINATION_ROUTE_STRATEGY_TOOLS ? (
+                <DestinationRouteGraph
+                  destinationName={page.name}
+                  nodes={routeGraph.nodes}
+                  routes={routeGraph.routes}
+                  nodeGuides={routeNodeGuides}
+                />
+              ) : null}
+            </div>
+            <div id="study">
+              <DestinationPlanningBlocks
+                destinationName={page.name}
+                blocks={destinationPlanningBlocks[slug] ?? []}
+              />
+            </div>
+            <div id="living">
+              <LifestyleExperienceBlock
+                guide={lifestyleGuide}
+                first14={first14}
+                transport={transport}
+              />
+            </div>
           </>
         }
         heroImage={

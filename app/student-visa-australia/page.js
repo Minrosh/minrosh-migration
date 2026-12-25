@@ -6,7 +6,7 @@ import { StructuredData } from "../../components/structured-data";
 import { getComplianceConfig } from "../../lib/compliance";
 import { buildMetadata, breadcrumbJsonLd } from "../../lib/seo";
 import { getLifestyleGuide } from "../../lib/lifestyle-guides";
-import { getFirst14Days, getStudentJobBoardAu, getTransportGuide } from "../../lib/experience-data";
+import { getFirst14Days, getTransportGuide } from "../../lib/experience-data";
 import { LifestyleExperienceBlock } from "../../components/lifestyle/lifestyle-experience-block";
 import { PageHeroStrip } from "../../components/ui/page-hero-strip";
 import { CONVERSION_PREMIUM_PRIMARY_CTA_CLASS } from "../../lib/conversion-premium-cta-class";
@@ -27,7 +27,6 @@ export default function StudentVisaPage() {
   const lifestyleGuide = getLifestyleGuide("student-australia");
   const first14 = getFirst14Days("student-australia");
   const transport = getTransportGuide("australia");
-  const jobBoard = getStudentJobBoardAu();
   const heroStrip = (
     <PageHeroStrip
       className="guide-page-hero-strip"
@@ -95,15 +94,16 @@ export default function StudentVisaPage() {
             complianceBanner={compliance.categoryPageBanner}
             complianceFooter={compliance.categoryPageFooter}
             mainLead={
-          <>
-            <HubClusterNavigator category="student" currentPath={pageData.path} />
+          <HubClusterNavigator category="student" currentPath={pageData.path} />
+            }
+            mainTrail={
+          <div id="living">
             <LifestyleExperienceBlock
               guide={lifestyleGuide}
               first14={first14}
               transport={transport}
-              jobBoard={jobBoard}
             />
-          </>
+          </div>
             }
             sections={pageData.sections}
             faq={pageData.faq}
@@ -115,6 +115,10 @@ export default function StudentVisaPage() {
             ]}
             related={[
           ...pageData.relatedGuides,
+          {
+            href: "/student-migration-over-25-australia",
+            title: "Student visa topics for applicants over 25",
+          },
           {
             href: "/student-visa-australia-requirements",
             title: "Detailed Requirements",

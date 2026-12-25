@@ -100,6 +100,10 @@ export default function SkilledMigrationPage() {
             related={[
           ...pageData.relatedGuides,
           {
+            href: "/migration-for-healthcare-workers-australia",
+            title: "Migration for healthcare workers",
+          },
+          {
             href: "/skilled-migration-australia-points-guide",
             title: "Points Test Guide",
           },

@@ -1,10 +1,16 @@
 import Link from "next/link";
-import { DESTINATION_SECTION_IDS, getDestinationSectionLabel } from "@/lib/destination-nav";
-import { destinationSectionCanonicalHref } from "@/lib/ia-redirects";
+
+/** In-page anchors shared by destination hubs (avoids looping section-route tabs). */
+const HUB_ANCHORS = [
+  { id: "pathways", label: "Pathways" },
+  { id: "study", label: "Study" },
+  { id: "official-sources", label: "Official sources" },
+  { id: "living", label: "Living" },
+];
 
 /**
- * In-page destination section strip — uses post-consolidation canonical hrefs
- * so AU sections jump to national hubs and other countries stay on the destination hub.
+ * Destination hub in-page strip — anchors only (no 9-tab section loop).
+ * Works for Australia and non-Australia hubs; section pages link back to hub anchors.
  *
  * @param {{ slug: string, name?: string, currentSection?: string | null }} props
  */
@@ -24,22 +30,15 @@ export function DestinationSectionSubnav({ slug, name = "", currentSection = nul
         >
           Overview
         </Link>
-        {DESTINATION_SECTION_IDS.map((id) => {
-          const href = destinationSectionCanonicalHref(slug, id);
-          const active = currentSection === id;
-          return (
-            <Link
-              key={id}
-              href={href}
-              className={`destination-section-subnav__link touch-manipulation ${
-                active ? "is-active" : ""
-              }`}
-              aria-current={active ? "page" : undefined}
-            >
-              {getDestinationSectionLabel(id)}
-            </Link>
-          );
-        })}
+        {HUB_ANCHORS.map(({ id, label: anchorLabel }) => (
+          <Link
+            key={id}
+            href={`${hubHref}#${id}`}
+            className="destination-section-subnav__link touch-manipulation"
+          >
+            {anchorLabel}
+          </Link>
+        ))}
       </div>
     </nav>
   );
