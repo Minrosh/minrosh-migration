@@ -40,7 +40,7 @@ function NewsBriefingLink({ item, index }) {
         onPointerDown={stopCarouselCapture}
         onMouseDown={stopCarouselCapture}
       >
-        Read briefing
+        Open note
       </a>
     );
   }
@@ -52,7 +52,7 @@ function NewsBriefingLink({ item, index }) {
       onPointerDown={stopCarouselCapture}
       onMouseDown={stopCarouselCapture}
     >
-      Read briefing
+      Open note
     </Link>
   );
 }

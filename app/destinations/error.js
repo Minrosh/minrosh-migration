@@ -13,8 +13,8 @@ export default function DestinationsError({ reset }) {
           <button type="button" className="btn btn-primary" onClick={() => reset()}>
             Retry
           </button>
-          <Link href="/global-pathways" className="btn btn-secondary">
-            View global pathways
+          <Link href="/destinations/australia" className="btn btn-secondary">
+            View Australia destinations
           </Link>
         </div>
       </section>

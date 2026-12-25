@@ -7,6 +7,8 @@ const clusters = {
     links: [
       { href: "/skilled-migration", label: "Skilled Migration Overview" },
       { href: "/skilled-migration-australia-points-guide", label: "Points Test Guide" },
+      { href: "/migration-for-healthcare-workers-australia", label: "Healthcare workers" },
+      { href: "/migration-sri-lanka-to-australia", label: "Sri Lanka → Australia" },
       { href: "/information-finder", label: "Official Information Finder" },
     ]
   },
@@ -15,7 +17,6 @@ const clusters = {
     description: "General information about partner visa categories and published evidence themes, with links to official Home Affairs pages.",
     links: [
       { href: "/partner-visa-australia", label: "Partner Visa Overview" },
-      { href: "/partner-visa-australia-guide", label: "Comprehensive Guide" },
       { href: "/partner-visa-820-801-guide", label: "Onshore (820/801) Guide" },
       { href: "/partner-visa-309-100-guide", label: "Offshore (309/100) Guide" },
     ]
@@ -26,6 +27,7 @@ const clusters = {
     links: [
       { href: "/student-visa-australia", label: "Student Visa Overview" },
       { href: "/student-visa-australia-requirements", label: "Visa Requirements" },
+      { href: "/student-migration-over-25-australia", label: "Studying over 25" },
       { href: "/education-course-enquiry", label: "Education course enquiry" },
     ]
   }

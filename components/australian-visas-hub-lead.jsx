@@ -44,9 +44,9 @@ const PATHWAY_LINKS = [
     category: "all",
   },
   {
-    href: "/visa-services",
-    title: "All visa services",
-    body: "Overview of how MinRosh scopes each pathway type.",
+    href: "/australian-visas-official-sources",
+    title: "Official sources hub",
+    body: "Home Affairs visa listing, Visa Finder, and related official pages.",
     category: "all",
   },
 ];

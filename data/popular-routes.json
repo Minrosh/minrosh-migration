@@ -12,7 +12,7 @@
     "title": "Student visa Australia",
     "excerpt": "Subclass 500 planning with Genuine Student factors, course fit, and realistic post-study pathway awareness.",
     "href": "/student-visa-australia",
-    "image": "/images/team-office-real.jpg",
+    "image": "/images/hero-brisbane-river-cbd-hd.jpg",
     "regions": ["australia"]
   },
   {
@@ -28,7 +28,7 @@
     "title": "Employer-sponsored visas",
     "excerpt": "When sponsorship-backed routes fit your timeline compared with independent skilled options.",
     "href": "/employer-sponsored-visas",
-    "image": "/images/visual-strip-destinations.jpg",
+    "image": "/images/destinations/australia.webp",
     "regions": ["australia"]
   },
   {
@@ -36,15 +36,15 @@
     "title": "Visitor visas",
     "excerpt": "Short stays with clear travel purpose and document discipline to reduce common refusal risks.",
     "href": "/visitor-visas",
-    "image": "/images/visual-strip-destinations.jpg",
+    "image": "/images/brisbane-skyline.v2.webp",
     "regions": ["australia"]
   },
   {
     "id": "global-pathways",
     "title": "Global pathways (AU · CA · UK · NZ)",
     "excerpt": "Compare study, skilled, partner, and employer-sponsored intent across four destinations before you commit.",
-    "href": "/global-pathways",
-    "image": "/images/visual-strip-destinations.jpg",
+    "href": "/destinations/australia",
+    "image": "/images/destinations/australia.webp",
     "regions": ["australia", "canada", "uk", "nz"]
   },
   {
@@ -52,7 +52,7 @@
     "title": "United Kingdom hub",
     "excerpt": "Student and skilled-worker style routes with structured next-step orientation from official sources.",
     "href": "/destinations/united-kingdom",
-    "image": "/images/visual-strip-destinations.jpg",
+    "image": "/images/destinations/united-kingdom.webp",
     "regions": ["uk"]
   },
   {
@@ -60,7 +60,7 @@
     "title": "New Zealand hub",
     "excerpt": "Study, work, and residence-related pathway context with practical documentation planning.",
     "href": "/destinations/new-zealand",
-    "image": "/images/visual-strip-destinations.jpg",
+    "image": "/images/destinations/new-zealand.webp",
     "regions": ["nz"]
   },
   {
@@ -68,7 +68,7 @@
     "title": "Canada hub",
     "excerpt": "Study permits and skilled-style pathway awareness aligned to official programme updates.",
     "href": "/destinations/canada",
-    "image": "/images/visual-strip-destinations.jpg",
+    "image": "/images/destinations/canada.webp",
     "regions": ["canada"]
   }
 ]

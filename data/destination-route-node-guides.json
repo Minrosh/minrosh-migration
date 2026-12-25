@@ -48,7 +48,7 @@
         "Align housing, transport, and job actions before arrival"
       ],
       "docLinks": [
-        { "label": "Global pathways", "href": "/global-pathways" },
+        { "label": "Australia destinations", "href": "/destinations/australia" },
         { "label": "Book information session", "href": "/book-information-session" }
       ]
     },
@@ -87,7 +87,7 @@
         "Keep documents refreshed while waiting for final decisions"
       ],
       "docLinks": [
-        { "label": "Visa services", "href": "/visa-services" },
+        { "label": "Official sources hub", "href": "/australian-visas-official-sources" },
         { "label": "Contact team", "href": "/contact" }
       ]
     },
@@ -101,7 +101,7 @@
       ],
       "docLinks": [
         { "label": "Book information session", "href": "/book-information-session" },
-        { "label": "Global pathways", "href": "/global-pathways" }
+        { "label": "Australia destinations", "href": "/destinations/australia" }
       ]
     }
   },

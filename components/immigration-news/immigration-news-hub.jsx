@@ -58,7 +58,7 @@ export function ImmigrationNewsHub({ items }) {
       <ul className="immigration-news-hub__grid">
         {filtered.map((item) => {
           const slug = String(item.slug || "").trim();
-          const href = slug ? `/immigration-news/${slug}` : String(item.href || "/updates");
+          const href = slug ? `/updates#${slug}` : String(item.href || "/updates");
           return (
             <li key={item.id || `${item.date}-${item.title}-${item.slug || ""}`}>
               <article className="immigration-news-hub__card bento-hover">
