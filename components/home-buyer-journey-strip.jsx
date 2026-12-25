@@ -4,7 +4,7 @@ const STEPS = [
   {
     num: "01",
     title: "Choose a topic",
-    body: "Select a visa category or education topic you want to understand from publicly available information.",
+    body: "Select a visa category or education topic you want to understand from public sources.",
     meta: "Study · Skilled · Partner · Work · Visit",
   },
   {

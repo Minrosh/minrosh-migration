@@ -57,7 +57,7 @@ export default function BookInformationSessionPage() {
                 Book a General Information or Education Course session
               </h1>
               <p>
-                Reserve a short discussion to go through publicly available information on a topic, or to talk about
+                Reserve a short discussion to go through public information on a topic, or to talk about
                 education-course options.
               </p>
               <p className="mt-3 max-w-2xl text-sm text-[#4A3F47]">
@@ -118,9 +118,6 @@ export default function BookInformationSessionPage() {
                   <TrackedLink href="/education-course-enquiry" className="font-semibold text-brand-plum underline">
                     education course enquiry
                   </TrackedLink>
-                </li>
-                <li>
-                  For personalised visa advice, use a registered migration agent or Australian legal practitioner
                 </li>
               </ul>
               <p className="mt-4 text-sm text-brand-plum/75">

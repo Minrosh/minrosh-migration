@@ -13,8 +13,7 @@ export function HomeFinalCta() {
           Not sure where to start?
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-sm font-medium leading-relaxed text-brand-cream/85 sm:text-base">
-          Explore general migration information from public sources, or submit an education-course enquiry. For
-          personalised immigration assistance, contact a registered migration agent or Australian legal practitioner.
+          Explore general migration information from public sources, or submit an education-course enquiry.
         </p>
 
         <div className="mx-auto mt-8 flex w-full max-w-lg flex-col items-center gap-4">

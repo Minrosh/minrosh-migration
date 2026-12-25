@@ -49,7 +49,7 @@ export function HomeDestinationCards({ countries }) {
         </h2>
         <p className="relative z-10 mx-auto mt-4 max-w-3xl text-center text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
           Structured hubs for Australia, Canada, the United Kingdom and New Zealand—whether you are in South Asia,
-          elsewhere offshore or already in-country. Always verify current rules on each government immigration site.
+          elsewhere offshore or already in-country.
         </p>
 
         <ul className="relative z-10 mt-8 grid min-w-0 list-none grid-cols-1 gap-6 pl-0 sm:mt-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">

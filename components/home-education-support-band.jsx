@@ -16,8 +16,8 @@ export function HomeEducationSupportBand() {
             Education-course enquiry support
           </h2>
           <p className="mt-3 max-w-2xl text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
-            Ask about course options and admissions administration support. This is separate from immigration
-            assistance — we do not assess visa eligibility or lodge applications.
+            Ask about course options and admissions administration support. This sits alongside the student visa
+            category pages and official study sources.
           </p>
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <TrackedLink
