@@ -60,10 +60,10 @@ export default function GlobalPathwaysPage() {
         sections={destinationSections()}
         currentPath="/global-pathways"
         related={[
-          { href: "/visa-services", title: "Visa services directory" },
+          { href: "/australian-visas-official-sources", title: "Australian visas: official sources" },
           { href: "/australia-vs-canada-migration-guide", title: "Australia vs Canada guide" },
           { href: "/faq", title: "Migration FAQ" },
-          { href: "/book-information-session", title: "Book consultation" },
+          { href: "/book-information-session", title: "Book a session" },
         ]}
       />
     </SiteShell>

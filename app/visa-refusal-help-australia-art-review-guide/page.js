@@ -20,7 +20,7 @@ export default function VisaRefusalAppealGuidePage() {
       <StructuredData
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Guides", path: "/updates" },
+          { name: "Guides", path: "/australian-visas-official-sources" },
           { name: guideData.title, path: guideData.path },
         ])}
       />
@@ -55,7 +55,7 @@ export default function VisaRefusalAppealGuidePage() {
         related={[
           guideData.relatedService,
           { href: "/contact", title: "Contact MinRosh Migration" },
-          { href: "/book-information-session", title: "Book a migration consultation" },
+          { href: "/book-information-session", title: "Book a session" },
         ]}
       />
         </div>

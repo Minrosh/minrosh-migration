@@ -107,12 +107,12 @@ export default async function AssessmentPage() {
           </div>
           <PremiumCTAGroup className="mt-6">
             <TrackedLink
-              href="/contact"
+              href="/book-information-session"
               className={CONVERSION_PREMIUM_PRIMARY_CTA_CLASS}
               eventName="cta_click"
-              eventParams={{ cta_id: "finder_contact", destination: "/contact" }}
+              eventParams={{ cta_id: "finder_book_session", destination: "/book-information-session" }}
             >
-              Book an information session
+              Book a session
             </TrackedLink>
             <TrackedLink
               href="/education-course-enquiry"
@@ -151,7 +151,7 @@ export default async function AssessmentPage() {
 
         <p className="mb-4 mt-12 text-base leading-relaxed text-brand-plum/75">
           Prefer browsing by category?{" "}
-          <Link href="/visa-services" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
+          <Link href="/australian-visas-official-sources" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
             Information and Education Support
           </Link>
           .

@@ -60,8 +60,8 @@ export default function SkilledMigrationGuidePage() {
         faq={guideData.faq}
         related={[
           guideData.relatedService,
-          { href: "/contact", title: "Book a skilled migration consultation" },
-          { href: "/partner-visa-australia-guide", title: "Partner visa guide" },
+          { href: "/book-information-session", title: "Book a session" },
+          { href: "/partner-visa-australia", title: "Partner visa guide" },
         ]}
       />
         </div>

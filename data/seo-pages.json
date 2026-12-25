@@ -269,8 +269,8 @@
           "href": "/australian-visas-official-sources"
         },
         {
-          "title": "How to apply for a partner visa in Australia",
-          "href": "/partner-visa-australia-guide"
+          "title": "Partner Visa Australia overview",
+          "href": "/partner-visa-australia"
         },
         {
           "title": "820/801 onshore partner visa guide",
@@ -383,14 +383,14 @@
     },
     "bookConsultation": {
       "path": "/book-information-session",
-      "title": "Book a Consultation",
+      "title": "Book a session",
       "metaTitle": "Book Information Session (Brisbane)",
       "metaDescription": "Book a general information or education-course enquiry session. MinRosh does not provide immigration assistance, eligibility assessments.",
       "keywords": [
         "general information enquiry",
         "education course enquiry",
         "MinRosh information session",
-        "book migration consultation",
+        "book information session",
         "visa information Brisbane",
         "migration information Australia",
         "education course enquiry Brisbane"
@@ -718,7 +718,7 @@
         },
         {
           "href": "/book-information-session",
-          "title": "Book Consultation"
+          "title": "Book a session"
         },
         {
           "href": "/contact",

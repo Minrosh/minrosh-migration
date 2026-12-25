@@ -335,7 +335,7 @@ export function SmartNavigator({
                   {recommendation.cta}
                 </Link>
                 <Link href={finalHref} className="btn btn-ghost" onClick={() => trackEvent("ai_navigator_book_consult_clicked")}>
-                  Book Consultation
+                  Book a session
                 </Link>
               </div>
             </>
