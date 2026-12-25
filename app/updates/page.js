@@ -84,6 +84,8 @@ export default function UpdatesPage() {
           </section>
         ) : null}
 
+        <NewsBoard initialNews={newsData} showHubCta={false} />
+
         <section className="content-section bento-hover">
           <h2>Featured planning guides</h2>
           <p>
@@ -98,8 +100,6 @@ export default function UpdatesPage() {
             ))}
           </div>
         </section>
-
-        <NewsBoard initialNews={newsData} />
       </section>
     </SiteShell>
   );

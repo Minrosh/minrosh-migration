@@ -3307,9 +3307,20 @@ h2 {
 .breadcrumbs__item {
   display: inline-flex;
   align-items: baseline;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   min-width: 0;
   max-width: 100%;
+}
+
+.breadcrumbs__item:not(.breadcrumbs__item--current) {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.breadcrumbs__item--current {
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  min-width: 0;
 }
 
 .breadcrumbs__current {
@@ -3382,9 +3393,23 @@ h2 {
 
 .breadcrumbs__sep {
   display: inline-block;
+  flex-shrink: 0;
   margin-left: 0.4em;
   margin-right: 0.4em;
   color: var(--muted);
+  white-space: nowrap;
+}
+
+.news-card__title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card__title-link:hover,
+.news-card__title-link:focus-visible {
+  color: var(--brand-rose);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .content-hero,

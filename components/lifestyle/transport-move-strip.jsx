@@ -53,7 +53,7 @@ export function TransportMoveStrip({ data }) {
         ) : null}
       </div>
 
-      <div className="mt-8 flex gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="mt-8 flex min-w-0 gap-4 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {data.cities.map((city, i) => (
           <motion.article
             key={city.id}
@@ -61,7 +61,7 @@ export function TransportMoveStrip({ data }) {
             animate={inView ? { opacity: 1, y: 0 } : undefined}
             transition={{ delay: reduce ? 0 : i * 0.06, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className={cn(
-              "min-w-[min(100%,280px)] shrink-0 rounded-2xl border border-brand-plum/[0.08] bg-white/90 p-6 shadow-[0_6px_24px_rgba(61,36,50,0.05)] transition-all duration-300 ease-out",
+              "w-[85%] max-w-[calc(100vw-3.5rem)] shrink-0 rounded-2xl border border-brand-plum/[0.08] bg-white/90 p-6 shadow-[0_6px_24px_rgba(61,36,50,0.05)] transition-all duration-300 ease-out sm:w-auto sm:min-w-[min(100%,280px)] sm:max-w-sm",
               "hover:-translate-y-1 hover:border-brand-rose/25 hover:shadow-xl focus-within:ring-2 focus-within:ring-brand-rose/30 focus-within:ring-offset-2"
             )}
           >
@@ -69,8 +69,10 @@ export function TransportMoveStrip({ data }) {
             <p className="mt-2 text-sm font-medium text-brand-rose/90">
               {formatWeekly(data.symbol, data.currency, city.weeklyCommuteIllustrative)}
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-[#4A3F47]">{city.modeMix}</p>
-            <p className="mt-4 border-t border-brand-plum/10 pt-4 text-xs leading-relaxed text-[#5F4556]">{city.licenceNote}</p>
+            <p className="mt-3 whitespace-normal break-words text-sm leading-relaxed text-[#4A3F47]">{city.modeMix}</p>
+            <p className="mt-4 whitespace-normal break-words border-t border-brand-plum/10 pt-4 text-xs leading-relaxed text-[#5F4556]">
+              {city.licenceNote}
+            </p>
           </motion.article>
         ))}
       </div>

@@ -10,7 +10,8 @@ export function normalizePathname(p) {
 
 /**
  * Accessible breadcrumb trail: last segment is plain text when it matches `currentPath` or `current: true`.
- * @param {{ items: Array<{ label: string; href?: string; current?: boolean }>; currentPath?: string }} props
+ * Separators sit after each preceding crumb so "/" never wraps onto its own line.
+ * @param {{ items: Array<{ label: string; href?: string; current?: boolean }>; currentPath?: string; className?: string }} props
  */
 export function BreadcrumbsNav({ items, currentPath = "", className = "" }) {
   if (!items?.length) return null;
@@ -30,12 +31,7 @@ export function BreadcrumbsNav({ items, currentPath = "", className = "" }) {
           const key = `${index}-${item.label}-${href || "here"}`;
 
           return (
-            <li key={key} className="breadcrumbs__item">
-              {index > 0 ? (
-                <span className="breadcrumbs__sep" aria-hidden="true">
-                  /
-                </span>
-              ) : null}
+            <li key={key} className={`breadcrumbs__item${isLast ? " breadcrumbs__item--current" : ""}`}>
               {asCurrent ? (
                 <span className="breadcrumbs__current" aria-current="page">
                   {item.label}
@@ -45,6 +41,11 @@ export function BreadcrumbsNav({ items, currentPath = "", className = "" }) {
               ) : (
                 <span className="breadcrumbs__current">{item.label}</span>
               )}
+              {!isLast ? (
+                <span className="breadcrumbs__sep" aria-hidden="true">
+                  /
+                </span>
+              ) : null}
             </li>
           );
         })}

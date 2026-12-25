@@ -55,7 +55,7 @@ export default function StudentCountryCostPlannerPage() {
               </p>
               <p className="content-hero__note">
                 Prefer destination context? See{" "}
-                <Link href="/destinations/australia/student" className="text-brand-rose underline underline-offset-4">
+                <Link href="/student-visa-australia" className="text-brand-rose underline underline-offset-4">
                   Australia student hub
                 </Link>{" "}
                 and parallel pages for Canada, the UK, and New Zealand.

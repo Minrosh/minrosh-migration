@@ -45,7 +45,7 @@
     "symbol": "$",
     "licenceBlurb": "Snow tires or winter-rated tires are socially and legally expected in many provinces—budget install and storage.",
     "officialLinks": [
-      { "label": "Government of Canada — driving as a newcomer", "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/prepare-life-canada/driving.html" }
+      { "label": "Government of Canada — driving as a newcomer", "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/driving.html" }
     ],
     "cities": [
       { "id": "toronto", "name": "Toronto", "modeMix": "TTC subway + streetcar + GO for sprawl", "weeklyCommuteIllustrative": 54, "licenceNote": "GTA insurance premiums are notoriously high—get quotes early." },
