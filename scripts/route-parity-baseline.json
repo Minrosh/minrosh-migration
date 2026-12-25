@@ -131,6 +131,7 @@
     "/terms-of-use",
     "/tools",
     "/updates",
+    "/updates/[slug]",
     "/upload/[token]",
     "/visa-refusal-help-australia-art-review-guide",
     "/visitor-visas"
