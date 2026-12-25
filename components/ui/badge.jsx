@@ -8,8 +8,8 @@ export function Badge({ className, variant = "default", ...props }) {
         variant === "default" && "border-transparent bg-primary text-primary-foreground",
         variant === "secondary" && "border-transparent bg-secondary text-secondary-foreground",
         variant === "outline" && "text-foreground",
-        variant === "success" && "border-transparent bg-emerald-100 text-emerald-800",
-        variant === "warning" && "border-transparent bg-amber-100 text-amber-900",
+        variant === "success" && "border-transparent bg-[var(--brand-cream)] text-[var(--brand-burgundy)]",
+        variant === "warning" && "border-transparent bg-[var(--surface-stone)] text-[var(--brand-plum)]",
         className
       )}
       {...props}
