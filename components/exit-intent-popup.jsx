@@ -89,7 +89,7 @@ export function ExitIntentPopup() {
             onClick={() => setIsVisible(false)}
             className="block w-full rounded-xl bg-brand-rose px-5 py-3.5 text-center font-bold text-white shadow-lg shadow-brand-rose/25 transition-transform hover:-translate-y-0.5 hover:shadow-xl"
           >
-            Explore General Information
+            Find official information
           </Link>
           <button
             onClick={() => setIsVisible(false)}

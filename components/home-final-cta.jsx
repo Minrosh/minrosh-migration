@@ -29,7 +29,7 @@ export function HomeFinalCta() {
             }}
             className="btn flex min-h-[48px] w-full touch-manipulation items-center justify-center bg-white px-8 py-4 text-base font-black text-brand-plum shadow-xl transition-all hover:-translate-y-0.5 active:scale-[0.98] sm:w-auto"
           >
-            Explore General Information
+            Find official information
           </TrackedLink>
           <TrackedLink
             id="footer-cta-consultation"

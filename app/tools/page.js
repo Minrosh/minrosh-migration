@@ -68,7 +68,7 @@ const toolCards = [
   {
     href: "/contact",
     title: "Book an information session",
-    body: "Ask a general information question or request education-course support. MinRosh does not provide immigration assistance.",
+    body: "Ask a general information question or request education-course support.",
     cta: "Contact us",
   },
   {
@@ -108,12 +108,7 @@ export default function ToolsPage() {
                   <p className="section-label">General information</p>
                   <h1>General Information Tools</h1>
                   <p>
-                    These tools organise publicly available information and official links. They do not assess
-                    eligibility, recommend a visa or provide immigration assistance.
-                  </p>
-                  <p className="content-hero__note">
-                    For advice based on your circumstances, help selecting a visa, or assistance with an application,
-                    contact a registered migration agent or Australian legal practitioner.
+                    These tools organise publicly available information and official links.
                   </p>
                 </div>
                 <div className="content-hero__media" aria-hidden="true">

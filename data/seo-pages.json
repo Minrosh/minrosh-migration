@@ -25,7 +25,7 @@
         "SkillSelect EOI"
       ],
       "headline": "Skilled Migration Australia (189/190/491): general information before you plan further",
-      "intro": "If you are researching subclass 189, 190, or 491, the key question is often competitiveness, not just published minimums. MinRosh provides general migration information and education support using publicly available sources so you can better understand points themes, occupation fit topics, nomination options, and document readiness concepts. We do not assess eligibility, recommend a visa, or prepare or lodge applications. Always confirm legal requirements and current settings on the Department of Home Affairs website, and seek a registered migration agent or Australian legal practitioner for personalised immigration assistance.",
+      "intro": "If you are researching subclass 189, 190, or 491, the key question is often competitiveness, not just published minimums. MinRosh provides general migration information and education support using publicly available sources so you can better understand points themes, occupation fit topics, nomination options, and document readiness concepts. Always confirm legal requirements and current settings on the Department of Home Affairs website.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -178,7 +178,7 @@
         "100 visa Australia"
       ],
       "headline": "Partner Visa Australia: general information on evidence themes",
-      "intro": "Preparing a partner visa is mostly about evidence quality and consistency. MinRosh provides general information about common relationship-evidence themes and publicly discussed refusal-risk gaps for onshore or offshore partner pathways. We do not assess eligibility, prepare applications, or lodge visas. Partner subclasses (such as 820/801 onshore or 309/100 offshore) are listed on the Department of Home Affairs visa listing—always confirm current criteria and forms there, and seek a registered migration agent or Australian legal practitioner for personalised immigration assistance.",
+      "intro": "A plain-English guide to partner visa evidence themes (financial, household, social and commitment) and to how the onshore 820/801 and offshore 309/100 subclasses are described on the Department of Home Affairs visa listing.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -200,7 +200,7 @@
           "bullets": [
             "Overview of relationship evidence themes commonly listed on official pages",
             "Links to Home Affairs materials for forms, fees, and checklists",
-            "Clear separation from application preparation and lodgement"
+            "Links to the official subclass pages and checklists"
           ]
         },
         {
@@ -305,7 +305,7 @@
         "student visa information Brisbane"
       ],
       "headline": "Student Visa Australia: general information and education support",
-      "intro": "Student pathway research usually focuses on clean documentation themes, realistic financial evidence, and strong compliance planning. MinRosh provides general migration information and education-course support using publicly available sources, including orientation on subclass 500 topics published by Home Affairs. We do not prepare or lodge student visa applications or assess eligibility. Verify course, CoE, and financial requirements on the Department of Home Affairs visa listing and your institution’s instructions, and seek a registered migration agent or Australian legal practitioner for immigration assistance.",
+      "intro": "A plain-English guide to the subclass 500 topics Home Affairs publishes, including the Confirmation of Enrolment, financial evidence, English and Genuine Student requirements, with links to the official pages and education-course enquiry support.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -316,8 +316,8 @@
           "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study"
         },
         {
-          "label": "Studying in Australia (Home Affairs)",
-          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study"
+          "label": "Study Australia",
+          "href": "https://www.studyaustralia.gov.au/"
         }
       ],
       "sections": [
@@ -335,8 +335,8 @@
           "body": "A typical student visa journey often begins with choosing a course and receiving a Confirmation of Enrolment. From there, applicants usually prepare financial evidence, supporting documents, and any relevant English-related material before submitting the visa application. Early preparation makes this process much easier to manage."
         },
         {
-          "title": "Why choose us?",
-          "body": "MinRosh Migration helps students find general course and student-visa-category information in clearer language, with links to official sources. We do not prepare or lodge student visa applications. Education-course enquiry support, where offered, is separate from immigration assistance.",
+          "title": "How MinRosh helps",
+          "body": "MinRosh Migration helps students find general course and student-visa-category information in clearer language, with links to official sources. Education-course enquiry support, where offered, is separate from immigration assistance.",
           "bullets": [
             "Plain-language summaries of publicly available student visa information",
             "Links to official requirements and education-provider resources",
@@ -344,7 +344,7 @@
           ]
         },
         {
-          "title": "Start your journey today",
+          "title": "Next steps",
           "body": "If you want clearer orientation on student visa category topics, use the Official Information Finder or an education-course enquiry. For personalised visa advice, contact a registered migration agent or Australian legal practitioner."
         },
         {
@@ -404,7 +404,7 @@
         "education course enquiry Brisbane"
       ],
       "headline": "Book a general information or education-course session",
-      "intro": "Reserve a short session for general information questions or education-course and admissions enquiries. This is not a visa strategy session, eligibility assessment, document review, or immigration assistance.",
+      "intro": "Reserve a short discussion to go through publicly available information on a topic, or to talk about education-course options.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -449,7 +449,7 @@
       "metaTitle": "Sri Lanka to Australia Skilled Migration",
       "metaDescription": "Plan skilled migration research from Sri Lanka with Brisbane-based general information on points, skills assessment themes and realistic next-step topics.",
       "headline": "Migration from Sri Lanka to Australia — skilled, study, and family pathways",
-      "intro": "Many Sri Lankan professionals explore Australian permanent residence through skilled points-tested visas (subclasses 189, 190, and 491), employer-sponsored routes where eligible, or study pathways that align with longer-term goals. Rules, lists, and thresholds change — always verify eligibility on the Department of Home Affairs website. MinRosh Migration provides general information and education support so you can better understand publicly discussed sequencing for skills assessment, English testing, Expression of Interest themes, and nomination planning. We do not assess eligibility or prepare or lodge visa applications.",
+      "intro": "Many Sri Lankan professionals explore Australian permanent residence through skilled points-tested visas (subclasses 189, 190, and 491), employer-sponsored routes where eligible, or study pathways that align with longer-term goals. Rules, lists, and thresholds change — always verify eligibility on the Department of Home Affairs website. MinRosh Migration provides general migration information and education support so you can better understand publicly discussed sequencing for skills assessment, English testing, Expression of Interest themes, and nomination planning.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -487,14 +487,14 @@
           "title": "Study pathways and graduate routes",
           "body": "Some applicants explore Australian study, but course choice should align with visa conditions, genuine student requirements, and any longer-term migration goals. This is not a shortcut — it is a structured plan with compliance obligations.",
           "bullets": [
-            "Separate “popular courses” from pathways that match your occupation story",
+            "Separate “popular courses” from pathways that match your occupation",
             "Understand work limits and course attendance conditions before you commit",
             "Use an education course enquiry if study is part of your longer-term plan"
           ]
         },
         {
           "title": "How MinRosh Migration can help",
-          "body": "MinRosh provides general Migration information in Australia for readers across Australia and offshore. We focus on plain-language explanations of publicly available sources, document-consistency themes, and next-step orientation rather than generic promises. We are not registered migration agents and do not provide immigration assistance.",
+          "body": "MinRosh provides general migration information for readers across Australia and offshore. We focus on plain-language explanations of publicly available sources, document-consistency themes, and next-step orientation rather than generic promises. We are not registered migration agents and do not provide immigration assistance.",
           "bullets": [
             "Skilled points and nomination topics explained in plain language",
             "Employer-sponsored and Skills in Demand context where publicly relevant",
@@ -654,7 +654,7 @@
       ],
       "eyebrow": "Visitor Visas",
       "headline": "Visitor visas: general information on travel purpose and evidence themes",
-      "intro": "Visitor visa outcomes are often shaped by how clearly travel purpose and supporting documents are presented. MinRosh provides general information on common evidence themes and publicly discussed refusal risks. We do not prepare visitor applications or assess eligibility. Visitor streams (including subclass 600 family of visas) are described on the Department of Home Affairs visa listing—confirm the stream that matches your purpose, and seek a registered migration agent or Australian legal practitioner for immigration assistance.",
+      "intro": "Visitor visa outcomes are often shaped by how clearly travel purpose and supporting documents are presented. MinRosh provides general information on common evidence themes and publicly discussed refusal risks.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -762,7 +762,7 @@
   "guidePages": {
     "australianVisasOfficialSources": {
       "path": "/australian-visas-official-sources",
-      "title": "Australian Visas: Official Sources and How to Use Them (2026)",
+      "title": "Australian visas: official sources and Visa Finder explained",
       "metaTitle": "Australian Visas Official Sources Guide",
       "metaDescription": "Use Home Affairs visa listing and Visa Finder with MinRosh guides. Navigate skilled, partner, student and visitor categories and verify on official.",
       "keywords": [
@@ -773,7 +773,7 @@
         "verify visa requirements Australia"
       ],
       "headline": "Australian visas: official sources, Visa Finder, and how MinRosh pages fit together",
-      "intro": "Australia publishes its visa subclasses and high-level descriptions on the Department of Home Affairs website. The visa listing is the authoritative catalogue; the Visa Finder helps when you are unsure which stream matches your goal. This hub explains how to use those tools responsibly alongside MinRosh’s pathway pages. It is general information only—always confirm eligibility, fees, and forms on Home Affairs.",
+      "intro": "Australia publishes its visa subclasses and high-level descriptions on the Department of Home Affairs website. The visa listing is the authoritative catalogue; the Visa Finder helps when you are unsure which stream matches your goal. This hub explains how to use those tools responsibly alongside MinRosh’s pathway pages.",
       "published": "2026-04-18",
       "officialResources": [
         {
@@ -813,7 +813,7 @@
         },
         {
           "title": "Map of Australian streams and MinRosh service pages",
-          "body": "Skilled and points-tested planning aligns with MinRosh’s skilled migration overview and points guide. Partner and family evidence planning aligns with partner visa services and the onshore/offshore guides. Study aligns with student visa services and the requirements guide. Employer-backed work aligns with employer-sponsored guidance. Short stays align with visitor visa guidance. Use this hub to jump between official verification and the MinRosh pages that explain published categories and evidence themes in plain language."
+          "body": "Skilled and points-tested planning aligns with MinRosh’s skilled migration overview and points guide. Partner and family evidence planning aligns with partner visa pages and the onshore/offshore guides. Study aligns with student visa pages and the requirements guide. Employer-backed work aligns with employer-sponsored guidance. Short stays align with visitor visa guidance. Use this hub to jump between official verification and the MinRosh pages that explain published categories and evidence themes in plain language."
         },
         {
           "title": "Visit, study, work, and family at a glance",

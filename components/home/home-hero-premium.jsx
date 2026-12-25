@@ -188,9 +188,8 @@ export function HomeHeroPremium({ whatsappHref }) {
                   </h1>
 
                   <p className="relative z-10 mt-3 max-w-xl text-sm leading-relaxed sm:mt-4 sm:text-base" style={{ color: charcoal }}>
-                    We organise and explain publicly available information so you can better understand visa
-                    categories, official requirements and education options. We do not provide immigration
-                    assistance, legal advice or personalised visa recommendations.
+                    Plain-English summaries of Australian visa categories and study options, with direct links to
+                    the official government pages behind them.
                   </p>
 
                   <div
@@ -210,11 +209,11 @@ export function HomeHeroPremium({ whatsappHref }) {
                           cta_location: "home_hero",
                           destination: "/information-finder",
                         }}
-                        aria-label="Explore general information"
+                        aria-label="Find official information"
                         className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-none outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#562c49]/45 lg:w-auto lg:min-w-[260px]"
                         style={{ backgroundColor: plumMid }}
                       >
-                        Explore General Information →
+                        Find official information →
                       </TrackedLink>
 
                       <TrackedLink
@@ -232,11 +231,6 @@ export function HomeHeroPremium({ whatsappHref }) {
                         Education Course Enquiry
                       </TrackedLink>
                     </div>
-
-                    <p className="max-w-xl text-sm leading-relaxed" style={{ color: charcoal }}>
-                      For personal migration advice or help with a visa application, use a registered migration
-                      agent or Australian legal practitioner.
-                    </p>
 
                     <TrackedAnchor
                       id="hero-cta-whatsapp"

@@ -4,7 +4,6 @@ import { getHomeSiteData } from "../../lib/home-site-data";
 import { getComplianceConfig } from "../../lib/compliance";
 import seoPages from "../../data/seo-pages.json";
 import { ContactLeadForm } from "../../components/contact-lead-form";
-import { AgentRegistrationStrip } from "../../components/agent-registration-strip";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
 import { buildMetadata, breadcrumbJsonLd } from "../../lib/seo";
@@ -58,16 +57,14 @@ export default function BookInformationSessionPage() {
                 Book a General Information or Education Course session
               </h1>
               <p>
-                Reserve a short discussion to clarify publicly available information themes or education-course
-                options. This is not a visa strategy session, eligibility assessment, or immigration assistance.
+                Reserve a short discussion to go through publicly available information on a topic, or to talk about
+                education-course options.
               </p>
               <p className="mt-3 max-w-2xl text-sm text-[#4A3F47]">
                 Discussion slots are 30 minutes, with at least 24 hours&apos; notice. Available windows (Brisbane /
-                AEST): Monday–Friday 7:00 pm–10:00 pm; Saturday–Sunday 9:00 am–10:00 pm (last start 9:30 pm).
+                AEST): Monday–Friday 7:00 pm–10:00 pm; Saturday–Sunday 9:00 am–10:00 pm (last start 9:30 pm). We confirm
+                by email or phone after you enquire.
               </p>
-              {siteData.consultationHoursNote ? (
-                <p className="content-hero__note">{siteData.consultationHoursNote}</p>
-              ) : null}
               <p className="mt-3 max-w-2xl rounded-2xl border border-brand-plum/10 bg-white/70 px-4 py-3 text-sm text-[#4A3F47]">
                 Review the session options shown in the form below and confirm any amount displayed before payment.
                 Checkout, if used, is only for an information or education discussion — never for immigration
@@ -79,7 +76,6 @@ export default function BookInformationSessionPage() {
               id="information-session-form"
               className="contact-form-column mb-8 rounded-[2rem] border border-brand-plum/10 bg-[rgba(255,255,255,0.75)] p-4 shadow-lux backdrop-blur-[20px] md:p-6"
             >
-              <AgentRegistrationStrip brand={siteData.brand} compliance={compliance} />
               <ContactLeadForm
                 mode="consultation"
                 acknowledgementText={compliance.formAcknowledgementText}

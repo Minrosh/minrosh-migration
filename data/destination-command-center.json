@@ -3,7 +3,7 @@
     "topics": [
       {
         "id": "visa-categories",
-        "label": "Visa category information",
+        "label": "Visa categories",
         "summary": "Browse general information about publicly listed visa categories for this destination.",
         "section": "skilled",
         "officialLinks": [
@@ -14,14 +14,13 @@
         ],
         "points": [
           "Summaries are general and may not reflect every circumstance",
-          "Always verify current criteria on the official source",
-          "MinRosh does not assess eligibility or recommend a visa"
+          "Always verify current criteria on the official source"
         ]
       },
       {
         "id": "education",
-        "label": "Education and study information",
-        "summary": "Find general education-provider and study-topic information, separate from immigration assistance.",
+        "label": "Study & education",
+        "summary": "Find general education-provider and study-topic information.",
         "section": "student",
         "officialLinks": [
           {
@@ -31,13 +30,12 @@
         ],
         "points": [
           "Course marketing is not the same as visa criteria",
-          "Education enquiry support does not include student-visa preparation",
           "Confirm provider and official government pages yourself"
         ]
       },
       {
         "id": "official-sources",
-        "label": "Official sources and updates",
+        "label": "Official sources",
         "summary": "Locate institutional and government information pages for this destination.",
         "section": "updates",
         "officialLinks": [
@@ -48,8 +46,7 @@
         ],
         "points": [
           "Policy and fees can change without notice",
-          "Use last-checked habits before acting",
-          "Seek an authorised professional for personalised advice"
+          "Use last-checked habits before acting"
         ]
       }
     ]
@@ -58,7 +55,7 @@
     "topics": [
       {
         "id": "skilled-info",
-        "label": "Skilled category information",
+        "label": "Skilled migration",
         "summary": "Public information themes for points-tested and related skilled categories.",
         "section": "skilled",
         "officialLinks": [
@@ -73,13 +70,12 @@
         ],
         "points": [
           "Read official subclass pages before acting",
-          "Occupation lists and invitation settings change over time",
-          "This hub does not calculate points or eligibility"
+          "Occupation lists and invitation settings change over time"
         ]
       },
       {
         "id": "partner-info",
-        "label": "Partner and family category information",
+        "label": "Partner & family",
         "summary": "General information about partner and family visa categories from public sources.",
         "section": "partner",
         "officialLinks": [
@@ -90,13 +86,12 @@
         ],
         "points": [
           "Evidence requirements are published by Home Affairs",
-          "MinRosh does not prepare partner applications",
-          "Seek authorised help for personalised advice"
+          "Links to the official subclass pages and checklists"
         ]
       },
       {
         "id": "student-info",
-        "label": "Student and education information",
+        "label": "Study & education",
         "summary": "General student-visa category themes and education-course enquiry context.",
         "section": "student",
         "officialLinks": [
@@ -110,9 +105,8 @@
           }
         ],
         "points": [
-          "Education support is separate from immigration assistance",
           "Confirm CoE, financial, and provider instructions officially",
-          "Do not treat course choice as a visa strategy from MinRosh"
+          "Education-course enquiry support is available separately"
         ]
       }
     ]
@@ -121,7 +115,7 @@
     "topics": [
       {
         "id": "canada-info",
-        "label": "Canada public information",
+        "label": "Canada information",
         "summary": "General orientation to official Canadian immigration and study information pages.",
         "section": "updates",
         "officialLinks": [
@@ -132,8 +126,7 @@
         ],
         "points": [
           "Verify current rules on IRCC pages",
-          "MinRosh provides general information only",
-          "Authorised Canadian advice may be required for personal matters"
+          "Use official tools before making decisions"
         ]
       }
     ]
@@ -142,7 +135,7 @@
     "topics": [
       {
         "id": "nz-info",
-        "label": "New Zealand public information",
+        "label": "New Zealand information",
         "summary": "General orientation to official Immigration New Zealand information.",
         "section": "updates",
         "officialLinks": [
@@ -153,8 +146,7 @@
         ],
         "points": [
           "Use official NZ tools and pages",
-          "General information only from MinRosh",
-          "Seek authorised advice for personal circumstances"
+          "Confirm current instructions before acting"
         ]
       }
     ]
@@ -163,7 +155,7 @@
     "topics": [
       {
         "id": "uk-info",
-        "label": "United Kingdom public information",
+        "label": "United Kingdom information",
         "summary": "General orientation to official UK visas and immigration pages.",
         "section": "updates",
         "officialLinks": [
@@ -174,8 +166,7 @@
         ],
         "points": [
           "Confirm current rules on GOV.UK",
-          "MinRosh provides general information only",
-          "Seek authorised advice for personal circumstances"
+          "Use official pages before making decisions"
         ]
       }
     ]

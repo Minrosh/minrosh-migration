@@ -15,10 +15,7 @@ export function HomePlanningTools() {
             Organise costs and official sources
           </h2>
           <p className="mx-auto mt-3 max-w-3xl text-center text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
-            These tools organise publicly available cost bands and official links.{" "}
-            <strong className="font-bold text-[var(--ink)]">
-              They do not assess eligibility, recommend a visa, or provide immigration assistance.
-            </strong>
+            These tools organise publicly available cost bands and official links.
           </p>
 
           <ul className="mt-8 grid min-w-0 list-none grid-cols-1 gap-5 pl-0 md:mt-10 md:grid-cols-2 md:gap-6">

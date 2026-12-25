@@ -17,8 +17,7 @@ export function HomeQuizEntrySection() {
               Explore public information by topic
             </h2>
             <p className="mt-4 max-w-3xl text-sm font-medium leading-relaxed text-brand-plum/75 sm:text-base">
-              Choose a broad topic to find general information and official links. This tool does not assess
-              eligibility, recommend a visa, or provide immigration assistance.
+              Choose a topic to see a short summary and the official links for it.
             </p>
           </div>
 

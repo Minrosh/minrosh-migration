@@ -1,15 +1,19 @@
-const OFFICIAL_SOURCES = [
+const INFORMATION_SOURCES = [
   {
-    label: "Department of Home Affairs",
-    href: "https://immi.homeaffairs.gov.au/",
+    label: "Home Affairs — Visa listing",
+    href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
   },
   {
-    label: "OMARA Register",
-    href: "https://portal.mara.gov.au/search-the-register-of-migration-agents/",
+    label: "Visa Finder",
+    href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
   },
   {
-    label: "OMARA Code of Conduct",
-    href: "https://www.mara.gov.au/about-us/code-of-conduct",
+    label: "SkillSelect",
+    href: "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect",
+  },
+  {
+    label: "Study Australia",
+    href: "https://www.studyaustralia.gov.au/",
   },
   {
     label: "GOV.UK Visas & Immigration",
@@ -25,6 +29,38 @@ const OFFICIAL_SOURCES = [
   },
 ];
 
+const AUTHORISED_HELP = [
+  {
+    label: "OMARA Register",
+    href: "https://portal.mara.gov.au/search-the-register-of-migration-agents/",
+  },
+  {
+    label: "OMARA Code of Conduct",
+    href: "https://www.mara.gov.au/tools-for-registered-agents/code-of-conduct",
+  },
+];
+
+function SourceList({ sources, className = "" }) {
+  return (
+    <ul
+      className={`mt-3 flex list-none flex-wrap items-center justify-center gap-x-5 gap-y-3 pl-0 sm:gap-x-7 ${className}`.trim()}
+    >
+      {sources.map((source) => (
+        <li key={source.href} className="min-w-0">
+          <a
+            href={source.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[40px] items-center text-xs font-medium text-[var(--muted)] underline-offset-4 transition-colors hover:text-[var(--ink)] hover:underline sm:text-sm"
+          >
+            {source.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function HomeOfficialSourcesBar() {
   return (
     <section className="home-section home-section--compact" aria-labelledby="home-official-sources-heading">
@@ -35,20 +71,11 @@ export function HomeOfficialSourcesBar() {
         >
           Official government sources
         </p>
-        <ul className="mt-4 flex list-none flex-wrap items-center justify-center gap-x-5 gap-y-3 pl-0 sm:gap-x-8">
-          {OFFICIAL_SOURCES.map((source) => (
-            <li key={source.href} className="min-w-0">
-              <a
-                href={source.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[40px] items-center text-xs font-medium text-[var(--muted)] underline-offset-4 transition-colors hover:text-[var(--ink)] hover:underline sm:text-sm"
-              >
-                {source.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <SourceList sources={INFORMATION_SOURCES} />
+        <p className="mt-5 text-center text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--muted)] sm:text-[10.5px]">
+          Find authorised help
+        </p>
+        <SourceList sources={AUTHORISED_HELP} className="mt-2" />
       </div>
     </section>
   );

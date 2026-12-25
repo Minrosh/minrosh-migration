@@ -64,12 +64,26 @@ export default function StudentOver25Page() {
       <ContentPage
         eyebrow="Student visa information"
         title="Student visa topics for applicants over 25"
-        intro="General orientation to publicly described student visa themes that applicants over 25 often research. Always verify on official Home Affairs pages. MinRosh does not provide immigration assistance."
+        intro="General orientation to publicly described student visa themes that applicants over 25 often research. Always verify on official Home Affairs pages."
         breadcrumbs={[
           { href: "/", label: "Home" },
           { href: path, label: "Student Migration Over 25" },
         ]}
         currentPath={path}
+        officialResources={[
+          {
+            label: "Department of Home Affairs — visa listing",
+            href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
+          },
+          {
+            label: "Department of Home Affairs — Visa Finder (study)",
+            href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study",
+          },
+          {
+            label: "Study Australia",
+            href: "https://www.studyaustralia.gov.au/",
+          },
+        ]}
         sections={sections}
         faq={faq}
         summary="Official pages set out student visa criteria. Age is one biographical detail among many; MinRosh does not draw personal conclusions."

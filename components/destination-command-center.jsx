@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { DEFAULT_COMPLIANCE } from "@/lib/compliance";
+import { destinationSectionCanonicalHref } from "@/lib/ia-redirects";
 
 /**
  * Destination Information Hub — topic navigation to general public information.
@@ -32,7 +32,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
 
   if (!activeTopic) return null;
 
-  const routeHref = `/destinations/${slug}/${activeTopic.section}`;
+  const routeHref = destinationSectionCanonicalHref(slug, activeTopic.section);
 
   return (
     <section
@@ -48,14 +48,10 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
             id="destination-information-hub-heading"
             className="mt-2 text-2xl font-semibold tracking-tight text-brand-plum md:text-3xl"
           >
-            Explore public information for {destinationName}
+            Find {destinationName} information by topic
           </h2>
           <p className="mt-2 max-w-2xl text-sm text-[#4A3F47] md:text-base">
-            Choose a broad topic to read general summaries and official links. This hub does not assess
-            eligibility, recommend a visa, or provide immigration assistance.
-          </p>
-          <p className="mt-3 max-w-2xl text-xs leading-relaxed text-[#5C515A]">
-            {DEFAULT_COMPLIANCE.categoryPageBanner}
+            Choose a topic to read a short plain-English summary and open the official links.
           </p>
         </div>
       </div>
@@ -130,7 +126,6 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
             >
               View information section
             </Link>
-            <p className="mt-3 text-xs text-[#5C515A]">{DEFAULT_COMPLIANCE.categoryPageFooter}</p>
           </div>
         </motion.div>
       </AnimatePresence>

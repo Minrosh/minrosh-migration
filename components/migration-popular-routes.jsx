@@ -8,7 +8,7 @@ const ROUTES = [
   {
     href: "/skilled-migration",
     title: "Skilled migration",
-    description: "Points-tested subclasses, skills assessment sequencing, and nomination strategy.",
+    description: "Points-tested subclasses, skills assessment sequencing, and nomination topics.",
     image: { src: "/images/visual-strip-planning.jpg", alt: "Planning documents and pathway context for skilled migration" },
   },
   {
@@ -26,7 +26,7 @@ const ROUTES = [
   {
     href: "/employer-sponsored-visas",
     title: "Employer-sponsored",
-    description: "Where employer-backed nomination fits alongside your occupation story.",
+    description: "Where employer-backed nomination fits alongside your occupation.",
     image: {
       src: "/images/brochure-passport-compass.png",
       alt: "Passport and compass on a map — employer-sponsored pathway planning",

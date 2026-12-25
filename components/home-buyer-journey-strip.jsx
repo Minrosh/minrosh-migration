@@ -42,8 +42,7 @@ export function HomeBuyerJourneyStrip() {
             How MinRosh works
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
-            A simple sequence for finding public information and official links. This is not an eligibility assessment,
-            visa recommendation, or immigration assistance.
+            A simple sequence for finding public information and official links.
           </p>
 
           <ol className="home-journey-timeline mx-auto mt-10 list-none pl-0 md:mt-12 md:grid md:grid-cols-2 md:gap-0 lg:grid-cols-4">

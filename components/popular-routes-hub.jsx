@@ -107,8 +107,7 @@ export function PopularRoutesHub({ routes }) {
           Looking for official category information?
         </h2>
         <p className="mx-auto mt-3 max-w-xl text-sm font-medium text-brand-plum/70 sm:text-base">
-          Use the Official Information Finder for topic-based links to public sources. It does not assess eligibility
-          or recommend a visa.
+          Use the Official Information Finder for topic-based links to public sources.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link

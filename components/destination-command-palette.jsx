@@ -2,8 +2,6 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { DEFAULT_COMPLIANCE } from "@/lib/compliance";
-
 function normalize(str) {
   return String(str || "")
     .toLowerCase()
@@ -36,9 +34,8 @@ export function DestinationCommandPalette({ destinationName, links = [], prompts
         Find {destinationName} information sections
       </h2>
       <p className="mt-2 text-sm text-[#4A3F47] md:text-base">
-        Type a topic keyword to jump to a general information section. This is not an eligibility assessment or visa recommendation.
+        Type a keyword to jump to a section on this page.
       </p>
-      <p className="mt-2 text-xs text-[#5C515A]">{DEFAULT_COMPLIANCE.shortDisclaimer}</p>
 
       <label className="mt-5 block text-sm font-semibold text-brand-plum" htmlFor={`dest-section-search-${destinationName}`}>
         Search sections
@@ -66,10 +63,13 @@ export function DestinationCommandPalette({ destinationName, links = [], prompts
         </div>
       ) : null}
 
-      <ul className="mt-4 space-y-2">
+      <ul className="mt-4 grid list-none gap-2 pl-0 sm:grid-cols-2">
         {visible.map((link) => (
-          <li key={link.href}>
-            <Link href={link.href} className="font-semibold text-brand-rose underline-offset-2 hover:underline">
+          <li key={`${link.sectionId}-${link.href}`}>
+            <Link
+              href={link.href}
+              className="flex min-h-[44px] items-center rounded-xl border border-brand-plum/10 bg-brand-cream/40 px-4 py-2.5 text-sm font-semibold text-brand-plum transition hover:border-brand-plum/25 hover:text-brand-rose"
+            >
               {link.label}
             </Link>
           </li>

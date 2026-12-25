@@ -64,12 +64,26 @@ export default function HealthcareWorkersPage() {
       <ContentPage
         eyebrow="Healthcare migration"
         title="Migration for healthcare workers in Australia"
-        intro="General orientation to publicly described Australian visa categories that healthcare professionals often research. Always verify criteria on official sources. MinRosh does not provide immigration assistance."
+        intro="General orientation to publicly described Australian visa categories that healthcare professionals often research. Always verify criteria on official sources."
         breadcrumbs={[
           { href: "/", label: "Home" },
           { href: path, label: "Healthcare Migration" },
         ]}
         currentPath={path}
+        officialResources={[
+          {
+            label: "Department of Home Affairs — visa listing",
+            href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
+          },
+          {
+            label: "Department of Home Affairs — Visa Finder (work)",
+            href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/work",
+          },
+          {
+            label: "SkillSelect",
+            href: "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect",
+          },
+        ]}
         sections={sections}
         faq={faq}
         summary="Healthcare readers often research registration, evidence themes, and several published visa categories. MinRosh shares general information only."

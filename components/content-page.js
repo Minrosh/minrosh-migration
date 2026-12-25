@@ -411,9 +411,6 @@ export function ContentPage({
                 Official Information Finder
               </Link>
             </div>
-            <p className="mt-4 text-[11px] leading-relaxed text-[#5C515A]">
-              MinRosh provides general information and education support only — not immigration assistance or legal advice.
-            </p>
           </div>
 
           {dedupedRelated.length ? (
@@ -433,7 +430,7 @@ export function ContentPage({
         </aside>
       </div>
 
-      {complianceFooter ? (
+      {complianceFooter && String(complianceFooter).trim() ? (
         <div className="mx-auto w-full max-w-7xl px-4 pb-4 sm:px-6 lg:px-8">
           <GeneralInformationBanner text={complianceFooter} variant="footer" />
         </div>

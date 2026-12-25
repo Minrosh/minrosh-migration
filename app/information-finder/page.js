@@ -9,21 +9,19 @@ import { StructuredData } from "../../components/structured-data";
 import { buildMetadata, breadcrumbJsonLd } from "../../lib/seo";
 import { TrackedLink } from "../../components/tracked-link";
 import {
-  PremiumCTAGroup,
   PremiumGlassCard,
   PremiumPageHero,
   PremiumPageShell,
   PremiumSectionHeader,
 } from "../../components/premium";
 import { PREMIUM_BADGE_CLASS } from "../../lib/premium-page-classes";
-import { CONVERSION_PREMIUM_PRIMARY_CTA_CLASS } from "@/lib/conversion-premium-cta-class";
 import { getComplianceConfig } from "@/lib/compliance";
 import "../home.css";
 
 export const metadata = buildMetadata({
   title: "Official Information Finder | MinRosh Migration",
   description:
-    "Choose a broad topic to find general Australian migration information and official links. This tool does not assess eligibility or provide immigration assistance.",
+    "Choose a topic to see a short plain-English summary and the official links for Australian migration and study information.",
   path: "/information-finder",
   keywords: [
     "Australian visa official information",
@@ -96,34 +94,41 @@ export default async function AssessmentPage() {
         >
           <div className="mt-5 flex flex-wrap gap-2" role="list">
             <span className={PREMIUM_BADGE_CLASS} role="listitem">
-              Not an eligibility assessment
-            </span>
-            <span className={PREMIUM_BADGE_CLASS} role="listitem">
-              No personalised visa recommendation
-            </span>
-            <span className={PREMIUM_BADGE_CLASS} role="listitem">
               Official links first
             </span>
+            <span className={PREMIUM_BADGE_CLASS} role="listitem">
+              Plain-English summaries
+            </span>
+            <span className={PREMIUM_BADGE_CLASS} role="listitem">
+              Last-checked dates
+            </span>
           </div>
-          <PremiumCTAGroup className="mt-6">
-            <TrackedLink
-              href="/book-information-session"
-              className={CONVERSION_PREMIUM_PRIMARY_CTA_CLASS}
-              eventName="cta_click"
-              eventParams={{ cta_id: "finder_book_session", destination: "/book-information-session" }}
-            >
-              Book a session
-            </TrackedLink>
-            <TrackedLink
-              href="/education-course-enquiry"
-              className="btn btn-ghost"
-              eventName="cta_click"
-              eventParams={{ cta_id: "finder_education", destination: "/education-course-enquiry" }}
-            >
-              Education course enquiry
-            </TrackedLink>
-          </PremiumCTAGroup>
         </PremiumPageHero>
+
+        <div className="mt-6 md:mt-8">
+          <Suspense fallback={<FinderFallback />}>
+            <OfficialInformationFinder />
+          </Suspense>
+        </div>
+
+        <p className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm text-brand-plum/80">
+          <TrackedLink
+            href="/book-information-session"
+            className="font-semibold text-brand-rose underline-offset-2 hover:underline"
+            eventName="cta_click"
+            eventParams={{ cta_id: "finder_book_session", destination: "/book-information-session" }}
+          >
+            Book a session
+          </TrackedLink>
+          <TrackedLink
+            href="/education-course-enquiry"
+            className="font-semibold text-brand-rose underline-offset-2 hover:underline"
+            eventName="cta_click"
+            eventParams={{ cta_id: "finder_education", destination: "/education-course-enquiry" }}
+          >
+            Education course enquiry
+          </TrackedLink>
+        </p>
 
         <section className="mt-12 md:mt-16" aria-labelledby="finder-how-heading">
           <PremiumSectionHeader
@@ -143,16 +148,10 @@ export default async function AssessmentPage() {
           </div>
         </section>
 
-        <div className="mt-12 md:mt-16">
-          <Suspense fallback={<FinderFallback />}>
-            <OfficialInformationFinder />
-          </Suspense>
-        </div>
-
         <p className="mb-4 mt-12 text-base leading-relaxed text-brand-plum/75">
           Prefer browsing by category?{" "}
           <Link href="/australian-visas-official-sources" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
-            Information and Education Support
+            Australian visas hub
           </Link>
           .
         </p>

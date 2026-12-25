@@ -71,6 +71,9 @@ export function OfficialInformationFinder() {
         <div className="mt-8" aria-live="polite">
           <h3 className="text-lg font-bold text-brand-plum">Public information you may wish to read</h3>
           <p className="mt-2 text-sm text-brand-plum/75">{topic.summary}</p>
+          <p className="mt-3 text-xs text-[#5C515A]">
+            Always verify the current official information before acting.
+          </p>
           <ul className="mt-4 space-y-3">
             {topic.sources.map((source) => (
               <li
@@ -86,9 +89,6 @@ export function OfficialInformationFinder() {
                   )}
                 </p>
                 <p className="mt-1 text-xs text-[#5C515A]">Last checked: {source.lastChecked}</p>
-                <p className="mt-1 text-xs text-[#5C515A]">
-                  Always verify the current official information before acting.
-                </p>
                 {source.url.startsWith("http") ? (
                   <a
                     className="mt-2 inline-flex text-sm font-semibold text-brand-rose underline-offset-2 hover:underline"

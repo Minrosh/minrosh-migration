@@ -76,7 +76,7 @@ export function AustralianVisasHubLead() {
           </h2>
           <p className="mt-3 max-w-2xl text-sm font-medium leading-relaxed text-brand-plum/75 sm:text-base">
             Official visa listings stay authoritative. Filter by category family, then open a hub for plain-language
-            summaries of publicly available themes—always verify on Home Affairs.
+            summaries of publicly available themes with links to the official pages.
           </p>
         </div>
         <PremiumCTAGroup className="mt-0 shrink-0 lg:mt-0">

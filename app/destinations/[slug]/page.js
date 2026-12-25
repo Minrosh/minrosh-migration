@@ -13,6 +13,7 @@ import { SiteShell } from "../../../components/site-shell";
 import { StructuredData } from "../../../components/structured-data";
 import { buildMetadata, breadcrumbJsonLd } from "../../../lib/seo";
 import { DESTINATION_SECTION_IDS, destinationHeaderBackdrop, getDestinationSectionLabel } from "../../../lib/destination-nav";
+import { destinationSectionCanonicalHref } from "../../../lib/ia-redirects";
 import { getLifestyleGuide } from "../../../lib/lifestyle-guides";
 import { getFirst14Days, getTransportGuide } from "../../../lib/experience-data";
 import { LifestyleExperienceBlock } from "../../../components/lifestyle/lifestyle-experience-block";
@@ -85,10 +86,14 @@ export default async function DestinationPage({ params }) {
   };
   const confidenceStrip =
     destinationConfidenceStripData[slug] ?? destinationConfidenceStripData.default ?? {};
-  const paletteLinks = DESTINATION_SECTION_IDS.map((sectionId) => ({
+  // Keep on-page topic jumps; drop About/Contact/FAQ which only 308 away from the hub.
+  const paletteSectionIds = DESTINATION_SECTION_IDS.filter(
+    (sectionId) => !["about", "contact", "faq"].includes(sectionId)
+  );
+  const paletteLinks = paletteSectionIds.map((sectionId) => ({
     sectionId,
     label: getDestinationSectionLabel(sectionId),
-    href: `/destinations/${slug}/${sectionId}`,
+    href: destinationSectionCanonicalHref(slug, sectionId),
   }));
   const lifestyleGuide = getLifestyleGuide(slug);
   const first14 = getFirst14Days(slug);

@@ -9,7 +9,7 @@ const TILES = [
   },
   {
     title: "Student Visas",
-    body: "Student-category orientation with links to official requirements themes—not visa application assistance.",
+    body: "Plain-English overview of subclass 500 topics, with links to the official requirements.",
     href: "/student-visa-australia",
     cta: "Student visa hub",
   },

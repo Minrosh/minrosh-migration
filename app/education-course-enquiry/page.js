@@ -1,7 +1,6 @@
 import siteData from "../../data/site.json";
 import { ContentPage } from "../../components/content-page";
 import { ContactLeadForm } from "../../components/contact-lead-form";
-import { AgentRegistrationStrip } from "../../components/agent-registration-strip";
 import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
 import { getComplianceConfig } from "../../lib/compliance";
@@ -17,8 +16,8 @@ const educationOfficialResources = [
     href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study",
   },
   {
-    label: "Studying in Australia (Home Affairs)",
-    href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/study",
+    label: "Study Australia",
+    href: "https://www.studyaustralia.gov.au/",
   },
 ];
 
@@ -61,8 +60,6 @@ export default function EducationConsultationPage() {
         eyebrow="Education Course Enquiry & Admissions Support"
         title="Education course enquiry and admissions administration support"
         intro={compliance.educationSupportScope}
-        complianceBanner={compliance.categoryPageBanner}
-        complianceFooter={compliance.categoryPageFooter}
         breadcrumbs={[
           { href: "/", label: "Home" },
           { href: "/education-course-enquiry", label: "Education Course Enquiry" },
@@ -71,7 +68,7 @@ export default function EducationConsultationPage() {
         sections={[
           {
             title: "What this service covers",
-            body: "We can provide general information about education providers and courses and, where available, administrative support with an education-provider admissions application. This service is separate from immigration assistance.",
+            body: "We can provide general information about education providers and courses and, where available, administrative support with an education-provider admissions application.",
             bullets: [
               "Course and provider information from publicly available sources",
               "Admissions administration support where offered",
@@ -93,24 +90,12 @@ export default function EducationConsultationPage() {
           },
           {
             title: "Official study visa information",
-            body: "Course marketing materials are not the same as visa criteria. Use the Home Affairs visa listing and study pages to read official subclass information. For personalised immigration assistance, contact a registered migration agent or Australian legal practitioner.",
+            body: "Course marketing materials are not the same as visa criteria. Use the Home Affairs visa listing and Study Australia pages to read official information.",
           },
         ]}
         faq={faq}
         belowHero={
           <div className="mt-8 space-y-6">
-            <section
-              className="rounded-[1.5rem] border border-brand-plum/10 bg-white p-5 shadow-sm md:p-6"
-              aria-labelledby="education-covers-heading"
-            >
-              <h2 id="education-covers-heading" className="text-lg font-bold text-brand-plum">
-                What this service covers
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-brand-plum/75">
-                General information about education providers and courses and, where available, administrative support
-                with an education-provider admissions application. This service is separate from immigration assistance.
-              </p>
-            </section>
             <div className="grid items-start gap-6 lg:grid-cols-2">
               <section className="rounded-[1.5rem] border border-brand-plum/10 bg-white p-5 shadow-sm" aria-labelledby="education-official-heading">
                 <h2 id="education-official-heading" className="text-lg font-bold text-brand-plum">
@@ -135,7 +120,6 @@ export default function EducationConsultationPage() {
                 </ul>
               </section>
               <div className="rounded-[1.5rem] border border-brand-plum/10 bg-white/90 p-4 shadow-sm">
-                <AgentRegistrationStrip brand={siteData.brand} compliance={compliance} />
                 <ContactLeadForm
                   className="mt-4"
                   defaultEnquiryType="education_enquiry"

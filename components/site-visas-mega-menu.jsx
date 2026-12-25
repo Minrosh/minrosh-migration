@@ -107,7 +107,7 @@ export function SiteVisasMegaMenu() {
             </Link>
           </div>
           <p className="visas-mega__disclaimer">
-            General public information only — not eligibility advice or immigration assistance.
+            Plain-English summaries with official-source links.
           </p>
         </div>
       </div>

@@ -11,6 +11,8 @@ export function GeneralInformationBanner({ text, className = "", variant = "bann
       ? DEFAULT_COMPLIANCE.categoryPageFooter
       : DEFAULT_COMPLIANCE.categoryPageBanner);
 
+  if (!String(body || "").trim()) return null;
+
   if (variant === "footer") {
     return (
       <p
