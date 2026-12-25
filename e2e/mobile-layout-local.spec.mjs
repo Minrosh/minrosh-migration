@@ -40,6 +40,24 @@ for (const width of WIDTHS) {
         expect(res?.ok(), `HTTP ${res?.status()} for ${path}`).toBeTruthy();
         await waitForPublicMain(page);
 
+        // Wait for sticky-header ResizeObserver to publish measured chrome height when
+        // hydration succeeds (fallback is already 140px on ≤920px viewports).
+        if (width <= 920) {
+          await page
+            .waitForFunction(() => {
+              const header = document.querySelector("header.site-header");
+              if (!header) return true;
+              const hb = Math.ceil(header.getBoundingClientRect().bottom);
+              const raw = getComputedStyle(document.documentElement)
+                .getPropertyValue("--site-header-chrome-height")
+                .trim();
+              const chrome = Number.parseFloat(raw);
+              if (!Number.isFinite(chrome)) return false;
+              return chrome + 2 >= hb;
+            }, null, { timeout: 8_000 })
+            .catch(() => {});
+        }
+
         const overflow = await page.evaluate(() => {
           const root = document.documentElement;
           const body = document.body;

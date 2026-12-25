@@ -55,6 +55,18 @@
   --ease-lux: cubic-bezier(0.76, 0, 0.24, 1);
 }
 
+/*
+ * Mobile/tablet marketing chrome includes the Destinations + contact utilities row
+ * (~140px total). SSR and pre-measure paints must clear that height so breadcrumbs
+ * and short first sections are not covered under the sticky header.
+ */
+@media (max-width: 920px) {
+  :root {
+    --header-height: 140px;
+    --site-header-chrome-height: 140px;
+  }
+}
+
 /* --- PREMIUM DESIGN SYSTEM EXTENSIONS --- */
 :root {
   --ease-lux: cubic-bezier(0.76, 0, 0.24, 1);
