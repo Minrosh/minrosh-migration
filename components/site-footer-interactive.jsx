@@ -27,7 +27,7 @@ export function SiteFooterInteractive({ brand, children }) {
           </span>
           <span className="brand__text">
             <strong>MinRosh Migration</strong>
-            <span>Unlock New Horizons for a better tomorrow</span>
+            <span>Independent migration information and education support.</span>
           </span>
         </Link>
         <p className="site-footer__summary">

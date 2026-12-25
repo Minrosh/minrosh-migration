@@ -52,7 +52,7 @@ export default function ReferralProgramPage() {
         <section className="content-section bento-hover">
           <h2>How attribution works</h2>
           <ul className="feature-list">
-            <li>Each partner gets a unique link format: <code>?ref=partner_name&amp;ref_code=partner001</code></li>
+            <li>Each partner receives a unique tracked referral link issued during onboarding</li>
             <li>Referral source and code are saved against enquiries and CRM leads automatically</li>
             <li>Performance can be reviewed by pathway segment and conversion outcome</li>
           </ul>

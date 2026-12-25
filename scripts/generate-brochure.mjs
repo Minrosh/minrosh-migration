@@ -174,7 +174,7 @@ async function drawVisualPanel(pdfDoc, page, font, fontBold, x, y, width, height
   page.drawRectangle({ x, y, width, height, color: rgb(0.91, 0.87, 0.8) });
   const image =
     (await embedImage(pdfDoc, path.join(root, "public", "images", "brochure-passport-compass.png"))) ||
-    (await embedImage(pdfDoc, path.join(root, "public", "images", "visual-strip-destinations.jpg")));
+    (await embedImage(pdfDoc, path.join(root, "public", "images", "destinations/australia.webp")));
   if (image) {
     const scale = Math.min(width / image.width, height / image.height);
     const imageW = image.width * scale;

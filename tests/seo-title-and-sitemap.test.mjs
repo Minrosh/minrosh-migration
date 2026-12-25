@@ -82,18 +82,20 @@ describe("public sitemap routes", () => {
       "united-kingdom": {},
     });
     expect(routes).toContain("/destinations/australia");
-    expect(routes).toContain("/popular-routes");
+    expect(routes).toContain("/australian-visas-official-sources");
     expect(routes).toContain("/information-finder");
     expect(routes).toContain("/education-course-enquiry");
     expect(routes).toContain("/visa-refusal-help-australia-art-review-guide");
     expect(routes).not.toContain("/destinations/australia/skilled");
+    expect(routes).not.toContain("/popular-routes");
+    expect(routes).not.toContain("/partner-visa-australia-guide");
     expect(routes).not.toContain("/visa-services");
     expect(routes).not.toContain("/global-pathways");
     expect(routes).not.toContain("/meet-the-team");
     expect(routes).not.toContain("/immigration-news");
     expect(routes).not.toContain("/assessment");
     expect(routes).not.toContain("/education-consultation");
-    expect(routes.length).toBe(42);
+    expect(routes.length).toBe(40);
   });
 
   it("does not stamp static routes with the current time", () => {

@@ -134,12 +134,12 @@
 }
 
 .home-hero-premium__cta:not(.home-hero-premium__cta--secondary) {
-  background-image: linear-gradient(135deg, #9b174f 0%, #c4286e 52%, #9b174f 100%);
+  background-image: linear-gradient(135deg, #562c49 0%, #763553 52%, #2e1627 100%);
   background-size: 220% 100%;
 }
 
 .home-hero-premium__cta:not(.home-hero-premium__cta--secondary):hover {
-  background-image: linear-gradient(135deg, #831544 0%, #a91f5d 50%, #831544 100%);
+  background-image: linear-gradient(135deg, #2e1627 0%, #562c49 50%, #763553 100%);
 }
 
 @media (prefers-reduced-motion: no-preference) {

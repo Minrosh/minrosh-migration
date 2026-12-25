@@ -80,7 +80,7 @@
       { "title": "Contact", "href": "/destinations/australia/contact" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/australia.webp",
       "alt": "General information discussion"
     }
   },
@@ -160,7 +160,7 @@
       { "title": "Australia student visa", "href": "/destinations/australia/student" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/australia.webp",
       "alt": "Education planning meeting"
     }
   },
@@ -233,7 +233,7 @@
       { "title": "Global FAQ", "href": "/faq" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/australia.webp",
       "alt": "MinRosh office"
     }
   },
@@ -261,7 +261,7 @@
       { "title": "Australia hub", "href": "/destinations/australia" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/australia.webp",
       "alt": "MinRosh Migration team"
     }
   },
@@ -290,7 +290,7 @@
       { "title": "Australia hub", "href": "/destinations/australia" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/australia.webp",
       "alt": "Contact MinRosh Migration"
     }
   }

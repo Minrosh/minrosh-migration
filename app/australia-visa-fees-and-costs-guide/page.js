@@ -34,7 +34,7 @@ export default function VisaFeesGuidePage() {
       <StructuredData
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Guides", path: "/updates" },
+          { name: "Guides", path: "/australian-visas-official-sources" },
           { name: guideData.title, path: guideData.path },
         ])}
       />

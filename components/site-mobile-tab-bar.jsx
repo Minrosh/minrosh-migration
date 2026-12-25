@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-/** Thumb-zone: four primary destinations (48px+ tap targets via CSS). */
+/** Thumb-zone: five primary destinations (48px+ tap targets via CSS). */
 const TABS = [
   {
     href: "/",
@@ -12,16 +12,32 @@ const TABS = [
     isActive: (p) => p === "/",
   },
   {
-    href: "/information-finder",
-    label: "Info",
-    aria: "Official Information Finder",
-    isActive: (p) => p === "/information-finder" || p.startsWith("/information-finder/"),
+    href: "/australian-visas-official-sources",
+    label: "Visas",
+    aria: "Australian visas",
+    isActive: (p) =>
+      p === "/australian-visas-official-sources" ||
+      p.startsWith("/australian-visas-official-sources/") ||
+      p === "/skilled-migration" ||
+      p === "/partner-visa-australia" ||
+      p === "/employer-sponsored-visas" ||
+      p === "/visitor-visas",
   },
   {
-    href: "/education-course-enquiry",
+    href: "/student-visa-australia",
     label: "Study",
-    aria: "Education course enquiry",
-    isActive: (p) => p === "/education-course-enquiry" || p.startsWith("/education-course-enquiry/"),
+    aria: "Student visa Australia",
+    isActive: (p) =>
+      p === "/student-visa-australia" ||
+      p.startsWith("/student-visa-australia") ||
+      p === "/education-course-enquiry" ||
+      p === "/student-migration-over-25-australia",
+  },
+  {
+    href: "/book-information-session",
+    label: "Book",
+    aria: "Book a session",
+    isActive: (p) => p === "/book-information-session" || p.startsWith("/book-information-session/"),
   },
   {
     href: "/contact",
@@ -32,7 +48,7 @@ const TABS = [
 ];
 
 function IconHome({ active }) {
-  const stroke = active ? "var(--brand-gold, #caa64d)" : "var(--brand-plum, #3d2432)";
+  const stroke = active ? "var(--brand-gold-bright, #D8B97E)" : "var(--brand-plum, #562C49)";
   return (
     <svg className="size-[22px] shrink-0 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" aria-hidden>
       <path
@@ -45,15 +61,14 @@ function IconHome({ active }) {
   );
 }
 
-function IconCheck({ active }) {
-  const stroke = active ? "var(--brand-gold, #caa64d)" : "var(--brand-plum, #3d2432)";
+function IconVisas({ active }) {
+  const stroke = active ? "var(--brand-gold-bright, #D8B97E)" : "var(--brand-plum, #562C49)";
   return (
     <svg className="size-[22px] shrink-0 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" aria-hidden>
       <path
-        d="M9 11l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+        d="M8 4h8a2 2 0 012 2v14l-3-2-3 2-3-2-3 2V6a2 2 0 012-2z"
         stroke={stroke}
         strokeWidth="2"
-        strokeLinecap="round"
         strokeLinejoin="round"
       />
     </svg>
@@ -61,7 +76,7 @@ function IconCheck({ active }) {
 }
 
 function IconBook({ active }) {
-  const stroke = active ? "var(--brand-gold, #caa64d)" : "var(--brand-plum, #3d2432)";
+  const stroke = active ? "var(--brand-gold-bright, #D8B97E)" : "var(--brand-plum, #562C49)";
   return (
     <svg className="size-[22px] shrink-0 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" aria-hidden>
       <path
@@ -75,8 +90,23 @@ function IconBook({ active }) {
   );
 }
 
+function IconCalendar({ active }) {
+  const stroke = active ? "var(--brand-gold-bright, #D8B97E)" : "var(--brand-plum, #562C49)";
+  return (
+    <svg className="size-[22px] shrink-0 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" aria-hidden>
+      <path
+        d="M7 4v2M17 4v2M4 9h16M6 6h12a2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2z"
+        stroke={stroke}
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 function IconMail({ active }) {
-  const stroke = active ? "var(--brand-gold, #caa64d)" : "var(--brand-plum, #3d2432)";
+  const stroke = active ? "var(--brand-gold-bright, #D8B97E)" : "var(--brand-plum, #562C49)";
   return (
     <svg className="size-[22px] shrink-0 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" aria-hidden>
       <path
@@ -90,7 +120,7 @@ function IconMail({ active }) {
   );
 }
 
-const ICONS = [IconHome, IconCheck, IconBook, IconMail];
+const ICONS = [IconHome, IconVisas, IconBook, IconCalendar, IconMail];
 
 /**
  * Fixed bottom tab navigation for marketing shell viewports &lt;= 920px (aligned with header nav breakpoint).

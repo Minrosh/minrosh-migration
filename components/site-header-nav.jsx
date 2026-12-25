@@ -5,24 +5,20 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SiteVisasMegaMenu } from "./site-visas-mega-menu";
 import { SiteDestinationsMegaMenu } from "./site-destinations-mega-menu";
+import { SiteSimpleMegaMenu } from "./site-simple-mega-menu";
 import { TOPBAR_DESTINATION_LINKS } from "@/lib/destination-topbar-links";
+import {
+  ABOUT_MEGA_LINKS,
+  GUIDES_TOOLS_MEGA_LINKS,
+  STUDY_MEGA_LINKS,
+  VISAS_MEGA_COLUMNS,
+} from "@/lib/public-indexable-routes";
 
-/** Collapsed into desktop mega menu when `enableVisaMega` is true. */
-const VISA_HUB_PATHS = new Set(["/skilled-migration", "/partner-visa-australia", "/student-visa-australia"]);
-
-const MOBILE_VISA_LINKS = [
-  { href: "/australian-visas-official-sources", label: "Visa list & official sources" },
-  { href: "/skilled-migration", label: "Skilled migration" },
-  { href: "/partner-visa-australia", label: "Partner visa" },
-  { href: "/student-visa-australia", label: "Student visa" },
-  { href: "/employer-sponsored-visas", label: "Employer-sponsored" },
-  { href: "/visitor-visas", label: "Visitor visas" },
-  { href: "/popular-routes", label: "Browse visa topics" },
-];
+const MOBILE_VISA_LINKS = VISAS_MEGA_COLUMNS.flatMap((col) => col.links);
 
 /**
  * Primary navigation for marketing pages (SiteShell): hamburger + drawer on small
- * viewports, horizontal nav + Visas/Destinations mega menus from 921px up.
+ * viewports, horizontal nav + mega menus from 921px up.
  */
 export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -83,6 +79,14 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
+  function linkClass(isActive) {
+    return `site-nav__link site-nav__link--header touch-manipulation ${
+      isActive
+        ? "is-active bg-brand-rose/10 text-brand-rose"
+        : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
+    }`;
+  }
+
   return (
     <>
       <button
@@ -124,22 +128,15 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
           {navLinks.map((link) => {
             const normalizedHref = link.href;
             const isActive = isActiveNavHref(normalizedHref);
-            const isVisaHub = VISA_HUB_PATHS.has(normalizedHref);
-            const collapseDesktop = enableVisaMega && isVisaHub;
-            const isVisasTrigger = enableVisaMega && normalizedHref === "/popular-routes";
-            const isDestinationsTrigger = enableVisaMega && normalizedHref === "/destinations/australia";
+            const mega = enableVisaMega ? link.mega : null;
 
-            if (isVisasTrigger) {
+            if (mega === "visas") {
               return (
                 <Fragment key={link.href}>
                   <Link
                     href={normalizedHref}
                     scroll
-                    className={`site-nav__link site-nav__link--header site-nav__link--visas-mobile touch-manipulation ${
-                      isActive
-                        ? "is-active bg-brand-rose/10 text-brand-rose"
-                        : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
-                    }`}
+                    className={`${linkClass(isActive)} site-nav__link--visas-mobile`}
                     aria-current={isActive ? "page" : undefined}
                     onClick={(event) => handleNavClick(event, normalizedHref)}
                   >
@@ -152,17 +149,36 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
               );
             }
 
-            if (isDestinationsTrigger) {
+            if (mega === "study") {
               return (
                 <Fragment key={link.href}>
                   <Link
                     href={normalizedHref}
                     scroll
-                    className={`site-nav__link site-nav__link--header site-nav__link--destinations-mobile touch-manipulation ${
-                      isActive
-                        ? "is-active bg-brand-rose/10 text-brand-rose"
-                        : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
-                    }`}
+                    className={`${linkClass(isActive)} site-nav__link--study-mobile`}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(event) => handleNavClick(event, normalizedHref)}
+                  >
+                    Study &amp; Education
+                  </Link>
+                  <div className="site-nav__mega-host site-nav__mega-host--destinations">
+                    <SiteSimpleMegaMenu
+                      label="Study & Education"
+                      ariaLabel="Study and education"
+                      links={STUDY_MEGA_LINKS}
+                    />
+                  </div>
+                </Fragment>
+              );
+            }
+
+            if (mega === "destinations") {
+              return (
+                <Fragment key={link.href}>
+                  <Link
+                    href={normalizedHref}
+                    scroll
+                    className={`${linkClass(isActive)} site-nav__link--destinations-mobile`}
                     aria-current={isActive ? "page" : undefined}
                     onClick={(event) => handleNavClick(event, normalizedHref)}
                   >
@@ -175,18 +191,54 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
               );
             }
 
+            if (mega === "guides") {
+              return (
+                <Fragment key={link.href}>
+                  <Link
+                    href={normalizedHref}
+                    scroll
+                    className={`${linkClass(isActive)} site-nav__link--guides-mobile`}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(event) => handleNavClick(event, normalizedHref)}
+                  >
+                    Guides &amp; Tools
+                  </Link>
+                  <div className="site-nav__mega-host site-nav__mega-host--destinations">
+                    <SiteSimpleMegaMenu
+                      label="Guides & Tools"
+                      ariaLabel="Guides and tools"
+                      links={GUIDES_TOOLS_MEGA_LINKS}
+                    />
+                  </div>
+                </Fragment>
+              );
+            }
+
+            if (mega === "about") {
+              return (
+                <Fragment key={link.href}>
+                  <Link
+                    href={normalizedHref}
+                    scroll
+                    className={`${linkClass(isActive)} site-nav__link--about-mobile`}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(event) => handleNavClick(event, normalizedHref)}
+                  >
+                    About
+                  </Link>
+                  <div className="site-nav__mega-host site-nav__mega-host--destinations">
+                    <SiteSimpleMegaMenu label="About" ariaLabel="About MinRosh" links={ABOUT_MEGA_LINKS} />
+                  </div>
+                </Fragment>
+              );
+            }
+
             return (
               <Fragment key={link.href}>
                 <Link
                   href={normalizedHref}
                   scroll
-                  className={`site-nav__link site-nav__link--header touch-manipulation ${
-                    collapseDesktop ? "site-nav__link--visa-hub-collapsed-desktop " : ""
-                  }${
-                    isActive
-                      ? "is-active bg-brand-rose/10 text-brand-rose"
-                      : "text-brand-plum/80 hover:bg-brand-cream hover:text-brand-plum"
-                  }`}
+                  className={linkClass(isActive)}
                   aria-current={isActive ? "page" : undefined}
                   onClick={(event) => handleNavClick(event, normalizedHref)}
                 >
@@ -198,10 +250,23 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
         </div>
 
         {enableVisaMega ? (
-          <div className="site-nav__mobile-extra" aria-label="Visas and destinations">
-            <p className="site-nav__mobile-extra-label">Visa pathways</p>
+          <div className="site-nav__mobile-extra" aria-label="More navigation">
+            <p className="site-nav__mobile-extra-label">Visas</p>
             <div className="site-nav__mobile-extra-links">
               {MOBILE_VISA_LINKS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="site-nav__mobile-extra-link touch-manipulation"
+                  onClick={(event) => handleNavClick(event, item.href)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+            <p className="site-nav__mobile-extra-label">Study &amp; Education</p>
+            <div className="site-nav__mobile-extra-links">
+              {STUDY_MEGA_LINKS.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
@@ -225,22 +290,31 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
                 </Link>
               ))}
             </div>
-            <p className="site-nav__mobile-extra-label">Quick links</p>
+            <p className="site-nav__mobile-extra-label">Guides &amp; Tools</p>
             <div className="site-nav__mobile-extra-links">
-              <Link
-                href="/updates"
-                className="site-nav__mobile-extra-link touch-manipulation"
-                onClick={(event) => handleNavClick(event, "/updates")}
-              >
-                Updates
-              </Link>
-              <Link
-                href="/book-information-session"
-                className="site-nav__mobile-extra-link touch-manipulation"
-                onClick={(event) => handleNavClick(event, "/book-information-session")}
-              >
-                Book session
-              </Link>
+              {GUIDES_TOOLS_MEGA_LINKS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="site-nav__mobile-extra-link touch-manipulation"
+                  onClick={(event) => handleNavClick(event, item.href)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+            <p className="site-nav__mobile-extra-label">About</p>
+            <div className="site-nav__mobile-extra-links">
+              {ABOUT_MEGA_LINKS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="site-nav__mobile-extra-link touch-manipulation"
+                  onClick={(event) => handleNavClick(event, item.href)}
+                >
+                  {item.label}
+                </Link>
+              ))}
             </div>
           </div>
         ) : null}
@@ -253,7 +327,7 @@ export function SiteHeaderNav({ navLinks, currentPath, enableVisaMega = false })
               className="btn btn-primary site-nav__cta site-nav__cta--primary touch-manipulation"
               onClick={(event) => handleNavClick(event, "/book-information-session")}
             >
-              Book session
+              Book a session
             </Link>
           </div>
         </div>

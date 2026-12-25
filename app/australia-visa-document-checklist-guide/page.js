@@ -34,7 +34,7 @@ export default function DocumentChecklistGuidePage() {
       <StructuredData
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Guides", path: "/updates" },
+          { name: "Guides", path: "/tools" },
           { name: guideData.title, path: guideData.path },
         ])}
       />

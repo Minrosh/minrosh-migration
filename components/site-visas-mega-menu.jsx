@@ -2,58 +2,13 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import conversionSignals from "../data/visas-mega-conversion-signals.json";
-
-const COLUMNS = [
-  {
-    title: "Skilled & points",
-    badge: "S",
-    links: [
-      { href: "/australian-visas-official-sources", label: "Visa list & official sources" },
-      { href: "/skilled-migration", label: "Skilled migration overview" },
-      { href: "/skilled-migration-australia-points-guide", label: "Australia points guide" },
-    ],
-    hint: "189 · 190 · 491 · SkillSelect / EOI",
-  },
-  {
-    title: "Partner & family",
-    badge: "P",
-    links: [
-      { href: "/partner-visa-australia", label: "Partner visa Australia" },
-      { href: "/partner-visa-820-801-guide", label: "820 / 801 onshore guide" },
-      { href: "/partner-visa-309-100-guide", label: "309 / 100 offshore guide" },
-    ],
-    hint: "Evidence themes and category overviews",
-  },
-  {
-    title: "Study, work, visit",
-    badge: "W",
-    links: [
-      { href: "/student-visa-australia", label: "Student visa (subclass 500)" },
-      { href: "/education-course-enquiry", label: "Education course enquiry" },
-      { href: "/employer-sponsored-visas", label: "Employer-sponsored visas" },
-      { href: "/visitor-visas", label: "Visitor visas" },
-    ],
-    hint: "CoE, sponsorship context, travel purpose",
-  },
-  {
-    title: "Guides & complex cases",
-    badge: "G",
-    links: [
-      { href: "/australia-visa-document-checklist-guide", label: "Document checklist" },
-      { href: "/visa-refusal-help-australia-art-review-guide", label: "Refusal & ART review guide" },
-      { href: "/immigration-lawyer-australia-vs-registered-migration-agent-guide", label: "Lawyer vs migration agent" },
-    ],
-    hint: "Authority, review rights, adviser choice",
-  },
-];
+import { VISAS_MEGA_COLUMNS } from "../lib/public-indexable-routes";
 
 /**
- * Desktop mega menu: wide panel for Australian visa pathways (hidden below 921px via CSS).
+ * Desktop mega menu: Australian visa pathways (hidden below 921px via CSS).
  */
 export function SiteVisasMegaMenu() {
   const menuRef = useRef(null);
-  const intentShortcuts = Array.isArray(conversionSignals?.intentShortcuts) ? conversionSignals.intentShortcuts : [];
 
   useEffect(() => {
     function closeOnOutsideClick(event) {
@@ -111,7 +66,7 @@ export function SiteVisasMegaMenu() {
           </p>
         </div>
         <div className="visas-mega__grid">
-          {COLUMNS.map((col) => (
+          {VISAS_MEGA_COLUMNS.map((col) => (
             <div key={col.title} className="visas-mega__column">
               <p className="visas-mega__column-title">
                 <span className="visas-mega__column-badge" aria-hidden="true">
@@ -136,32 +91,19 @@ export function SiteVisasMegaMenu() {
           ))}
         </div>
         <div className="visas-mega__footer">
-          <Link href="/popular-routes" className="visas-mega__home-popular-link">
-            Browse visa topics →
+          <Link href="/australian-visas-official-sources" className="visas-mega__home-popular-link">
+            Australian visas hub →
           </Link>
           <p className="visas-mega__footer-proof">
             Start with official sources, then enquire about education support or seek an authorised professional for
             personalised visa advice.
           </p>
-          {intentShortcuts.length ? (
-            <div className="visas-mega__intent-shortcuts">
-              {intentShortcuts.map((shortcut) => (
-                <Link
-                  key={shortcut.id}
-                  href={shortcut.href}
-                  className="visas-mega__intent-chip"
-                >
-                  {shortcut.label}
-                </Link>
-              ))}
-            </div>
-          ) : null}
           <div className="visas-mega__actions">
             <Link href="/information-finder" className="visas-mega__footer-cta">
               Official Information Finder
             </Link>
             <Link href="/book-information-session" className="visas-mega__footer-cta visas-mega__footer-cta--ghost">
-              Book an information session
+              Book a session
             </Link>
           </div>
           <p className="visas-mega__disclaimer">

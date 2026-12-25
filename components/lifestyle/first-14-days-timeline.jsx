@@ -6,7 +6,7 @@ import { cn } from "../../lib/utils";
 
 const toneStyles = {
   violet: "border-violet-200/80 bg-gradient-to-br from-violet-50/90 to-white shadow-[0_8px_30px_rgba(91,33,182,0.06)]",
-  rose: "border-brand-rose/25 bg-gradient-to-br from-rose-50/90 to-white shadow-[0_8px_30px_rgba(155,74,108,0.08)]",
+  rose: "border-[rgba(86,44,73,0.16)] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_8px_30px_rgba(86,44,73,0.07)]",
   amber: "border-amber-200/80 bg-gradient-to-br from-amber-50/90 to-white shadow-[0_8px_30px_rgba(217,119,6,0.06)]",
   emerald: "border-emerald-200/80 bg-gradient-to-br from-emerald-50/90 to-white shadow-[0_8px_30px_rgba(5,150,105,0.06)]",
   sky: "border-sky-200/80 bg-gradient-to-br from-sky-50/90 to-white shadow-[0_8px_30px_rgba(2,132,199,0.06)]",

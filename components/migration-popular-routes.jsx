@@ -12,7 +12,7 @@ const ROUTES = [
     href: "/student-visa-australia",
     title: "Student visa",
     description: "Subclass 500 planning with Genuine Student evidence and course alignment.",
-    image: { src: "/images/team-office-real.jpg", alt: "Education and visa planning context" },
+    image: { src: "/images/hero-brisbane-river-cbd-hd.jpg", alt: "Education and visa planning context — Brisbane River" },
   },
   {
     href: "/partner-visa-australia",
@@ -24,7 +24,7 @@ const ROUTES = [
     href: "/employer-sponsored-visas",
     title: "Employer-sponsored",
     description: "Where employer-backed nomination fits alongside your occupation story.",
-    image: { src: "/images/visual-strip-destinations.jpg", alt: "Urban skylines — employer-sponsored pathway context" },
+    image: { src: "/images/destinations/australia.webp", alt: "Australian destination context — employer-sponsored pathway" },
   },
   {
     href: "/contact",

@@ -11,7 +11,9 @@ describe("IA consolidation redirects", () => {
   it("maps thin static routes permanently", () => {
     expect(STATIC_IA_REDIRECTS).toEqual(
       expect.arrayContaining([
-        { source: "/visa-services", destination: "/popular-routes" },
+        { source: "/visa-services", destination: "/australian-visas-official-sources" },
+        { source: "/popular-routes", destination: "/australian-visas-official-sources" },
+        { source: "/partner-visa-australia-guide", destination: "/partner-visa-australia" },
         { source: "/global-pathways", destination: "/destinations/australia" },
         { source: "/meet-the-team", destination: "/about" },
         { source: "/immigration-news", destination: "/updates" },
@@ -64,6 +66,14 @@ describe("IA consolidation redirects", () => {
           source: `/immigration-news/${IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS[0]}`,
           destination: `/updates#${IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS[0]}`,
         }),
+        expect.objectContaining({
+          source: "/popular-routes",
+          destination: "/australian-visas-official-sources",
+        }),
+        expect.objectContaining({
+          source: "/partner-visa-australia-guide",
+          destination: "/partner-visa-australia",
+        }),
       ])
     );
     expect(entries).toEqual(
@@ -74,7 +84,7 @@ describe("IA consolidation redirects", () => {
         }),
       ])
     );
-    // 8 static + 8 AU + 3 countries × 8 sections + 7 news = 47
-    expect(entries.length).toBe(8 + 8 + 24 + IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS.length);
+    // 10 static + 8 AU + 3 countries × 8 sections + news anchors
+    expect(entries.length).toBe(10 + 8 + 24 + IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS.length);
   });
 });

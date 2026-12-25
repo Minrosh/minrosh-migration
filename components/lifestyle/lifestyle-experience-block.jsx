@@ -10,7 +10,7 @@ import { StudentJobBoardAu } from "./student-job-board-au";
 
 const accentRing = {
   dawn: "border-amber-300/50 bg-gradient-to-br from-amber-50/95 to-white shadow-[0_6px_28px_rgba(217,119,6,0.08)]",
-  transit: "border-brand-rose/30 bg-gradient-to-br from-rose-50/95 to-white shadow-[0_6px_28px_rgba(155,74,108,0.1)]",
+  transit: "border-[rgba(86,44,73,0.18)] bg-gradient-to-br from-[#FAF8F5] to-[#F2ECE8] shadow-[0_6px_28px_rgba(86,44,73,0.08)]",
   food: "border-[#caa64d]/45 bg-gradient-to-br from-[#fdf6e8] to-white shadow-[0_6px_28px_rgba(202,166,77,0.1)]",
   nature: "border-emerald-300/45 bg-gradient-to-br from-emerald-50/95 to-white shadow-[0_6px_28px_rgba(5,150,105,0.08)]",
   admin: "border-slate-200/90 bg-gradient-to-br from-slate-50/95 to-white shadow-[0_6px_28px_rgba(15,23,42,0.06)]",

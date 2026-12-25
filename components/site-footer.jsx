@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   FOOTER_GUIDES_TOOLS_LINKS,
+  FOOTER_STUDY_EDUCATION_LINKS,
   FOOTER_VISA_OVERVIEW_LINKS,
 } from "../lib/public-indexable-routes";
 import { getComplianceConfig } from "../lib/compliance";
@@ -8,11 +9,9 @@ import { SiteFooterInteractive } from "./site-footer-interactive";
 
 const businessLinks = [
   { href: "/about", label: "About" },
-  { href: "/information-finder", label: "Information Finder" },
-  { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
+  { href: "/book-information-session", label: "Book a session" },
   { href: "/referral-program", label: "Referral program" },
-  { href: "/about", label: "Meet the team" },
 ];
 
 const destinationLinks = [
@@ -20,6 +19,7 @@ const destinationLinks = [
   { href: "/destinations/new-zealand", label: "New Zealand" },
   { href: "/destinations/canada", label: "Canada" },
   { href: "/destinations/united-kingdom", label: "United Kingdom" },
+  { href: "/migration-sri-lanka-to-australia", label: "Sri Lanka → Australia" },
 ];
 
 export function SiteFooter({ siteData }) {
@@ -56,8 +56,17 @@ export function SiteFooter({ siteData }) {
         <SiteFooterInteractive brand={publicBrand}>
           <>
             <div className="site-footer__nav-col">
-              <strong>Visa Overviews</strong>
+              <strong>Visas</strong>
               {FOOTER_VISA_OVERVIEW_LINKS.map((link) => (
+                <Link key={link.href} href={link.href}>
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+
+            <div className="site-footer__nav-col">
+              <strong>Study &amp; Education</strong>
+              {FOOTER_STUDY_EDUCATION_LINKS.map((link) => (
                 <Link key={link.href} href={link.href}>
                   {link.label}
                 </Link>
@@ -83,7 +92,7 @@ export function SiteFooter({ siteData }) {
             </div>
 
             <div className="site-footer__nav-col">
-              <strong>Business</strong>
+              <strong>MinRosh</strong>
               {businessLinks.map((link) => (
                 <Link key={`${link.href}-${link.label}`} href={link.href}>
                   {link.label}

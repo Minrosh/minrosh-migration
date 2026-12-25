@@ -37,7 +37,7 @@
       { "title": "Contact", "href": "/destinations/united-kingdom/contact" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "UK work planning"
     }
   },
@@ -74,7 +74,7 @@
       { "title": "Contact", "href": "/destinations/united-kingdom/contact" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "Family visa"
     }
   },
@@ -152,7 +152,7 @@
       { "title": "Global education course enquiry", "href": "/education-course-enquiry" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "Education"
     }
   },
@@ -184,7 +184,7 @@
       { "title": "UK hub", "href": "/destinations/united-kingdom" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "Updates"
     }
   },
@@ -248,7 +248,7 @@
       { "title": "UK hub", "href": "/destinations/united-kingdom" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "About MinRosh"
     }
   },
@@ -281,7 +281,7 @@
       { "title": "UK hub", "href": "/destinations/united-kingdom" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/united-kingdom.webp",
       "alt": "Contact"
     }
   }

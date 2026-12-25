@@ -46,7 +46,7 @@
       { "title": "Contact", "href": "/destinations/canada/contact" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "Planning session"
     }
   },
@@ -83,7 +83,7 @@
       { "title": "Contact", "href": "/destinations/canada/contact" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "Family migration discussion"
     }
   },
@@ -161,7 +161,7 @@
       { "title": "Global education course enquiry", "href": "/education-course-enquiry" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "Education advice"
     }
   },
@@ -193,7 +193,7 @@
       { "title": "Canada hub", "href": "/destinations/canada" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "News"
     }
   },
@@ -257,7 +257,7 @@
       { "title": "Canada hub", "href": "/destinations/canada" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "About"
     }
   },
@@ -290,7 +290,7 @@
       { "title": "Canada hub", "href": "/destinations/canada" }
     ],
     "heroImage": {
-      "src": "/images/team-office-real.jpg",
+      "src": "/images/destinations/canada.webp",
       "alt": "Contact"
     }
   }
