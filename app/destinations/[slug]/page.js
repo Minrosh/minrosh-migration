@@ -27,6 +27,26 @@ import { DestinationPlanningBlocks } from "../../../components/destinations/dest
 import { DestinationSectionSubnav } from "../../../components/destinations/destination-section-subnav";
 import destinationPlanningBlocks from "../../../data/destination-planning-blocks.json";
 
+/** Distinct local editorial hero per destination hub (no shared office stock). */
+const DESTINATION_HERO_MEDIA = {
+  australia: {
+    src: "/images/destinations/australia.webp",
+    alt: "Brisbane River and Brisbane CBD skyline at dusk",
+  },
+  canada: {
+    src: "/images/destinations/canada.webp",
+    alt: "Vancouver harbour and city skyline, Canada",
+  },
+  "united-kingdom": {
+    src: "/images/destinations/united-kingdom.webp",
+    alt: "London skyline along the River Thames, United Kingdom",
+  },
+  "new-zealand": {
+    src: "/images/destinations/new-zealand.webp",
+    alt: "Auckland harbour and city skyline, New Zealand",
+  },
+};
+
 export function generateStaticParams() {
   return Object.keys(destinations).map((slug) => ({ slug }));
 }
@@ -143,10 +163,12 @@ export default async function DestinationPage({ params }) {
             />
           </>
         }
-        heroImage={{
-          src: "/images/team-office-real.jpg",
-          alt: "Brisbane CBD skyline and River at dusk for migration planning guidance",
-        }}
+        heroImage={
+          DESTINATION_HERO_MEDIA[slug] ?? {
+            src: "/images/destinations/australia.webp",
+            alt: `${page.name} destination information hub`,
+          }
+        }
       />
     </SiteShell>
   );

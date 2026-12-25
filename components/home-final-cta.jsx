@@ -2,15 +2,14 @@ import { TrackedLink } from "./tracked-link";
 
 export function HomeFinalCta() {
   return (
-    <section className="home-section relative overflow-hidden rounded-[2rem] border border-white/20 bg-brand-plum shadow-[var(--shadow-lux)] overflow-x-clip text-white">
-      <div className="pointer-events-none absolute inset-0 opacity-40">
-        <div className="absolute -left-[20%] top-0 h-[320px] w-[320px] rounded-full bg-brand-rose/30 blur-[80px]" />
-        <div className="absolute -right-[10%] bottom-0 h-[280px] w-[280px] rounded-full bg-brand-gold/25 blur-[70px]" />
-      </div>
+    <section className="home-section relative overflow-hidden overflow-x-clip border border-[rgba(201,166,107,0.28)] bg-[var(--brand-footer)] text-white">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[var(--brand-gold-bright)]/50" aria-hidden />
 
-      <div className="relative z-10 mx-auto w-full min-w-0 py-14 text-center sm:py-16 lg:py-20">
-        <p className="text-[10px] font-black uppercase tracking-[0.35em] text-brand-gold sm:text-xs">Next step</p>
-        <h2 className="mt-4 text-2xl font-black leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+      <div className="relative z-10 mx-auto w-full min-w-0 py-12 text-center sm:py-14 lg:py-16">
+        <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold-bright)] sm:text-xs">
+          Next step
+        </p>
+        <h2 className="mt-4 text-2xl font-semibold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
           Not sure where to start?
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-sm font-medium leading-relaxed text-brand-cream/85 sm:text-base">

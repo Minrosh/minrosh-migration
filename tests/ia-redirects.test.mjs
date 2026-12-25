@@ -21,6 +21,7 @@ describe("IA consolidation redirects", () => {
           source: "/visa-refusal-help-australia-and-aat-migration-appeal-guide",
           destination: "/visa-refusal-help-australia-art-review-guide",
         },
+        { source: "/destinations/uk", destination: "/destinations/united-kingdom" },
       ])
     );
   });
@@ -65,7 +66,15 @@ describe("IA consolidation redirects", () => {
         }),
       ])
     );
-    // 7 static + 8 AU + 3 countries × 8 sections + 7 news = 46
-    expect(entries.length).toBe(7 + 8 + 24 + IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS.length);
+    expect(entries).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          source: "/destinations/uk",
+          destination: "/destinations/united-kingdom",
+        }),
+      ])
+    );
+    // 8 static + 8 AU + 3 countries × 8 sections + 7 news = 47
+    expect(entries.length).toBe(8 + 8 + 24 + IMMIGRATION_NEWS_UPDATE_ANCHOR_SLUGS.length);
   });
 });

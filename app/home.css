@@ -52,22 +52,43 @@
   max-width: 100%;
   min-width: 0;
   overflow-x: clip;
-  padding-top: 2rem;
-  padding-bottom: 2rem;
+  padding-top: 1.35rem;
+  padding-bottom: 1.35rem;
   box-sizing: border-box;
+}
+
+.home-section--compact {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.home-band {
+  width: 100%;
+  min-width: 0;
+}
+
+.home-journey-timeline__item:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+
+@media (max-width: 767px) {
+  .home-journey-timeline__item + .home-journey-timeline__item {
+    margin-top: 1.25rem;
+  }
 }
 
 @media (min-width: 768px) {
   .home-section {
-    padding-top: 2.5rem;
-    padding-bottom: 2.5rem;
+    padding-top: 1.75rem;
+    padding-bottom: 1.75rem;
   }
 }
 
 @media (min-width: 1024px) {
   .home-section {
-    padding-top: clamp(2.75rem, 4vw, 4rem);
-    padding-bottom: clamp(2.75rem, 4vw, 4rem);
+    padding-top: clamp(1.75rem, 2.5vw, 2.5rem);
+    padding-bottom: clamp(1.75rem, 2.5vw, 2.5rem);
   }
 }
 
@@ -130,15 +151,15 @@
 .home-hero-premium__cta--secondary {
   background-image: none !important;
   background-color: rgba(255, 255, 255, 0.92) !important;
-  color: #881337 !important;
-  border-color: rgba(136, 19, 55, 0.28) !important;
+  color: #4c1028 !important;
+  border-color: rgba(76, 16, 40, 0.28) !important;
 }
 
 .home-hero-premium__cta--secondary:hover {
   background-image: none !important;
   background-color: #ffffff !important;
-  border-color: rgba(136, 19, 55, 0.42) !important;
-  color: #6f0f2d !important;
+  border-color: rgba(76, 16, 40, 0.42) !important;
+  color: #3a0b1e !important;
 }
 
 @media (max-width: 920px) {
@@ -718,9 +739,9 @@
 
 .portal-shell--premium-header .site-nav__cta--primary,
 .portal-shell--premium-home .site-nav__cta--primary {
-  background: #881337 !important;
+  background: #4c1028 !important;
   background-image: none !important;
-  border-color: #881337 !important;
+  border-color: #4c1028 !important;
   color: #fff !important;
   border-radius: 999px !important;
   font-weight: 700 !important;
@@ -728,18 +749,18 @@
 
 .portal-shell--premium-header .site-nav__cta--primary:hover,
 .portal-shell--premium-home .site-nav__cta--primary:hover {
-  background: #6f0f2d !important;
-  border-color: #6f0f2d !important;
+  background: #3a0b1e !important;
+  border-color: #3a0b1e !important;
   filter: none !important;
 }
 
 .portal-shell--premium-header .site-nav__link--header.is-active,
 .portal-shell--premium-home .site-nav__link--header.is-active {
   background: transparent !important;
-  color: #881337 !important;
+  color: #4c1028 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  border-bottom: 2px solid #881337 !important;
+  border-bottom: 2px solid #a8854c !important;
 }
 
 .portal-shell--premium-home .home-hero-premium__heading {
@@ -802,12 +823,12 @@
 
 .portal-shell--premium-home .home-hero-premium__cta:not(.home-hero-premium__cta--secondary) {
   background-image: none !important;
-  background-color: #881337 !important;
+  background-color: #4c1028 !important;
 }
 
 .portal-shell--premium-home .home-hero-premium__cta:not(.home-hero-premium__cta--secondary):hover {
   background-image: none !important;
-  background-color: #6f0f2d !important;
+  background-color: #3a0b1e !important;
   background-position: inherit !important;
 }
 

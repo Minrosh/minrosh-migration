@@ -28,14 +28,14 @@ const inter = Inter({
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["700", "800"],
+  weight: ["500", "600", "700", "800"],
   variable: "--font-display",
   preload: false,
   display: "swap",
 });
 
 export const viewport = {
-  themeColor: "#fbf8f4",
+  themeColor: "#faf7f2",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -68,7 +68,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/images/hero-brisbane-river-cbd.jpg",
+        url: "/images/hero-brisbane-river-cbd-hd.jpg",
         width: 1800,
         height: 1200,
         alt: "Brisbane River and Brisbane CBD skyline — MinRosh Migration general information and education support",
@@ -80,7 +80,7 @@ export const metadata = {
     title: "MinRosh Migration | General Migration Information & Education Support",
     description:
       "Independent migration information and education support using publicly available sources. Not immigration assistance or legal advice.",
-    images: ["/images/hero-brisbane-river-cbd.jpg"],
+    images: ["/images/hero-brisbane-river-cbd-hd.jpg"],
   },
   robots: rootRobotsMetadata(),
   alternates: {

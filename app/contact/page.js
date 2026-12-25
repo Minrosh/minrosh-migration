@@ -13,7 +13,6 @@ import readinessSignals from "../../data/contact-readiness-signals.json";
 import {
   PremiumContentGrid,
   PremiumCTAGroup,
-  PremiumGlassCard,
   PremiumPageHero,
   PremiumPageShell,
   PremiumSectionHeader,
@@ -31,10 +30,19 @@ export const metadata = buildMetadata({
   keywords: pageData.keywords,
 });
 
+function LockIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="5" y="11" width="14" height="10" rx="2" stroke="currentColor" strokeWidth="1.75" />
+      <path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export default function ContactPage() {
   const siteData = getHomeSiteData(siteDataStatic);
   const compliance = getComplianceConfig(siteData);
-  const supportEmailLabel = String(siteData?.brand?.email || "").trim();
+  const supportEmailLabel = String(siteData?.brand?.email || "info@minroshmigration.com.au").trim();
   const waPrimary = buildWhatsAppUrl(siteData.brand.whatsapp, WHATSAPP_LEAD_MESSAGE);
   const trustSignals = Array.isArray(readinessSignals?.trustSignals) ? readinessSignals.trustSignals : [];
 
@@ -50,22 +58,40 @@ export default function ContactPage() {
         <PremiumPageHero
           eyebrow="Contact MinRosh"
           title="General information or education-course enquiry"
-          lead="Contact us with a general information question or an education-course enquiry. Please do not send passports, identity documents, visa application documents, health information, police checks, financial evidence, or other sensitive migration documents."
+          lead="Contact us with a general information question or an education-course enquiry. Brisbane AEST response window."
         >
           {trustSignals.length ? (
-            <div className="mt-5 grid gap-3 sm:grid-cols-3">
-              {trustSignals.slice(0, 3).map((item) => (
-                <div key={item.id} className="rounded-2xl border border-brand-plum/10 bg-white/80 px-3 py-3 shadow-sm">
-                  <p className="text-sm font-bold text-brand-plum">{item.value}</p>
-                  <p className="text-xs text-brand-plum/70">{item.label}</p>
-                </div>
+            <ul className="mt-6 grid list-none gap-0 border border-[var(--line)] bg-white pl-0 sm:grid-cols-3">
+              {trustSignals.slice(0, 3).map((item, idx) => (
+                <li
+                  key={item.id}
+                  className={`min-w-0 px-4 py-4 ${idx > 0 ? "border-t border-[var(--line)] sm:border-t-0 sm:border-l" : ""}`}
+                >
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">
+                    {item.value}
+                  </p>
+                  <p className="mt-2 text-sm font-medium leading-relaxed text-[var(--muted)]">{item.label}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           ) : null}
+
+          <aside
+            className="mt-5 flex gap-3 border border-[var(--line)] bg-[var(--surface-stone)] px-4 py-3 text-sm font-medium leading-relaxed text-[var(--ink)]"
+            role="note"
+          >
+            <span className="mt-0.5 shrink-0 text-[var(--brand-gold)]">
+              <LockIcon />
+            </span>
+            <p>
+              Please do not send passports or sensitive ID documents. Share only non-sensitive enquiry detail — we
+              never ask for visa application packs through this form.
+            </p>
+          </aside>
         </PremiumPageHero>
 
         <PremiumContentGrid className="mt-8 md:mt-10">
-          <PremiumGlassCard className="p-5 md:p-7">
+          <div className="border border-[var(--line)] bg-white p-5 md:p-7">
             <PremiumSectionHeader
               eyebrow="Connect now"
               title="WhatsApp, email, phone, and social"
@@ -88,34 +114,39 @@ export default function ContactPage() {
               </TrackedLink>
             </PremiumCTAGroup>
 
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
-                <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Email</p>
-                <p className="mt-1 text-sm font-medium text-brand-plum/75">{supportEmailLabel || "Use the form"}</p>
+            <div className="mt-6 grid gap-0 border border-[var(--line)] sm:grid-cols-2">
+              <div className="border-b border-[var(--line)] p-4 sm:border-b-0 sm:border-r">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Email</p>
+                <a
+                  href={`mailto:${supportEmailLabel}`}
+                  className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
+                >
+                  {supportEmailLabel}
+                </a>
               </div>
               {siteData.brand.phone ? (
-                <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4">
-                  <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Phone</p>
+                <div className="p-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Phone</p>
                   <a
                     href={telHref(siteData.brand.phone)}
-                    className="mt-1 block text-sm font-medium text-brand-plum/75 transition-colors hover:text-brand-rose"
+                    className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
                   >
                     {siteData.brand.phone}
                   </a>
                 </div>
               ) : null}
-              <div className="rounded-2xl border border-brand-plum/10 bg-white/80 p-4 sm:col-span-2">
-                <p className="text-xs font-black uppercase tracking-wider text-brand-plum">Social</p>
+              <div className="border-t border-[var(--line)] p-4 sm:col-span-2">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-gold)]">Social</p>
                 <div className="mt-2">
                   <SiteSocialIcons brand={siteData.brand} variant="contact" includeWhatsApp={false} />
                 </div>
               </div>
             </div>
-          </PremiumGlassCard>
+          </div>
 
-          <PremiumGlassCard
+          <div
             id="contact-enquiry-form"
-            className="contact-form-column premium-contact-shell p-4 md:p-6 lg:sticky lg:top-[calc(var(--site-header-chrome-height,88px)+16px)]"
+            className="contact-form-column premium-contact-shell border border-[var(--line)] bg-white p-4 md:p-6 lg:sticky lg:top-[calc(var(--site-header-chrome-height,88px)+16px)]"
           >
             <PremiumSectionHeader
               eyebrow="Enquiry form"
@@ -126,7 +157,7 @@ export default function ContactPage() {
               className="premium-contact-form mt-4"
               acknowledgementText={compliance.formAcknowledgementText}
             />
-          </PremiumGlassCard>
+          </div>
         </PremiumContentGrid>
       </PremiumPageShell>
     </SiteShell>

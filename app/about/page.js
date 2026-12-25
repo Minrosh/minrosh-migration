@@ -16,6 +16,7 @@ import {
 import { TrackedLink } from "../../components/tracked-link";
 import { PREMIUM_BADGE_CLASS } from "../../lib/premium-page-classes";
 import { CONVERSION_PREMIUM_PRIMARY_CTA_CLASS } from "@/lib/conversion-premium-cta-class";
+import { ScopeTransparencyPanel } from "../../components/scope-transparency-panel";
 import "../home.css";
 
 export const metadata = buildMetadata({
@@ -195,6 +196,14 @@ export default function AboutPage() {
             <AboutTeamMagnetic members={team} />
           </div>
         </section>
+
+        <div className="mt-10 md:mt-12">
+          <ScopeTransparencyPanel headingId="about-scope-transparency-heading" />
+        </div>
+
+        <p className="mt-8 text-center text-sm font-medium text-brand-plum/70">
+          Brisbane AEST · 0478 100 542 · info@minroshmigration.com.au
+        </p>
       </PremiumPageShell>
     </SiteShell>
   );

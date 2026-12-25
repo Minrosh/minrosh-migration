@@ -8,8 +8,8 @@ const HERO_BRISBANE_IMAGE = {
   alt: "Brisbane CBD skyline and Brisbane River view from high-rise",
 };
 
-const plumDark = "#1F1020";
-const plumMid = "#8B1D41";
+const plumDark = "#1a1517";
+const plumMid = "#4c1028";
 const charcoal = "#1F1020";
 const iconSoft = "#F5EAF0";
 
@@ -160,7 +160,7 @@ export function HomeHeroPremium({ whatsappHref }) {
             <div className="home-hero-premium__upper flex min-h-0 flex-col pb-3 lg:pb-0">
               <div className="home-hero-premium__glass-wrap hero__content home-hero-premium__content-card min-w-0">
                 <div className="hero__glass home-hero-premium__glass-inner relative px-0 py-6 sm:py-8 lg:px-0 lg:py-9">
-                  <p className="home-hero-premium__badge relative z-10 mb-4 inline-flex max-w-full flex-nowrap items-center gap-2 rounded-full border border-white/45 bg-white/60 px-3 py-2 text-left text-[0.6875rem] font-semibold leading-none shadow-sm sm:mb-7 sm:max-w-[36rem] sm:gap-2.5 sm:px-4 sm:py-3 sm:text-[0.9375rem] backdrop-blur-[20px]">
+                  <p className="home-hero-premium__badge relative z-10 mb-4 inline-flex max-w-[calc(100%-0.5rem)] flex-nowrap items-center gap-2 rounded-full border border-white/45 bg-white/60 px-4 py-2 text-left text-[10.5px] font-semibold leading-none shadow-sm sm:mb-7 sm:max-w-[36rem] sm:gap-2.5 sm:px-4 sm:py-3 sm:text-xs backdrop-blur-[20px]">
                     <span
                       className="flex shrink-0 items-center justify-center rounded-full p-1 sm:p-1.5"
                       style={{ backgroundColor: iconSoft }}
@@ -168,7 +168,7 @@ export function HomeHeroPremium({ whatsappHref }) {
                     >
                       <IconLocationPin className="h-3.5 w-3.5 sm:h-[18px] sm:w-[18px]" stroke={plumMid} />
                     </span>
-                    <span className="min-w-0 shrink whitespace-nowrap tracking-wide" style={{ color: charcoal }}>
+                    <span className="min-w-0 shrink tracking-[0.08em] sm:tracking-[0.12em]" style={{ color: charcoal }}>
                       <strong className="font-bold" style={{ color: plumMid }}>
                         PUBLIC INFORMATION
                       </strong>
@@ -211,7 +211,7 @@ export function HomeHeroPremium({ whatsappHref }) {
                           destination: "/information-finder",
                         }}
                         aria-label="Explore general information"
-                        className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-[0_14px_36px_rgba(136,19,55,0.28)] outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_18px_44px_rgba(136,19,55,0.35)] focus-visible:ring-2 focus-visible:ring-[#881337]/45 lg:w-auto lg:min-w-[260px]"
+                        className="home-hero-premium__cta inline-flex min-h-[52px] w-full items-center justify-center rounded-full border-2 border-white px-7 py-3.5 text-center text-base font-bold text-white shadow-none outline-none ring-offset-2 ring-offset-white transition-all duration-300 ease-out hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[#4c1028]/45 lg:w-auto lg:min-w-[260px]"
                         style={{ backgroundColor: plumMid }}
                       >
                         Explore General Information →
@@ -244,7 +244,7 @@ export function HomeHeroPremium({ whatsappHref }) {
                       eventName="whatsapp_clicked"
                       eventParams={{ cta_id: "hero_whatsapp", cta_location: "home_hero", destination: "whatsapp" }}
                       aria-label="Ask a general information question on WhatsApp"
-                      className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-[#881337] underline decoration-[#881337]/35 underline-offset-4 outline-none ring-offset-2 focus-visible:ring-2 focus-visible:ring-[#881337]/40"
+                      className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-[#4c1028] underline decoration-[#4c1028]/35 underline-offset-4 outline-none ring-offset-2 focus-visible:ring-2 focus-visible:ring-[#4c1028]/40"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

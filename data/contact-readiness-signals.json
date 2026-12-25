@@ -2,17 +2,17 @@
   "trustSignals": [
     {
       "id": "response",
-      "value": "Fast Response",
-      "label": "Typically within 1 business day"
+      "value": "Within 1 business day",
+      "label": "Typical reply window for general information and education enquiries"
     },
     {
       "id": "clarity",
-      "value": "Clear information",
-      "label": "Enquirers usually leave with clearer official-source next reads"
+      "value": "Official-source guidance",
+      "label": "We point you to public government pages — not informal forum summaries"
     },
     {
       "id": "readiness",
-      "value": "Defined scope",
+      "value": "Clearly defined scope",
       "label": "General information and education-course support only — not immigration assistance"
     }
   ],

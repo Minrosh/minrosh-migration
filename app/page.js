@@ -33,7 +33,7 @@ export default function HomePage() {
           <div className="w-full max-w-[var(--content-max)] mx-auto px-[var(--content-pad)]">
             <HomeQuizEntrySection />
 
-            <HomeBelowFold countries={siteData.countries} newsItems={newsData.slice(0, 8)} />
+            <HomeBelowFold countries={siteData.countries} newsItems={newsData} />
           </div>
         </div>
     </SiteShell>

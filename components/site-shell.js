@@ -62,11 +62,11 @@ export function SiteShell({
               <Image
                 src="/images/minrosh-logo.v2.webp"
                 alt="MinRosh Migration logo"
-                width={60}
-                height={60}
-                priority={!isPremiumHome}
-                {...(isPremiumHome ? {} : { fetchPriority: "high" })}
-                sizes="(max-width: 720px) 44px, 52px"
+                width={52}
+                height={52}
+                priority
+                fetchPriority="high"
+                sizes="52px"
               />
             </span>
             <span className="brand__text">
