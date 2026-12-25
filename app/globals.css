@@ -6992,6 +6992,43 @@ body.immersive-theme {
   -webkit-backdrop-filter: none;
 }
 
+/*
+ * Mobile/tablet scrolled marketing chrome: near-solid Pearl Ivory so body text never
+ * bleeds through the brand pill or Destinations/contact utilities row.
+ * Lives in globals.css (not home.css) so partner/student/destination hubs get it too.
+ */
+@media (max-width: 920px) {
+  .portal-shell--premium-header .site-header.site-header--marketing.is-scrolled .site-header__chrome,
+  .portal-shell--premium-home .site-header.site-header--marketing.is-scrolled .site-header__chrome {
+    background: rgba(250, 248, 245, 0.98) !important;
+    border-bottom: 1px solid #e4dcd7 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .portal-shell--premium-header .site-header.is-scrolled .site-header__inner,
+  .portal-shell--premium-home .site-header.is-scrolled .site-header__inner,
+  .portal-shell--premium-header .site-header.site-header--marketing.is-scrolled .site-header__inner,
+  .portal-shell--premium-home .site-header.site-header--marketing.is-scrolled .site-header__inner {
+    background: rgba(250, 248, 245, 0.98) !important;
+    background-image: none !important;
+    border: 1px solid #e4dcd7 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow:
+      0 10px 28px rgba(74, 24, 48, 0.08),
+      0 2px 10px rgba(74, 24, 48, 0.04) !important;
+  }
+
+  .portal-shell--premium-header .site-header.is-scrolled .site-header__utilities,
+  .portal-shell--premium-home .site-header.is-scrolled .site-header__utilities,
+  .portal-shell--premium-header .site-header.site-header--marketing.is-scrolled .site-header__utilities,
+  .portal-shell--premium-home .site-header.site-header--marketing.is-scrolled .site-header__utilities {
+    background: #faf8f5 !important;
+    border-top: 1px solid #e4dcd7 !important;
+  }
+}
+
 .site-nav__link,
 .btn,
 .service-block,
