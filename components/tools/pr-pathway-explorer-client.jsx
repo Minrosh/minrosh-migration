@@ -65,6 +65,37 @@ const TOPICS = {
         label: "Home Affairs — Family visas overview",
         href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-offshore",
       },
+      {
+        label: "MinRosh — Permanent residency guide",
+        href: "/permanent-residency-australia",
+      },
+      {
+        label: "MinRosh — Partner visa Australia hub",
+        href: "/partner-visa-australia",
+      },
+    ],
+  },
+  "permanent-travel": {
+    title: "Permanent residency and travel facility (general)",
+    summary:
+      "A permanent visa lets a person stay in Australia indefinitely, but its travel facility can expire. Home Affairs publishes Resident Return visa information for permanent residents who need to re-enter as permanent residents.",
+    officialLinks: [
+      {
+        label: "Home Affairs — Permanent resident",
+        href: "https://immi.homeaffairs.gov.au/visas/permanent-resident",
+      },
+      {
+        label: "Home Affairs — Resident Return visa 155/157",
+        href: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157",
+      },
+      {
+        label: "MinRosh — Permanent residency guide",
+        href: "/permanent-residency-australia",
+      },
+      {
+        label: "MinRosh — Resident Return visa 155/157",
+        href: "/resident-return-visa-155-157",
+      },
     ],
   },
 };

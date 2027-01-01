@@ -56,6 +56,9 @@ export default function PartnerVisaOffshoreGuidePage() {
         related={[
           guideData.relatedService,
           { href: "/partner-visa-820-801-guide", title: "820/801 onshore partner guide" },
+          { href: "/prospective-marriage-visa-300", title: "Prospective Marriage visa 300" },
+          { href: "/migration-questions/partner-visas", title: "Partner visa questions answered" },
+          { href: "/bridging-visas-australia", title: "Bridging visas Australia" },
           { href: "/book-information-session", title: "Book a session" },
         ]}
       />

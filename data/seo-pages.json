@@ -160,9 +160,9 @@
     },
     "partnerVisa": {
       "path": "/partner-visa-australia",
-      "title": "Partner Visa Australia",
-      "metaTitle": "Partner Visa Australia 820/801 & 309/100",
-      "metaDescription": "General partner visa information on evidence planning themes for onshore 820/801 and offshore 309/100 pathways, with links to official Home Affairs.",
+      "title": "Partner Visa Australia: 820/801, 309/100 & 300",
+      "metaTitle": "Partner Visa Australia: 820/801, 309/100 & 300 | MinRosh",
+      "metaDescription": "Partner visas in Australia explained: onshore 820/801, offshore 309/100 and Prospective Marriage 300, with costs, processing order and official links.",
       "keywords": [
         "partner visa Australia",
         "820 801 partner visa",
@@ -177,8 +177,8 @@
         "801 visa Australia",
         "100 visa Australia"
       ],
-      "headline": "Partner Visa Australia: general information on evidence themes",
-      "intro": "A plain-English guide to partner visa evidence themes (financial, household, social and commitment) and to how the onshore 820/801 and offshore 309/100 subclasses are described on the Department of Home Affairs visa listing.",
+      "headline": "Partner visas in Australia: 820/801, 309/100 and 300 explained",
+      "intro": "This hub summarises how Home Affairs describes Partner visas for spouses and de facto partners, and the Prospective Marriage visa (300). Costs below are as published on the official pages, checked 1 January 2027. Always verify on the linked Home Affairs pages.",
       "officialResources": [
         {
           "label": "Department of Home Affairs — visa listing",
@@ -194,6 +194,26 @@
         }
       ],
       "sections": [
+        {
+          "title": "Partner visa options at a glance",
+          "body": "Visa | Who applies | Stay | Cost (as published, checked 1 January 2027)\n820 Partner (Temporary) | In Australia when applying | Temporarily, until the 801 is finalised or withdrawn | From AUD 11,710.00 for most applicants; from AUD 1,955.00 for 300 holders; additional onshore application charge may apply\n801 Partner (Permanent) | Holds 820 or 445 | Permanently | Paid when the 820/801 applications were made\n309 Partner (Provisional) | Outside Australia when applying | Temporarily, until the 100 is finalised or withdrawn | From AUD 11,710.00\n100 Partner (Migrant) | Holds 309 or 445 | Permanently | Paid when the 309/100 applications were made\n300 Prospective Marriage | Outside Australia when applying | 9 to 15 months from grant | From AUD 11,710.00\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/permanent-801 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-offshore/provisional-309 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-offshore/migrant-100 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/prospective-marriage-300"
+        },
+        {
+          "title": "Married and de facto partners",
+          "body": "In most circumstances the applicant must be the spouse (married) or de facto partner of an Australian citizen, Australian permanent resident or eligible New Zealand citizen.\n\nUsually de facto partners must have been in the relationship for at least 12 months immediately before applying; this does not apply in some listed cases, including a relationship registered with an Australian state or territory authority.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+        },
+        {
+          "title": "Processing order and timing",
+          "body": "Partner applications are processed under Ministerial Direction 124, generally in order received, with highest priority to onshore 820/801 applications.\n\nAs published on the Home Affairs processing times page, checked 1 January 2027, the median processing time for Partner (Provisional/Temporary), combining subclasses 300, 309 and 820, is 22 months. The processing time guide tool is a guide only.\n\nIf a person holds a temporary Partner visa (309 or 820), they are usually eligible for assessment of the permanent visa two years after applying for the temporary and permanent visas.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/permanent-801"
+        },
+        {
+          "title": "If the relationship ends, or there is family violence",
+          "body": "Home Affairs asks applicants to tell it if the relationship with the sponsor has ended or changed, for example through ImmiAccount. Information provided is confidential.\n\nPeople experiencing domestic and family violence may still be eligible for temporary and permanent Partner visas under the family violence provisions. Domestic and family violence is a crime in Australia. In an emergency call 000. 1800RESPECT is 1800 737 732.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions ; https://immi.homeaffairs.gov.au/visas/domestic-family-violence-and-your-visa/family-violence-provisions ; https://immi.homeaffairs.gov.au/visas/domestic-family-violence-and-your-visa"
+        },
+        {
+          "title": "Prospective marriage (300)",
+          "body": "The Prospective Marriage visa (subclass 300) lets a person come to Australia to marry their prospective spouse and then apply for a Partner visa. The stay is 9 to 15 months from grant, and the applicant must be outside Australia when applying.\n\nAfter marrying, many people apply for the onshore Partner visa (820/801) before the 300 ends. Official pages list a lower Partner visa charge for eligible 300 holders.\n\nRead the dedicated guide at /prospective-marriage-visa-300. Official source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/prospective-marriage-300"
+        },
         {
           "title": "What is a Partner Visa?",
           "body": "A partner visa allows the spouse or de facto partner of an Australian citizen, permanent resident, or eligible New Zealand citizen to apply to live in Australia. The exact pathway can vary depending on your current location and circumstances, but the core issue is usually the same: proving that the relationship is genuine, continuing, and supported by coherent evidence.",
@@ -269,9 +289,57 @@
         {
           "question": "Should we write long statements or focus on documents?",
           "answer": "Both matter. Statements should explain gaps and context, while documents should corroborate timelines, finances, and social recognition. Inconsistent dates between statements and records are a common weakness."
+        },
+        {
+          "question": "How much does a partner visa cost?",
+          "answer": "As published on the official pages, checked 1 January 2027: from AUD 11,710.00 for most 820 and 309 applicants. Prospective Marriage visa (300) holders pay from AUD 1,955.00 for the 820. The permanent 801 and 100 are paid for when the temporary and permanent applications are made. An additional onshore application charge may apply to the 820. Confirm current amounts on the Visa Pricing Estimator."
+        },
+        {
+          "question": "When is the permanent partner visa assessed?",
+          "answer": "If a person holds a temporary Partner visa (309 or 820), two years must usually have passed since they applied for that visa to be eligible for assessment of the permanent visa (100 or 801). The 801 may be granted in less than 2 years if the couple were in a long-term partner relationship when they applied. Check the official permanent Partner visa pages for current wording."
+        },
+        {
+          "question": "What happens if my relationship with my sponsor ends?",
+          "answer": "Home Affairs asks applicants to tell it if the relationship with the sponsor has ended or changed, for example through ImmiAccount. The official 820 page notes that a person may still be eligible for the 820 and 801 if the relationship ends or the partner dies, and that information provided is confidential. Family violence provisions may also apply in listed circumstances."
+        },
+        {
+          "question": "What is the prospective marriage visa?",
+          "answer": "The Prospective Marriage visa (subclass 300) lets a person come to Australia to marry their prospective spouse and then apply for a Partner visa. The stay is 9 to 15 months from grant. The applicant must be outside Australia when applying. See the Prospective Marriage visa guide for more detail."
         }
       ],
       "relatedGuides": [
+        {
+          "href": "/updates/onshore-application-charge-november-2026",
+          "title": "Onshore application charge (Nov 2026)"
+        },
+        {
+          "href": "/updates/family-visa-processing-directions-december-2026",
+          "title": "Family visa processing directions (Dec 2026)"
+        },
+        {
+          "href": "/bridging-visas-australia",
+          "title": "Bridging visas Australia"
+        },
+        {
+          "href": "/migration-questions/family-visas",
+          "title": "Child and other family questions"
+        },
+        {
+          "href": "/migration-questions/partner-visas",
+          "title": "Partner visa questions answered"
+        },
+        {
+          "href": "/parent-visa-australia",
+          "title": "Parent visas Australia"
+        },
+        {
+          "href": "/other-family-visas-australia",
+          "title": "Child and other family visas"
+        },
+        {
+          "href": "/prospective-marriage-visa-300",
+          "title": "Prospective Marriage visa 300"
+        },
         {
           "title": "Australian visas: official sources hub",
           "href": "/australian-visas-official-sources"
@@ -541,9 +609,9 @@
     },
     "employerSponsored": {
       "path": "/employer-sponsored-visas",
-      "title": "Employer-Sponsored Visas Australia",
-      "metaTitle": "Employer-Sponsored Visas Australia",
-      "metaDescription": "Explore publicly available employer-sponsored visa topics in Australia: worker-side eligibility themes, sponsorship context.",
+      "title": "Employer Sponsored Visas Australia: 482, 186 & 494",
+      "metaTitle": "Employer Sponsored Visas Australia: 482, 186, 494 | MinRosh",
+      "metaDescription": "Employer-sponsored visas explained: Skills in Demand 482 streams, Employer Nomination Scheme 186 and regional 494, with costs and official links.",
       "keywords": [
         "employer sponsored visa Australia",
         "Skills in Demand visa Australia",
@@ -554,7 +622,7 @@
         "482 visa Australia"
       ],
       "eyebrow": "Employer-Sponsored Visas",
-      "headline": "Employer-sponsored visas: general information for worker-side research",
+      "headline": "Employer-sponsored visas in Australia: 482, 186 and 494",
       "intro": "If you are researching employer sponsorship, timing and role-fit themes matter as much as published eligibility criteria. MinRosh provides general information from publicly available sources on what applicants often prepare first and how sponsorship topics compare with other pathways. We do not assess whether sponsorship is realistic for you, recommend a visa, or prepare or lodge applications.",
       "alertBanner": {
         "title": "TSMIT and Skills in Demand (SID)",
@@ -577,6 +645,22 @@
         }
       ],
       "sections": [
+        {
+          "title": "Skills in Demand visa (subclass 482) streams",
+          "body": "Core Skills stream: up to 4 years (Hong Kong passport holders up to 5); from AUD 4,015.00 as published, checked 1 January 2027. The occupation must be on the Core Skills Occupation List; the salary must meet the annual market salary rate and be no less than the Core Skills Income Threshold; at least 1 year of relevant experience; skills assessment if required; English unless exempt.\n\nSpecialist Skills stream: for occupations in ANZSCO Major Groups 1, 2, 4, 5 or 6; salary must meet the Specialist Skills Income Threshold; at least 1 year of relevant experience.\n\nLabour agreement stream: up to 4 years depending on the agreement (Hong Kong passport holders up to 5); at least 12 months of relevant full-time experience in the last 5 years unless the agreement says otherwise; the employer may sponsor permanent residence through the 186.\n\nHolders work only for their sponsor unless exempt.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/labour-agreement-stream"
+        },
+        {
+          "title": "Employer Nomination Scheme (subclass 186)",
+          "body": "Permanent visa for skilled workers nominated by their employer; from AUD 6,140.00 as published, checked 1 January 2027.\n\nDirect Entry stream: under 45 unless exempt; occupation on the Core Skills Occupation List; at least 3 years of relevant experience unless exempt; positive skills assessment unless exempt; English; health and character.\n\nTemporary Residence Transition stream: holds a 457, 482 or eligible bridging visa; as a 457 or 482 holder, worked in eligible sponsored employment for at least 2 years during the 3 years ending immediately before applying; nomination approved in the 6 months before applying.\n\nLabour agreement stream: meets the age, skills and English requirements of the agreement.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/direct-entry-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/temporary-residence-transition-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/labour-agreement-stream"
+        },
+        {
+          "title": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494)",
+          "body": "5-year provisional visa for regional areas; from AUD 6,140.00 as published, checked 1 January 2027; permanent residence can be applied for after 3 years.\n\nEmployer sponsored stream: occupation on the relevant list; at least 3 years of relevant experience; skills assessment unless exempt; under 45 unless exempt; English.\n\nLabour agreement stream also exists.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494/employer-sponsored-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494/labour-agreement-stream"
+        },
+        {
+          "title": "Worker protections",
+          "body": "Sponsors must meet sponsorship obligations. Employers cannot keep a worker's passport, threaten visa cancellation or ask a worker to repay sponsorship costs.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+        },
         {
           "title": "How employer-sponsored visas usually work",
           "body": "Employer-sponsored pathways can be relevant where a skilled independent route is not the strongest immediate option or where a business is willing to support the applicant. In practice, these pathways often depend on occupation fit, sponsorship readiness, work history, and whether the role and employer context align properly.",
@@ -620,6 +704,22 @@
         {
           "question": "Should I accept a job title that does not match my skills assessment?",
           "answer": "Occupation alignment is central to many sponsored pathways. A mismatch between nominated duties, ANZSCO positioning, and your evidence can create risk. Seek structured advice before relying on an informal job offer."
+        },
+        {
+          "question": "What are the streams of the 482 visa?",
+          "answer": "Home Affairs describes three Skills in Demand (482) streams: Core Skills, Specialist Skills and Labour agreement. Each stream has its own stay, salary and experience settings on the official stream pages. Confirm current criteria on those pages."
+        },
+        {
+          "question": "What is the difference between the 482 and 186?",
+          "answer": "The Skills in Demand visa (482) is temporary and tied to sponsorship. The Employer Nomination Scheme (186) is a permanent visa for skilled workers nominated by their employer. Some 482 holders later explore the Temporary Residence Transition stream of the 186 if they meet the published criteria."
+        },
+        {
+          "question": "What is the 494 visa?",
+          "answer": "The Skilled Employer Sponsored Regional (Provisional) visa (494) is a 5-year provisional visa for regional areas. As published, permanent residence can be applied for after 3 years. Confirm criteria on the official 494 pages."
+        },
+        {
+          "question": "How much do employer-sponsored visas cost?",
+          "answer": "As published on the official pages, checked 1 January 2027: Skills in Demand 482 Core Skills from AUD 4,015.00; Employer Nomination Scheme 186 from AUD 6,140.00; Skilled Employer Sponsored Regional 494 from AUD 6,140.00. Confirm current amounts with the Visa Pricing Estimator."
         }
       ],
       "related": [
@@ -638,6 +738,24 @@
         {
           "href": "/contact",
           "title": "Contact MinRosh"
+        }
+      ],
+      "relatedGuides": [
+        {
+          "href": "/migration-questions/skilled-visas",
+          "title": "Skilled visa questions answered"
+        },
+        {
+          "href": "/permanent-residency-australia",
+          "title": "Permanent residency Australia"
+        },
+        {
+          "href": "/skills-assessment-australia",
+          "title": "Skills assessment Australia"
+        },
+        {
+          "href": "/state-nomination-australia",
+          "title": "State nomination Australia"
         }
       ]
     },
@@ -716,6 +834,18 @@
         }
       ],
       "related": [
+        {
+          "href": "/working-holiday-visa-australia",
+          "title": "Working Holiday visa Australia"
+        },
+        {
+          "href": "/migration-questions/visitor-visas",
+          "title": "Visitor visa questions answered"
+        },
+        {
+          "href": "/visitor-visa-australia",
+          "title": "Visitor visa Australia guide"
+        },
         {
           "href": "/australian-visas-official-sources",
           "title": "Australian visas: official sources hub"
@@ -912,16 +1042,16 @@
     },
     "partnerVisaOnshoreGuide": {
       "path": "/partner-visa-820-801-guide",
-      "title": "820/801 Partner Visa Australia Guide (Onshore)",
-      "metaTitle": "820/801 Partner Visa Australia Guide",
-      "metaDescription": "Need 820 visa information? Learn how onshore 820/801 partner visa applications work, what documents to prioritise, and how to prepare stronger evidence.",
+      "title": "820/801 Partner Visa Australia Guide",
+      "metaTitle": "820/801 Partner Visa Australia: Onshore Guide | MinRosh",
+      "metaDescription": "Onshore partner visa 820 and 801 explained: who applies in Australia, costs, bridging visa A, the two-year permanent stage, and official Home Affairs links.",
       "keywords": [
         "820 visa information",
         "801 partner visa documents",
         "820 801 partner visa Australia"
       ],
-      "headline": "820/801 Partner Visa Guide (Onshore): evidence and application sequence",
-      "intro": "This guide is for couples applying onshore under the 820/801 pathway. It explains where 820 visa information is most useful, how to prepare 801 partner visa documents over time, and how to reduce evidence inconsistencies before any application steps. Confirm current subclass descriptions on the Department of Home Affairs visa listing before any application steps.",
+      "headline": "820/801 Partner visa (onshore): how the two stages work",
+      "intro": "The Partner visa (820/801) is for the de facto partner or spouse of an Australian citizen, permanent resident or eligible New Zealand citizen. The temporary and permanent visas are applied for together. The 820 lets the partner live in Australia temporarily and is the first step towards the permanent 801. The applicant must be in Australia when applying. Always verify current criteria on the official Home Affairs 820 and 801 pages and the Visa Pricing Estimator.",
       "published": "2026-04-17",
       "officialResources": [
         {
@@ -935,6 +1065,38 @@
       ],
       "sections": [
         {
+          "title": "Cost (as published, checked 1 January 2027)",
+          "body": "From AUD 11,710.00 for most applicants; from AUD 1,955.00 for Prospective Marriage visa (subclass 300) holders; an additional onshore application charge may apply.\n\nFrom 28 November 2026, a new Onshore Application Charge applies to certain Family visa applications, additional to the Visa Application Charge; exemptions apply to some applicants.\n\nThe 801 is paid for when the 820/801 applications are made.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/permanent-801 ; /updates/onshore-application-charge-november-2026"
+        },
+        {
+          "title": "What the 820 lets you do",
+          "body": "With a Bridging or Partner (Temporary) 820 visa pathway as described on the official page, the holder can live, work and study in Australia while the permanent Partner visa is processed; travel to and from Australia as many times as wanted; attend Adult Migrant English Program classes if eligible; and apply for access to Medicare.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+        },
+        {
+          "title": "Bridging and visa status while 820 is assessed",
+          "body": "If the applicant held a valid substantive visa when applying, they were granted a Bridging visa A. If the current visa expires before the decision, the Bridging visa A starts, and the person can stay in Australia on it while the application is processed.\n\nIf the applicant does not hold a substantive visa when applying and did not previously hold a Prospective Marriage (300) visa, they must demonstrate compelling reasons exist for the grant.\n\nA current or previous visa with a no further stay condition such as 8503 affects applying in Australia; a waiver must be approved before applying.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; /bridging-visas-australia"
+        },
+        {
+          "title": "Sponsorship",
+          "body": "The sponsor is usually the partner and must be approved by Home Affairs. The sponsor must be the same person for 2 years after the temporary 820 is granted.\n\nSponsors provide police certificates to show they meet additional sponsor requirements.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+        },
+        {
+          "title": "Evidence listed on the official page",
+          "body": "Home Affairs lists a minimum of two statutory declarations, each made within the last six weeks by an Australian citizen, permanent resident or eligible New Zealand citizen, confirming the married or de facto relationship. Form 888 is not a statutory declaration and does not satisfy this requirement.\n\nEvidence of the sponsor's status, such as a passport or birth certificate, is listed; a driver's licence or Medicare card is not sufficient.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+        },
+        {
+          "title": "Moving to the permanent 801 stage",
+          "body": "A person is eligible for consideration two years after applying for the 820 and 801; documents for the permanent stage are submitted once two years have passed. The 801 may be granted in less than 2 years for a long-term partner relationship at the time of application.\n\nIn most cases the applicant must continue to be in a genuine and ongoing relationship with the sponsor.\n\nWith the 801, Home Affairs describes living, working and studying indefinitely, sponsoring eligible family members, and applying for citizenship if eligible.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/permanent-801"
+        },
+        {
+          "title": "Processing",
+          "body": "Partner applications are processed under Ministerial Direction 124, which gives highest priority to onshore 820/801 applications.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions ; /updates/family-visa-processing-directions-december-2026"
+        },
+        {
+          "title": "If the relationship ends",
+          "body": "Home Affairs asks applicants to tell it if the relationship with the sponsor has ended or changed. The official 820 page notes that a person may still be eligible for the 820 and 801 if the relationship ends or the partner dies, and that information is confidential. Family violence provisions may apply in listed circumstances. In an emergency call 000; 1800RESPECT is 1800 737 732.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; https://immi.homeaffairs.gov.au/visas/domestic-family-violence-and-your-visa/family-violence-provisions"
+        },
+        {
           "title": "What the 820/801 pathway usually involves",
           "body": "The 820 stage is generally the temporary onshore stage, followed by the 801 permanent stage when eligibility is met. Application strength depends heavily on document quality and consistency across your relationship history."
         },
@@ -945,29 +1107,37 @@
         {
           "title": "801 partner visa documents to prepare early",
           "body": "Many applicants benefit from organising updated cohabitation, financial, and social-recognition evidence progressively rather than rushing near review time."
-        },
-        {
-          "title": "Bridging and visa status while 820 is assessed",
-          "body": "Onshore applicants must understand how their current substantive visa, any bridging visa, and work or study conditions interact while a decision is pending. Conditions are visible in VEVO after grants. This guide does not replace legal or migration advice for complex immigration history—seek tailored guidance where schedule 3 or other barriers may apply."
         }
       ],
       "faq": [
         {
           "question": "What is the difference between partner visa 820 and 801?",
-          "answer": "820 is generally the temporary onshore stage and 801 is the later permanent stage, subject to eligibility and ongoing relationship evidence."
+          "answer": "The 820 is the temporary onshore stage and the first step towards the permanent 801. The temporary and permanent partner visas are applied for together. The 801 is usually only for people who hold a temporary 820 (or a Dependent Child 445)."
         },
         {
-          "question": "What documents are important for 801 stage review?",
-          "answer": "Updated evidence usually includes ongoing relationship, shared living and finances, social recognition, and consistency across statements and records."
+          "question": "How much does the 820 visa cost?",
+          "answer": "As published on the official page, checked 1 January 2027: from AUD 11,710.00 for most applicants; from AUD 1,955.00 for Prospective Marriage visa (subclass 300) holders; an additional onshore application charge may apply. The 801 is paid for when the 820/801 applications are made."
         },
         {
-          "question": "Where do I verify onshore partner visa criteria?",
-          "answer": "Use the Department of Home Affairs visa listing to open the partner visa subclass pages that match onshore lodgement, and read the current eligibility and document guidance published there."
+          "question": "Can I work on an 820 visa?",
+          "answer": "The official 820 page describes living, working and studying in Australia while the permanent Partner visa is processed, and travelling to and from Australia as many times as wanted while the visa remains valid. Always confirm conditions in VEVO and the grant letter."
+        },
+        {
+          "question": "What bridging visa do I get while my 820 is processed?",
+          "answer": "If the applicant held a valid substantive visa when applying, they were granted a Bridging visa A. If the current visa expires before the decision, the Bridging visa A starts. See the Bridging visas guide for more detail."
+        },
+        {
+          "question": "When can I be assessed for the 801?",
+          "answer": "Eligible for consideration two years after applying for the 820 and 801. The 801 may be granted in less than 2 years for a long-term partner relationship at the time of application. Documents for the permanent stage are submitted once two years have passed."
+        },
+        {
+          "question": "Can I apply for an 820 if my visa has a no further stay condition?",
+          "answer": "The 820 page says a person can apply if their current or previous visa does not have a condition that prevents further stay, such as condition 8503. A waiver might be requested in some circumstances and must be approved before applying."
         }
       ],
       "relatedService": {
-        "title": "Partner Visa Australia guidance",
-        "href": "/partner-visa-australia"
+        "href": "/partner-visa-australia",
+        "title": "Partner visa Australia hub"
       }
     },
     "partnerVisaOffshoreGuide": {
@@ -981,7 +1151,7 @@
         "309 100 partner visa offshore"
       ],
       "headline": "309/100 Partner Visa Guide (Offshore): practical preparation before any application steps",
-      "intro": "If you are applying offshore, this guide explains core 309 visa Australia preparation steps and how to approach 100 visa stage 2 evidence planning with a cleaner long-term strategy. Verify offshore partner subclasses and travel requirements on the Department of Home Affairs visa listing.",
+      "intro": "The offshore Partner visas are subclass 309 (provisional) and subclass 100 (permanent), applied for together. As published on the official page, checked 1 January 2027, the 309 costs from AUD 11,710.00. The permanent 100 is usually assessed two years after applying for the temporary and permanent visas. Always verify on the official Home Affairs 309 and 100 pages.",
       "published": "2026-04-17",
       "officialResources": [
         {
@@ -1013,16 +1183,16 @@
       ],
       "faq": [
         {
-          "question": "What is 100 visa stage 2?",
-          "answer": "It is generally the permanent-stage review after the temporary offshore stage, where ongoing relationship evidence remains important."
+          "question": "What is the difference between partner visa 309 and 100?",
+          "answer": "The 309 is the temporary offshore Partner visa and the first step towards the permanent 100. The temporary and permanent visas are applied for together. The applicant must be outside Australia when applying for the 309."
         },
         {
-          "question": "Can I improve my offshore partner case before any application steps?",
-          "answer": "Yes. Strong timeline clarity, coherent statements, and evidence consistency can materially improve application quality."
+          "question": "How much does the 309 visa cost?",
+          "answer": "As published on the official page, checked 1 January 2027: from AUD 11,710.00. Confirm current amounts with the Visa Pricing Estimator."
         },
         {
-          "question": "How do I confirm I am in the offshore partner subclass?",
-          "answer": "Compare your situation with the partner visa subclasses listed on the Department of Home Affairs visa listing and read the offshore pathway description on the official subclass page."
+          "question": "When is the 100 assessed?",
+          "answer": "If a person holds a temporary Partner visa (309), two years must usually have passed since they applied to be eligible for assessment of the permanent 100. Check the official migrant 100 page for current wording."
         }
       ],
       "relatedService": {
@@ -1172,6 +1342,10 @@
       ],
       "sections": [
         {
+          "title": "Visa application charges by subclass (as published, checked 1 January 2027)",
+          "body": "Visa | Charge as published | Source note\nProspective Marriage 300 | From AUD 11,710.00 | Official 300 page\nPartner 820 | From AUD 11,710.00; from AUD 1,955.00 for 300 holders | Official 820 page\nPartner 309 | From AUD 11,710.00 | Official 309 page\nChild 101 / 802 | From AUD 4,040.00 | Official child pages\nOrphan Relative 117 / 837 | From AUD 2,475.00 | Official orphan relative pages\nCarer 116 / 836 | From AUD 2,720.00 | Official carer pages\nRemaining Relative 115 / 835 | From AUD 6,600.00 | Official remaining relative pages\nAged Dependent Relative 114 / 838 | From AUD 6,600.00 | Official aged dependent relative pages\nResident Return 155/157 | AUD 1,475.00 online | Official RRV page\nNZ Citizen Family Relationship 461 | From AUD 1,330.00 | Official 461 page\nVisitor 600 Tourist (overseas) | From AUD 250.00 | Official tourist overseas stream\nVisitor 600 Tourist (in Australia) | From AUD 630.00 | Official tourist onshore stream\nETA 601 | Service charge AUD 20 | Official ETA page\neVisitor 651 | Free | Official eVisitor page\nSkilled Independent 189 (points-tested) | From AUD 6,135.00 | Official 189 points-tested page\nSkilled Nominated 190 | From AUD 6,140.00 | Official 190 page\nSkilled Work Regional 491 | From AUD 6,140.00 | Official 491 page\nSkills in Demand 482 (Core Skills) | From AUD 4,015.00 | Official 482 Core Skills stream\nEmployer Nomination Scheme 186 | From AUD 6,140.00 | Official 186 page\nSkilled Employer Sponsored Regional 494 | From AUD 6,140.00 | Official 494 page\nStudent 500 | From AUD 2,500.00 | Official student 500 page\nART review of most migration decisions | $3,727 | Administrative Review Tribunal\n\nOnshore family, student and temporary graduate applications may also attract the Onshore Application Charge from 28 November 2026. See /updates/onshore-application-charge-november-2026.\n\nAlways confirm amounts with the Visa Pricing Estimator and the linked official visa pages: https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator"
+        },
+        {
           "title": "What visa costs usually include",
           "body": "Most migration pathways involve more than one payment point. In addition to the visa application charge, applicants often pay for testing, assessments, document preparation, and compliance checks before and after lodgement."
         },
@@ -1289,6 +1463,10 @@
         }
       ],
       "sections": [
+        {
+          "title": "Documents commonly listed by visa type",
+          "body": "Partner 820/801: a minimum of two statutory declarations, each made within the last six weeks by an Australian citizen, permanent resident or eligible New Zealand citizen; evidence of the sponsor's status such as a passport or birth certificate; sponsor police certificates.\n\nProspective Marriage 300: evidence of the relationship and former relationships; statements from 2 witnesses aged 18 or over (Form 888); a letter showing the couple will marry within 9 months of grant.\n\nStudent 500: Confirmation of Enrolment; Overseas Student Health Cover; Genuine Student responses.\n\nSkilled 189/190/491: suitable skills assessment; English test results; expression of interest and invitation.\n\nAll visas where required: police certificates (AFP for Australia), health examinations, English translations of documents not in English.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/prospective-marriage-300 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested ; https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/character ; https://immi.homeaffairs.gov.au/help-support/popular-questions"
+        },
         {
           "title": "Identity and civil documents",
           "body": "Start with current passport details, birth records where relevant, and relationship or civil status documents that match the official visa category you are reading about. Ensure names and dates are consistent across all records."

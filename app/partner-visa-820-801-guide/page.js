@@ -56,6 +56,10 @@ export default function PartnerVisaOnshoreGuidePage() {
         related={[
           guideData.relatedService,
           { href: "/partner-visa-309-100-guide", title: "309/100 offshore partner guide" },
+          { href: "/prospective-marriage-visa-300", title: "Prospective Marriage visa 300" },
+          { href: "/bridging-visas-australia", title: "Bridging visas Australia" },
+          { href: "/migration-questions/partner-visas", title: "Partner visa questions answered" },
+          { href: "/australia-visa-fees-and-costs-guide", title: "Visa fees and costs guide" },
           { href: "/book-information-session", title: "Book a session" },
         ]}
       />

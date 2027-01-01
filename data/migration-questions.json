@@ -65,6 +65,36 @@
         "question": "How long can I stay on a 485 visa?",
         "topicSlug": "graduate-visa-485",
         "href": "/migration-questions/graduate-visa-485"
+      },
+      {
+        "question": "What is the difference between partner visa 820 and 801?",
+        "topicSlug": "partner-visas",
+        "href": "/migration-questions/partner-visas"
+      },
+      {
+        "question": "How long does a partner visa take in Australia?",
+        "topicSlug": "partner-visas",
+        "href": "/migration-questions/partner-visas"
+      },
+      {
+        "question": "What is permanent residency in Australia?",
+        "topicSlug": "permanent-residency",
+        "href": "/migration-questions/permanent-residency"
+      },
+      {
+        "question": "What does the 8503 no further stay condition mean?",
+        "topicSlug": "visitor-visas",
+        "href": "/migration-questions/visitor-visas"
+      },
+      {
+        "question": "How many points do I need for a skilled visa?",
+        "topicSlug": "skilled-visas",
+        "href": "/migration-questions/skilled-visas"
+      },
+      {
+        "question": "What is SkillSelect?",
+        "topicSlug": "skillselect-eoi",
+        "href": "/migration-questions/skillselect-eoi"
       }
     ],
     "officialPages": [
@@ -1380,6 +1410,2144 @@
           "relatedGuide": {
             "href": "/temporary-graduate-visa-485",
             "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "partner-visas",
+      "title": "Partner visa questions answered",
+      "metaTitle": "Partner Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Plain-English answers about partner visas 820/801 and 309/100 and the Prospective Marriage visa 300, with links to official Home Affairs sources.",
+      "intro": "Short answers about Australian partner visas and the Prospective Marriage visa, each linked to the official Home Affairs page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/partner-visa-australia",
+      "guideTitle": "Partner visa Australia",
+      "keywords": [
+        "partner visa australia",
+        "spouse visa australia",
+        "820 visa",
+        "801 visa",
+        "309 visa",
+        "100 visa",
+        "partner visa processing time",
+        "partner visa cost"
+      ],
+      "questions": [
+        {
+          "id": "partner-visas-01",
+          "question": "What is the difference between partner visa 820 and 801?",
+          "answer": "The 820 is the temporary onshore stage and the first step towards the permanent 801. The temporary and permanent partner visas are applied for together. The 801 is usually only for people who hold a temporary 820 (or a Dependent Child 445).",
+          "keywords": [
+            "difference",
+            "between",
+            "partner",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Partner visa (onshore) 820/801",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-820-801-guide",
+            "title": "Partner visa 820/801 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-02",
+          "question": "Which partner visa applies if I am outside Australia?",
+          "answer": "The offshore Partner visas are subclass 309 (provisional) and subclass 100 (permanent), applied for together. The 309 page says the applicant must be outside Australia when applying, along with family who apply with them. The temporary and permanent stages are lodged together, as with the onshore partner pathway.",
+          "keywords": [
+            "partner",
+            "visa",
+            "applies",
+            "am"
+          ],
+          "officialSource": {
+            "label": "Partner visa (offshore) 309/100",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-offshore"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-309-100-guide",
+            "title": "Partner visa 309/100 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-03",
+          "question": "Can I get a partner visa if we are not married?",
+          "answer": "Home Affairs describes partner visas for the spouse (married) or de facto partner of an Australian citizen, permanent resident or eligible New Zealand citizen. Usually a de facto relationship must have existed for at least 12 months immediately before applying, with some listed exceptions, such as a registered relationship.",
+          "keywords": [
+            "get",
+            "partner",
+            "visa",
+            "we"
+          ],
+          "officialSource": {
+            "label": "Partner visa (temporary) 820",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-australia",
+            "title": "Partner visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-04",
+          "question": "How much does a partner visa cost?",
+          "answer": "As published on the official pages, checked 1 January 2027: from AUD 11,710.00 for most 820 applicants and from AUD 11,710.00 for the 309. Prospective Marriage visa (300) holders pay from AUD 1,955.00 for the 820. The permanent 801 and 100 are paid for when the temporary and permanent applications are made. An additional onshore application charge may apply to the 820.",
+          "keywords": [
+            "much",
+            "partner",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Partner visa (temporary) 820",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-05",
+          "question": "How long does a partner visa take in Australia?",
+          "answer": "Processing times vary, and Home Affairs says partner visa applicants may experience longer processing times than expected. Its processing times page lists a median of 22 months for Partner (Provisional/Temporary), combining subclasses 300, 309 and 820. The processing time guide tool shows times for recently decided applications and is a guide only.",
+          "keywords": [
+            "long",
+            "partner",
+            "visa",
+            "take"
+          ],
+          "officialSource": {
+            "label": "Visa processing times",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-processing-times-guide",
+            "title": "Visa processing times guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-06",
+          "question": "In what order are partner visa applications processed?",
+          "answer": "Partner visa applications are processed according to Ministerial Direction 124. They are generally assessed in the order received, with highest priority given to onshore Partner visa (820/801) applications, and lower priority to offshore 300 and 309/100 applications. Lower-priority offshore applications are likely to take longer.",
+          "keywords": [
+            "order",
+            "partner",
+            "visa",
+            "applications"
+          ],
+          "officialSource": {
+            "label": "Partner visa FAQ",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+          },
+          "relatedGuide": {
+            "href": "/updates/family-visa-processing-directions-december-2026",
+            "title": "Family visa processing directions (December 2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-07",
+          "question": "When is the permanent partner visa (801 or 100) assessed?",
+          "answer": "If a person holds a temporary Partner visa (309 or 820), two years must have passed since they applied for that visa to be eligible for assessment of the permanent visa. The 801 may be granted in less than 2 years if the couple were in a long-term partner relationship when they applied.",
+          "keywords": [
+            "permanent",
+            "partner",
+            "visa",
+            "801"
+          ],
+          "officialSource": {
+            "label": "Partner visa FAQ",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-820-801-guide",
+            "title": "Partner visa 820/801 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-08",
+          "question": "What happens if my relationship with my sponsor ends?",
+          "answer": "Home Affairs asks applicants to tell it if the relationship with the sponsor has ended or changed, for example through the Notification of Relationship Cessation form in ImmiAccount. The 820 page notes that a person may still be eligible for the 820 and 801 if the relationship ends or the partner dies, and that all information provided is confidential.",
+          "keywords": [
+            "happens",
+            "relationship",
+            "sponsor",
+            "ends"
+          ],
+          "officialSource": {
+            "label": "Partner visa FAQ",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-australia",
+            "title": "Partner visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-09",
+          "question": "What if there is domestic or family violence in the relationship?",
+          "answer": "Home Affairs says people experiencing domestic and family violence may still be eligible for the grant of their temporary and permanent visa under the family violence provisions. Domestic and family violence is a crime in Australia. In an emergency call 000; 1800RESPECT is 1800 737 732.",
+          "keywords": [
+            "there",
+            "domestic",
+            "family",
+            "violence"
+          ],
+          "officialSource": {
+            "label": "Family Violence Provisions",
+            "href": "https://immi.homeaffairs.gov.au/visas/domestic-family-violence-and-your-visa/family-violence-provisions"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-australia",
+            "title": "Partner visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-10",
+          "question": "Can I travel while my partner visa is being processed?",
+          "answer": "The 820 and 309 let holders travel to and from Australia as many times as they want. A person who held a valid substantive visa when applying for the partner visa is granted a Bridging visa A, which starts if the current visa expires before a decision. Bridging visa holders should read the official page on travel on a bridging visa.",
+          "keywords": [
+            "travel",
+            "while",
+            "partner",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Partner visa (temporary) 820",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-11",
+          "question": "Can I add a child to my partner visa application?",
+          "answer": "Home Affairs directs applicants to the \"after you apply\" and \"add family members\" steps on the relevant visa page. If a person holds a temporary Partner visa (820 or 309), their child can apply for a Dependent Child visa (445).",
+          "keywords": [
+            "add",
+            "child",
+            "partner",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Partner visa FAQ",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-12",
+          "question": "Does my sponsor need a police certificate?",
+          "answer": "Home Affairs says sponsors provide police certificates to show they meet the additional sponsor requirements, when submitting the sponsorship or as soon as possible after applying. Details are under \"For Sponsors\" on the relevant visa page. Confirm the current sponsor document list under For Sponsors on the visa page you are using.",
+          "keywords": [
+            "sponsor",
+            "need",
+            "police",
+            "certificate"
+          ],
+          "officialSource": {
+            "label": "Partner visa FAQ",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+          },
+          "relatedGuide": {
+            "href": "/partner-visa-australia",
+            "title": "Partner visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-13",
+          "question": "What is the prospective marriage visa (subclass 300)?",
+          "answer": "It lets a person come to Australia to marry their prospective spouse and then apply for a Partner visa. The stay is 9 to 15 months from grant, and the holder can work and study. The applicant must be outside Australia when applying.",
+          "keywords": [
+            "prospective",
+            "marriage",
+            "visa",
+            "subclass"
+          ],
+          "officialSource": {
+            "label": "Prospective Marriage visa 300",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/prospective-marriage-300"
+          },
+          "relatedGuide": {
+            "href": "/prospective-marriage-visa-300",
+            "title": "Prospective Marriage visa 300"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "partner-visas-14",
+          "question": "Can I apply for a partner visa if my current visa has a no further stay condition?",
+          "answer": "The 820 page says a person can apply if their current or previous visa does not have a condition that prevents further stay, such as condition 8503, and that a waiver might be requested in some circumstances and must be approved before applying.",
+          "keywords": [
+            "apply",
+            "partner",
+            "visa",
+            "current"
+          ],
+          "officialSource": {
+            "label": "Partner visa (temporary) 820",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+          },
+          "relatedGuide": {
+            "href": "/updates/visitor-visa-no-further-stay-8503-2026",
+            "title": "Visitor visa 8503 update (2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "family-visas",
+      "title": "Child and other family visa questions answered",
+      "metaTitle": "Child & Other Family Visa Questions Answered | MinRosh",
+      "metaDescription": "Answers about child visas 101 and 802, adoption, orphan relative, carer, remaining relative and aged dependent relative visas, with official sources.",
+      "intro": "Short answers about child, adoption, orphan relative, carer, remaining relative and aged dependent relative visas, linked to official Home Affairs pages. For parent visas, see the parent and family visa questions page.",
+      "guideHref": "/other-family-visas-australia",
+      "guideTitle": "Other family visas Australia",
+      "keywords": [
+        "child visa australia",
+        "101 child visa",
+        "802 child visa",
+        "carer visa australia",
+        "remaining relative visa",
+        "adoption visa 102",
+        "family visa australia",
+        "family visa processing priorities"
+      ],
+      "questions": [
+        {
+          "id": "family-visas-01",
+          "question": "How can a child migrate to Australia?",
+          "answer": "Home Affairs lists Child visa 101 for a child outside Australia to move to Australia to live with their parents, and Child visa 802 for a child in Australia to stay permanently with their parents. The child must be a dependent child of a parent who is an Australian citizen, eligible New Zealand citizen or permanent visa holder.",
+          "keywords": [
+            "child",
+            "migrate",
+            "australia"
+          ],
+          "officialSource": {
+            "label": "Child visa 101",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/child-101"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-02",
+          "question": "What is the difference between Child visa 101 and 802?",
+          "answer": "The 101 is for a child outside Australia when the application is made. The 802 is for a child in Australia when the application is made and when it is decided. Both are permanent. Confirm location-at-application and location-at-decision rules on the official subclass pages before lodging.",
+          "keywords": [
+            "difference",
+            "between",
+            "child",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Child visa 101",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/child-101"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-03",
+          "question": "Can a child over 18 get a child visa?",
+          "answer": "The official pages list that the child must be under 18, or aged 18–24 as a full-time student who depends financially on their parent, or over 18 and unable to work due to a disability, and be single and dependent on the parent.",
+          "keywords": [
+            "child",
+            "over",
+            "18",
+            "get"
+          ],
+          "officialSource": {
+            "label": "Child visa 101",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/child-101"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-04",
+          "question": "What is the Dependent Child visa (subclass 445)?",
+          "answer": "It allows a child to stay in Australia temporarily while Home Affairs processes their parent's permanent Partner visa application. The child must be a dependent child of the visa-holding parent and sponsored by that parent's nominator or sponsor. Confirm current eligibility and sponsorship settings on the official Dependent Child 445 page.",
+          "keywords": [
+            "dependent",
+            "child",
+            "visa",
+            "subclass"
+          ],
+          "officialSource": {
+            "label": "Dependent Child visa 445",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/dependent-child-445"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-05",
+          "question": "What is the Adoption visa (subclass 102)?",
+          "answer": "It lets children adopted outside Australia live in Australia with their adoptive parent. The child must have been under 18 when adopted, when applying and when decided, and be outside Australia when applying and when decided. Confirm adoption and location rules on the official Adoption visa page before applying.",
+          "keywords": [
+            "adoption",
+            "visa",
+            "subclass",
+            "102"
+          ],
+          "officialSource": {
+            "label": "Adoption visa 102",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/adoption-102"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-06",
+          "question": "What is an Orphan Relative visa?",
+          "answer": "It lets a child who is single live with a relative in Australia if their parents are deceased, can't care for them or can't be found. Subclass 117 is for a child outside Australia and 837 for a child already in Australia.",
+          "keywords": [
+            "orphan",
+            "relative",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Orphan Relative visa 117",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/orphan-relative-117"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-07",
+          "question": "What is a carer visa?",
+          "answer": "The Carer visas (116 outside Australia, 836 in Australia) are permanent visas to care for someone with a long-term medical condition who has no reasonable access to care options in Australia. The person needing care is assessed by Bupa Medical Visa Services.",
+          "keywords": [
+            "carer",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Carer visa 116",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/carer-116"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-08",
+          "question": "What is a remaining relative visa?",
+          "answer": "The Remaining Relative visas (115 outside Australia, 835 in Australia) are permanent visas for people to be with their only close family members. Home Affairs will not grant the visa if the applicant or partner has a near relative living outside Australia or living in Australia on a temporary visa.",
+          "keywords": [
+            "remaining",
+            "relative",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Remaining Relative visa 115",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/remaining-relative-115"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-09",
+          "question": "What is an aged dependent relative visa?",
+          "answer": "The Aged Dependent Relative visas (114 and 838) are permanent visas for a single older person who relies on a relative in Australia for financial support. The person must be old enough to receive the age pension in Australia and have been dependent on the relative for at least 3 years before applying.",
+          "keywords": [
+            "aged",
+            "dependent",
+            "relative",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Aged Dependent Relative visa 114",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/aged-dependent-relative-114"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-10",
+          "question": "How long do other family visas take?",
+          "answer": "Carer, Remaining Relative and Aged Dependent Relative applications are subject to capping and queueing. As at 31 August 2026, Home Affairs had released Carer applications queued up to 31 December 2023, and Remaining Relative and Aged Dependent Relative applications queued up to 30 June 2013. Its estimates for new applications are 16 years for Carer visas and 26 years for Remaining Relative and Aged Dependent Relative visas.",
+          "keywords": [
+            "long",
+            "other",
+            "family",
+            "visas"
+          ],
+          "officialSource": {
+            "label": "Other family visas queue",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/other-family-visas"
+          },
+          "relatedGuide": {
+            "href": "/other-family-visas-australia",
+            "title": "Other family visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "family-visas-11",
+          "question": "How are child and family visas prioritised for processing?",
+          "answer": "Direction 124 covers Partner and Child visas and gives higher priority to applications made while the primary applicant was required to be in Australia for a visa that may be granted in Australia. Direction 118 covers Parent and Other Family visas, which continue to be processed by queue date. Both directions started on 15 December 2026.",
+          "keywords": [
+            "child",
+            "family",
+            "visas",
+            "prioritised"
+          ],
+          "officialSource": {
+            "label": "Family visa processing priorities",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/family-visa"
+          },
+          "relatedGuide": {
+            "href": "/updates/family-visa-processing-directions-december-2026",
+            "title": "Family visa processing directions (December 2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-residency",
+      "title": "Permanent residency questions answered",
+      "metaTitle": "Permanent Residency Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about Australian permanent residency, the Resident Return visa 155/157, travel facility, proof of PR and New Zealand citizens' SCV 444.",
+      "intro": "Short answers about permanent residency in Australia, travel as a permanent resident, the Resident Return visa and New Zealand citizens, linked to official Home Affairs pages.",
+      "guideHref": "/permanent-residency-australia",
+      "guideTitle": "Permanent residency Australia",
+      "keywords": [
+        "permanent residency australia",
+        "how to get pr in australia",
+        "resident return visa",
+        "155 visa",
+        "permanent resident travel facility",
+        "proof of permanent residency australia",
+        "special category visa 444",
+        "new zealand citizens in australia"
+      ],
+      "questions": [
+        {
+          "id": "permanent-residency-01",
+          "question": "What is permanent residency in Australia?",
+          "answer": "A person becomes a permanent resident by being granted a permanent visa that allows them to remain in Australia indefinitely. The most common permanent visas include some skilled work and family visas. Permanent residents can usually work and study in Australia, and may later be eligible for citizenship if they meet published criteria.",
+          "keywords": [
+            "permanent",
+            "residency",
+            "australia"
+          ],
+          "officialSource": {
+            "label": "Permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/permanent-residency-australia",
+            "title": "Permanent residency Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-02",
+          "question": "How do I get PR in Australia?",
+          "answer": "Home Affairs lists permanent visas across skilled, employer-sponsored and family categories, each with its own requirements under \"Eligibility\" on the visa page. Examples include the Skilled Independent 189, Skilled Nominated 190, Employer Nomination Scheme 186 and the permanent partner visas 801 and 100.",
+          "keywords": [
+            "get",
+            "pr",
+            "australia"
+          ],
+          "officialSource": {
+            "label": "Permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/tools/pr-pathway-explorer",
+            "title": "PR pathway explorer"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-03",
+          "question": "What is a Resident Return visa?",
+          "answer": "It allows a current or former permanent resident to return to Australia as a permanent resident when the travel facility on their permanent visa has expired. Subclasses are 155 and 157. Permanent residents do not have an automatic right to return from overseas once the travel facility ends.",
+          "keywords": [
+            "resident",
+            "return",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Resident Return visa 155/157",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157"
+          },
+          "relatedGuide": {
+            "href": "/resident-return-visa-155-157",
+            "title": "Resident Return visa 155/157"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-04",
+          "question": "What happens if the travel facility on my PR expires?",
+          "answer": "If the holder is in Australia and leaves after the travel facility expires, the permanent visa ceases; if it expires while they are outside Australia, the permanent visa ceases at the same time. An RRV is needed to return as a permanent resident. If they stay in Australia and do not travel, the permanent visa remains valid.",
+          "keywords": [
+            "happens",
+            "travel",
+            "facility",
+            "pr"
+          ],
+          "officialSource": {
+            "label": "Travelling overseas as a permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident/overseas-travel"
+          },
+          "relatedGuide": {
+            "href": "/resident-return-visa-155-157",
+            "title": "Resident Return visa 155/157"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-05",
+          "question": "How long is the travel facility on a permanent visa?",
+          "answer": "When a first permanent visa, such as a skilled or family permanent visa, is granted, the travel facility is usually valid for 5 years from grant. An RRV may give a 5-year, 1-year or 3-month travel facility depending on the requirements met.",
+          "keywords": [
+            "long",
+            "travel",
+            "facility",
+            "permanent"
+          ],
+          "officialSource": {
+            "label": "Travelling overseas as a permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident/overseas-travel"
+          },
+          "relatedGuide": {
+            "href": "/resident-return-visa-155-157",
+            "title": "Resident Return visa 155/157"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-06",
+          "question": "What is the residence requirement for a Resident Return visa?",
+          "answer": "A person who was present in Australia for a total of at least 2 years in the last 5 years as a permanent visa holder or Australian citizen meets the residence requirement and is given a 5-year travel facility on the RRV. The 2 years are counted as 730 cumulative days.",
+          "keywords": [
+            "residence",
+            "requirement",
+            "resident",
+            "return"
+          ],
+          "officialSource": {
+            "label": "Resident Return visa 155/157",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157"
+          },
+          "relatedGuide": {
+            "href": "/resident-return-visa-155-157",
+            "title": "Resident Return visa 155/157"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-07",
+          "question": "How much does a Resident Return visa cost?",
+          "answer": "As published on the official page, checked 1 January 2027: AUD 1,475.00 to apply online. Applications meeting the residence requirement are generally processed within 5 working days. Applications that do not meet the residence requirement take longer, for example 12 weeks or more on the published page.",
+          "keywords": [
+            "much",
+            "resident",
+            "return",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Resident Return visa 155/157",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157"
+          },
+          "relatedGuide": {
+            "href": "/resident-return-visa-155-157",
+            "title": "Resident Return visa 155/157"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-08",
+          "question": "How do I prove I am a permanent resident?",
+          "answer": "Home Affairs says permanent residents can prove their status using VEVO, provided they have an electronic visa record linked to their passport or Immicard. People who last arrived before 1990 may need to request an electronic record. Confirm how to request or update an electronic visa record on the official evidence page.",
+          "keywords": [
+            "prove",
+            "am",
+            "permanent",
+            "resident"
+          ],
+          "officialSource": {
+            "label": "Proof of permanent residency",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident/evidence-of-residency-status"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-09",
+          "question": "What visa do New Zealand citizens get in Australia?",
+          "answer": "New Zealand citizens are usually granted a Special Category visa (subclass 444) each time they enter Australia. It is temporary, free, and lets them visit, study, stay and work while they remain New Zealand citizens. Confirm current Special Category visa settings on the official subclass 444 page.",
+          "keywords": [
+            "visa",
+            "new",
+            "zealand",
+            "citizens"
+          ],
+          "officialSource": {
+            "label": "Special Category visa 444",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/special-category-visa-subclass-444"
+          },
+          "relatedGuide": {
+            "href": "/permanent-residency-australia",
+            "title": "Permanent residency Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-10",
+          "question": "Can New Zealand citizens apply for Australian citizenship directly?",
+          "answer": "For citizenship purposes, New Zealand citizens holding an SCV are considered permanent residents. If the SCV was granted before 1 July 2022, the person is considered a permanent resident from 1 July 2022 and is eligible to apply for Australian citizenship from 1 July 2023; if granted an SCV for the first time on or after 1 July 2022, from the grant date.",
+          "keywords": [
+            "new",
+            "zealand",
+            "citizens",
+            "apply"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "permanent-residency-11",
+          "question": "Can a permanent resident become an Australian citizen?",
+          "answer": "A permanent resident may be eligible to become a citizen after meeting certain requirements, including residing in Australia for a certain amount of time. The citizenship guide explains the residence requirement, test and ceremony. Confirm residence, test and ceremony rules on the official citizenship page before applying.",
+          "keywords": [
+            "permanent",
+            "resident",
+            "become",
+            "australian"
+          ],
+          "officialSource": {
+            "label": "Permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/visas/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "visitor-visas",
+      "title": "Visitor visa questions answered",
+      "metaTitle": "Visitor Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about visitor visas to Australia: subclass 600 streams, ETA 601, eVisitor 651, costs, stays and the 8503 no further stay condition.",
+      "intro": "Short answers about visiting Australia, linked to official Home Affairs pages.",
+      "guideHref": "/visitor-visa-australia",
+      "guideTitle": "Visitor visa Australia",
+      "keywords": [
+        "visitor visa australia",
+        "tourist visa australia",
+        "600 visa",
+        "eta australia",
+        "evisitor",
+        "8503 no further stay",
+        "visitor visa cost"
+      ],
+      "questions": [
+        {
+          "id": "visitor-visas-01",
+          "question": "What visitor visas are available for Australia?",
+          "answer": "The main visitor visas are the Visitor visa (subclass 600), which has several streams, the Electronic Travel Authority (subclass 601) and the eVisitor (subclass 651). Which one applies depends on the person's passport and circumstances, as set out on each official page.",
+          "keywords": [
+            "visitor",
+            "visas",
+            "available",
+            "australia"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-02",
+          "question": "How long can I stay on a visitor visa (600)?",
+          "answer": "The Tourist stream pages say the visa lets the holder stay for up to 12 months. The Business Visitor stream allows a stay of up to 3 months. The stay granted is shown on the visa grant letter and in VEVO, and can be shorter than the maximum described on the stream page.",
+          "keywords": [
+            "long",
+            "stay",
+            "visitor",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600 Tourist stream (overseas)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-03",
+          "question": "How much does a visitor visa cost?",
+          "answer": "As published, checked 1 January 2027: from AUD 250.00 for the 600 Tourist stream applied for overseas, and from AUD 630.00 for the 600 Tourist stream applied for in Australia. The ETA has a service charge of AUD 20 for the Australian ETA app, and the eVisitor is free.",
+          "keywords": [
+            "much",
+            "visitor",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600 Tourist stream (overseas)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-04",
+          "question": "What is the difference between an ETA (601) and an eVisitor (651)?",
+          "answer": "Both let eligible passport holders visit as often as they wish in 12 months and stay up to 3 months each visit. The ETA is applied for through the Australian ETA app with a service charge, while the eVisitor is free and is for passport holders from particular countries.",
+          "keywords": [
+            "difference",
+            "between",
+            "eta",
+            "601"
+          ],
+          "officialSource": {
+            "label": "Electronic Travel Authority 601",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-05",
+          "question": "Can I work on a visitor visa?",
+          "answer": "The 600 Tourist stream page says the holder must not work in Australia. The Business Visitor stream is for listed business visitor activities, not employment. Confirm permitted activities for the stream you hold on the official Visitor visa pages before travelling.",
+          "keywords": [
+            "work",
+            "visitor",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600 Tourist stream (overseas)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-06",
+          "question": "What is the Sponsored Family stream of the visitor visa?",
+          "answer": "It is for people visiting family in Australia who are sponsored by an eligible relative, and the sponsor might be asked to pay a security bond. The Tourist stream does not need a sponsor. Confirm sponsor eligibility and bond settings on the official Sponsored Family stream page.",
+          "keywords": [
+            "sponsored",
+            "family",
+            "stream",
+            "visitor"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600 Sponsored Family stream",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-07",
+          "question": "What does the 8503 no further stay condition mean?",
+          "answer": "It means the holder cannot apply for most temporary or permanent visas while in Australia. The condition can be checked on the visa grant letter or in VEVO. From late 2026, Home Affairs describes broader use of no further stay settings for some visitor grants; check the grant letter and VEVO.",
+          "keywords": [
+            "8503",
+            "no",
+            "further",
+            "stay"
+          ],
+          "officialSource": {
+            "label": "No further stay waiver",
+            "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/waivers-and-permissions/no-further-stay-waiver"
+          },
+          "relatedGuide": {
+            "href": "/updates/visitor-visa-no-further-stay-8503-2026",
+            "title": "Visitor visa 8503 update (2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-08",
+          "question": "Can a no further stay condition be waived?",
+          "answer": "A waiver can be requested if there has been a major change in circumstances since the visa was granted that is beyond the person's control. The decision is final and cannot be reviewed by the Administrative Review Tribunal. Confirm waiver request steps on the official no further stay waiver page before relying on a waiver.",
+          "keywords": [
+            "no",
+            "further",
+            "stay",
+            "condition"
+          ],
+          "officialSource": {
+            "label": "No further stay waiver",
+            "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/waivers-and-permissions/no-further-stay-waiver"
+          },
+          "relatedGuide": {
+            "href": "/updates/visitor-visa-no-further-stay-8503-2026",
+            "title": "Visitor visa 8503 update (2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-09",
+          "question": "Can I apply for another visitor visa while in Australia?",
+          "answer": "The onshore Tourist stream page says a person in Australia can apply for a new visa if their current visa does not have a no further stay condition such as 8503, and that a waiver might be possible in some circumstances.",
+          "keywords": [
+            "apply",
+            "another",
+            "visitor",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Visitor visa 600 Tourist stream (onshore)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-onshore"
+          },
+          "relatedGuide": {
+            "href": "/visitor-visa-australia",
+            "title": "Visitor visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visitor-visas-10",
+          "question": "Do visitors need a health examination?",
+          "answer": "Health examinations depend on the visa, length of stay, tuberculosis risk and occupation. The official table lists a medical examination and serum creatinine/eGFR test for Visitor visa (600) applicants aged 75 or older. Confirm the current examination table on the official health examinations page for the stay length and circumstances.",
+          "keywords": [
+            "visitors",
+            "need",
+            "health",
+            "examination"
+          ],
+          "officialSource": {
+            "label": "What health examinations you need",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/what-health-examinations-you-need"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "skilled-visas",
+      "title": "Skilled visa questions answered",
+      "metaTitle": "Skilled Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about Australian skilled visas 189, 190, 491 and 191: points, invitations, state nomination, costs and the new points test from July 2027.",
+      "intro": "Short answers about points-tested and regional skilled visas, linked to official Home Affairs pages.",
+      "guideHref": "/skilled-migration",
+      "guideTitle": "Skilled migration",
+      "keywords": [
+        "skilled visa australia",
+        "189 visa",
+        "190 visa",
+        "491 visa",
+        "191 visa",
+        "skilled migration australia",
+        "skilled visa points"
+      ],
+      "questions": [
+        {
+          "id": "skilled-visas-01",
+          "question": "What is the Skilled Independent visa (189)?",
+          "answer": "It is a permanent visa for invited workers with skills Australia needs, who are not sponsored by an employer, state or family member. Applicants must submit an expression of interest and be invited, and be under 45 to be invited.",
+          "keywords": [
+            "skilled",
+            "independent",
+            "visa",
+            "189"
+          ],
+          "officialSource": {
+            "label": "Skilled Independent 189 points-tested",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+          },
+          "relatedGuide": {
+            "href": "/skilled-migration",
+            "title": "Skilled migration"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-02",
+          "question": "How many points do I need for a skilled visa?",
+          "answer": "The points threshold is 65 points for the 189, 190 and 491 visas. Meeting 65 points does not guarantee an invitation. Invitations are competitive and depend on factors such as occupation, points and invitation rounds published by Home Affairs. Confirm current details on the official page. This is general information, not immigration assistance.",
+          "keywords": [
+            "many",
+            "points",
+            "need",
+            "skilled"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-points-table-australia",
+            "title": "Skilled points table Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-03",
+          "question": "What is the difference between the 190 and 189 visas?",
+          "answer": "The 190 is the Skilled Nominated visa, for skilled workers nominated by a state or territory government, and lets them live and work in Australia as permanent residents. Nomination for the 190 adds 5 points. Confirm nomination and points settings on the official 190 page and related points table.",
+          "keywords": [
+            "difference",
+            "between",
+            "190",
+            "189"
+          ],
+          "officialSource": {
+            "label": "Skilled Nominated visa 190",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+          },
+          "relatedGuide": {
+            "href": "/state-nomination-australia",
+            "title": "State nomination Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-04",
+          "question": "What is the 491 visa?",
+          "answer": "The Skilled Work Regional (Provisional) visa (491) lets nominated or sponsored skilled workers live, work and study in designated regional areas for 5 years. Holders can apply for permanent residence after 3 years from grant. Nomination or family sponsorship for the 491 adds 15 points.",
+          "keywords": [
+            "491",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+          },
+          "relatedGuide": {
+            "href": "/state-nomination-australia",
+            "title": "State nomination Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-05",
+          "question": "What is the 191 visa?",
+          "answer": "The Permanent Residence (Skilled Regional) visa (191) allows workers who hold an eligible visa and meet an income requirement to live and work in Australia permanently. The official page refers to notices of assessment for three income years out of five.",
+          "keywords": [
+            "191",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Permanent Residence (Skilled Regional) 191",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-regional-191"
+          },
+          "relatedGuide": {
+            "href": "/permanent-residency-australia",
+            "title": "Permanent residency Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-06",
+          "question": "How much do skilled visas cost?",
+          "answer": "As published, checked 1 January 2027: from AUD 6,135.00 for the 189 points-tested stream, and from AUD 6,140.00 for the 190 and the 491. Fees change, so confirm current charges on the official visa pages and pricing tools before lodging.",
+          "keywords": [
+            "much",
+            "skilled",
+            "visas",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Skilled Independent 189 points-tested",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-07",
+          "question": "Do I need a skills assessment for a skilled visa?",
+          "answer": "Skilled visas generally require a suitable skills assessment for the nominated occupation from the relevant assessing authority. Details are under \"Eligibility\" on each visa page. Confirm assessing authority and validity rules for the nominated occupation on the official skills assessment guidance.",
+          "keywords": [
+            "need",
+            "skills",
+            "assessment",
+            "skilled"
+          ],
+          "officialSource": {
+            "label": "Skilled Independent 189 points-tested",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-08",
+          "question": "What English level do skilled visas require?",
+          "answer": "Points-tested visas award points by English level: competent, proficient or superior. Each visa page lists the minimum English requirement. Confirm current English evidence settings on the official visa page and English language requirements pages. This is general information, not immigration assistance.",
+          "keywords": [
+            "english",
+            "level",
+            "skilled",
+            "visas"
+          ],
+          "officialSource": {
+            "label": "Points table",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English Language Requirements Australian Visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-09",
+          "question": "When does the new points test start?",
+          "answer": "Home Affairs announced that a new skilled points test begins on 1 July 2027 for the 189, 190 and 491 visas. People invited under the current test must lodge within 60 days and by 30 June 2027. Home Affairs has not published a full points-value table for the new test in this brief; check the official news page for updates.",
+          "keywords": [
+            "new",
+            "points",
+            "test",
+            "start"
+          ],
+          "officialSource": {
+            "label": "New skilled visa points test",
+            "href": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
+          },
+          "relatedGuide": {
+            "href": "/updates/new-skilled-points-test-july-2027",
+            "title": "New skilled points test (July 2027)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skilled-visas-10",
+          "question": "How long does a skilled permanent visa take?",
+          "answer": "Processing times vary. The Home Affairs processing times page lists a median of 9 months for Skilled (Permanent) visas (checked 1 January 2027). The processing time guide tool is an indication only. Confirm the latest median and guide-tool figures on the official processing times page before planning timelines.",
+          "keywords": [
+            "long",
+            "skilled",
+            "permanent",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Visa processing times",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-processing-times-guide",
+            "title": "Visa processing times guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "student-visas",
+      "title": "Student visa questions answered",
+      "metaTitle": "Student Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about the Australian Student visa (subclass 500): cost, stay, work hours, Genuine Student requirement, health cover and recent rule changes.",
+      "intro": "Short answers about studying in Australia on a Student visa, linked to official government pages.",
+      "guideHref": "/student-visa-australia",
+      "guideTitle": "Student visa Australia",
+      "keywords": [
+        "student visa australia",
+        "500 visa",
+        "student visa cost",
+        "student visa work hours",
+        "genuine student requirement",
+        "oshc"
+      ],
+      "questions": [
+        {
+          "id": "student-visas-01",
+          "question": "What is the Student visa (subclass 500)?",
+          "answer": "It lets people study full time in a registered course in Australia. It can be granted for up to 6 years, depending on the course. Confirm course registration, Genuine Student and other eligibility settings on the official Student visa page before applying.",
+          "keywords": [
+            "student",
+            "visa",
+            "subclass",
+            "500"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia",
+            "title": "Student visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-02",
+          "question": "How much does a student visa cost?",
+          "answer": "As published, checked 1 January 2027: from AUD 2,500.00. An additional onshore application charge may apply to some applications lodged in Australia from 28 November 2026. Fees change, so confirm current charges on the official Student visa page and related onshore charge information.",
+          "keywords": [
+            "much",
+            "student",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-03",
+          "question": "How many hours can a student work?",
+          "answer": "Student visa holders can work up to 48 hours a fortnight while their course is in session. Confirm the current work-condition wording on the official Student visa page and in VEVO after grant. This is general information, not immigration assistance.",
+          "keywords": [
+            "many",
+            "hours",
+            "student",
+            "work"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia",
+            "title": "Student visa Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-04",
+          "question": "What is the Genuine Student requirement?",
+          "answer": "The Genuine Student requirement replaced the Genuine Temporary Entrant requirement from 23 March 2024. Applicants answer questions, with responses limited to 150 words each. Confirm the current Genuine Student questions and word limits on the official requirement page before lodging.",
+          "keywords": [
+            "genuine",
+            "student",
+            "requirement"
+          ],
+          "officialSource": {
+            "label": "Genuine Student requirement",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-05",
+          "question": "Do students need health insurance?",
+          "answer": "Student visa holders must maintain Overseas Student Health Cover (OSHC) for the duration of their stay. Confirm OSHC timing and coverage expectations on the official Student visa page before travel. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "students",
+            "need",
+            "health",
+            "insurance"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-06",
+          "question": "Do I need a Confirmation of Enrolment?",
+          "answer": "Applicants need a Confirmation of Enrolment (CoE) for a CRICOS-registered course. Confirm CoE and CRICOS settings for the intended course on the official Student visa page before applying. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "need",
+            "confirmation",
+            "enrolment"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-07",
+          "question": "What changed for student visas in October 2026?",
+          "answer": "The site's news article summarises the student visa rule changes announced in October 2026, with links to the official sources. Confirm the published October 2026 changes through the linked MinRosh update and the official sources it cites. This is general information, not immigration assistance.",
+          "keywords": [
+            "changed",
+            "student",
+            "visas",
+            "october"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/updates/student-visa-rule-changes-october-2026",
+            "title": "Student visa rule changes (October 2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-08",
+          "question": "What happens after I finish studying?",
+          "answer": "The Temporary Graduate visa (subclass 485) lets eligible international students live, study and work temporarily after finishing their studies. Confirm stream rules, age settings and family-member timing on the official Temporary Graduate pages before applying. This is general information, not immigration assistance.",
+          "keywords": [
+            "happens",
+            "after",
+            "finish",
+            "studying"
+          ],
+          "officialSource": {
+            "label": "Temporary Graduate visa 485",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-09",
+          "question": "Where can I compare study costs?",
+          "answer": "Study Australia publishes information for international students, including study options and costs. Use Study Australia and the MinRosh student cost planner as starting points, then confirm fees with the education provider. Confirm current details on the official page. This is general information, not immigration assistance.",
+          "keywords": [
+            "compare",
+            "study",
+            "costs"
+          ],
+          "officialSource": {
+            "label": "Study Australia",
+            "href": "https://www.studyaustralia.gov.au/"
+          },
+          "relatedGuide": {
+            "href": "/tools/student-country-cost-planner",
+            "title": "Student country cost planner"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "skillselect-eoi",
+      "title": "SkillSelect and expression of interest questions answered",
+      "metaTitle": "SkillSelect & EOI Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about SkillSelect expressions of interest for skilled visas 189, 190 and 491: submitting through ImmiAccount, invitations and the 60-day limit.",
+      "intro": "Short answers about SkillSelect and expressions of interest, linked to official Home Affairs pages.",
+      "guideHref": "/skilled-migration",
+      "guideTitle": "Skilled migration",
+      "keywords": [
+        "skillselect",
+        "expression of interest australia",
+        "eoi skilled migration",
+        "skillselect invitation",
+        "189 invitation round"
+      ],
+      "questions": [
+        {
+          "id": "skillselect-eoi-01",
+          "question": "What is SkillSelect?",
+          "answer": "SkillSelect is the system used to submit an expression of interest for skilled visas and to receive invitations to apply. Confirm current SkillSelect steps on the official SkillSelect page after signing in to ImmiAccount. This is general information, not immigration assistance.",
+          "keywords": [
+            "skillselect"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-migration",
+            "title": "Skilled migration"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-02",
+          "question": "How do I submit an expression of interest?",
+          "answer": "Expressions of interest are submitted by signing in to ImmiAccount. SkillSelect moved into ImmiAccount in November 2026. Confirm the current lodgement path on the official expression of interest page and the ImmiAccount SkillSelect update. This is general information, not immigration assistance.",
+          "keywords": [
+            "submit",
+            "expression",
+            "interest"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/updates/skillselect-moved-to-immiaccount-2026",
+            "title": "SkillSelect moved to ImmiAccount (2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-03",
+          "question": "Which visas need an expression of interest?",
+          "answer": "An expression of interest is submitted before invitation for the 189, 190 and 491 visas. Confirm invitation and points settings on the official pages for the subclass you are seeking before updating an EOI. This is general information, not immigration assistance.",
+          "keywords": [
+            "visas",
+            "need",
+            "expression",
+            "interest"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-migration",
+            "title": "Skilled migration"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-04",
+          "question": "Can I update my expression of interest?",
+          "answer": "An expression of interest can be updated at any time before an invitation is issued. Confirm update steps on the official expression of interest page before changing points claims or personal details. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "update",
+            "expression",
+            "interest"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-points-table-australia",
+            "title": "Skilled points table Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-05",
+          "question": "How long do I have to apply after an invitation?",
+          "answer": "If invited through SkillSelect, the person has 60 days to lodge the visa application. The invitation letter and the relevant subclass page set the lodgement deadline and evidence expected. Confirm those details before applying. This is general information, not immigration assistance.",
+          "keywords": [
+            "long",
+            "have",
+            "apply",
+            "after"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-migration",
+            "title": "Skilled migration"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-06",
+          "question": "Does reaching 65 points guarantee an invitation?",
+          "answer": "No. Meeting the 65-point threshold for the 189, 190 or 491 pathway does not guarantee an invitation. Invitations depend on invitation rounds and other published settings. Confirm current SkillSelect guidance on the official pages. This is general information, not immigration assistance.",
+          "keywords": [
+            "reaching",
+            "65",
+            "points",
+            "guarantee"
+          ],
+          "officialSource": {
+            "label": "SkillSelect",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+          },
+          "relatedGuide": {
+            "href": "/skilled-points-table-australia",
+            "title": "Skilled points table Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-07",
+          "question": "How many points do I need to be invited through SkillSelect?",
+          "answer": "The subclass 189, 190 and 491 visas are points based, and a person needs to meet or exceed the points threshold of 65 to be invited. Even if the minimum points threshold is met, there is no guarantee of an invitation.",
+          "keywords": [
+            "many",
+            "points",
+            "need",
+            "be"
+          ],
+          "officialSource": {
+            "label": "Expression of interest",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/expression-of-interest"
+          },
+          "relatedGuide": {
+            "href": "/skilled-points-table-australia",
+            "title": "Skilled points table Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "skillselect-eoi-08",
+          "question": "When was the latest 189 invitation round?",
+          "answer": "The 15 October 2026 invitation round issued 20,000 subclass 189 invitations. Confirm later rounds and occupation outcomes on the official invitation rounds page, because rounds change over time. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "was",
+            "latest",
+            "189",
+            "invitation"
+          ],
+          "officialSource": {
+            "label": "Invitation rounds",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds"
+          },
+          "relatedGuide": {
+            "href": "/updates/subclass-189-invitation-round-october-2026",
+            "title": "Subclass 189 invitation round (October 2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "visa-conditions-vevo",
+      "title": "Visa conditions, VEVO and ImmiAccount questions answered",
+      "metaTitle": "Visa Conditions, VEVO & ImmiAccount Questions | MinRosh",
+      "metaDescription": "Answers about checking visa conditions in VEVO, using ImmiAccount, visa expiry, translations, biometrics and police certificates, with official links.",
+      "intro": "Short answers about managing a visa and checking its conditions, linked to official Home Affairs pages.",
+      "guideHref": "/immiaccount-vevo-visa-conditions",
+      "guideTitle": "ImmiAccount, VEVO and visa conditions",
+      "keywords": [
+        "vevo",
+        "check visa conditions",
+        "immiaccount",
+        "visa expired australia",
+        "police certificate australia visa",
+        "naati translation visa"
+      ],
+      "questions": [
+        {
+          "id": "visa-conditions-vevo-01",
+          "question": "What is VEVO?",
+          "answer": "VEVO is the online service that shows current visa details, including the visa held, expiry date, period of stay and visa conditions. Confirm how to access VEVO and what details it shows on the official check visa details and conditions page.",
+          "keywords": [
+            "vevo"
+          ],
+          "officialSource": {
+            "label": "Check visa details and conditions",
+            "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-02",
+          "question": "How do I check my visa conditions?",
+          "answer": "Visa conditions are shown on the grant letter and in VEVO. Confirm condition codes and meanings on the grant letter and the official VEVO guidance before relying on them. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "check",
+            "visa",
+            "conditions"
+          ],
+          "officialSource": {
+            "label": "Check visa details and conditions",
+            "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-03",
+          "question": "What is ImmiAccount used for?",
+          "answer": "ImmiAccount is used to apply online for visas and citizenship and for SkillSelect, and to manage an application after lodging. It is not used to apply for an ETA. Confirm what can be done after lodgement, including messages, status and documents, on the official ImmiAccount page.",
+          "keywords": [
+            "immiaccount",
+            "used"
+          ],
+          "officialSource": {
+            "label": "Applying online in ImmiAccount",
+            "href": "https://immi.homeaffairs.gov.au/help-support/applying-online-or-on-paper/online"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-04",
+          "question": "What happens if my visa expires?",
+          "answer": "It is unlawful to stay in Australia without a valid visa. If a visa has expired, the person needs to depart or apply for a Bridging visa E immediately. Confirm options on the official visa about to expire page and related bridging visa information if status is unclear.",
+          "keywords": [
+            "happens",
+            "visa",
+            "expires"
+          ],
+          "officialSource": {
+            "label": "Visa about to expire",
+            "href": "https://immi.homeaffairs.gov.au/visas/visa-about-to-expire"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-05",
+          "question": "Is there a ban for overstaying?",
+          "answer": "A re-entry ban may apply to people who overstay by more than 28 days. Confirm current overstay consequences on the official visa about to expire page before travelling again. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "there",
+            "ban",
+            "overstaying"
+          ],
+          "officialSource": {
+            "label": "Visa about to expire",
+            "href": "https://immi.homeaffairs.gov.au/visas/visa-about-to-expire"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-06",
+          "question": "Do I need to provide biometrics?",
+          "answer": "Biometrics are provided through VFS Global if Home Affairs asks for them. Instructions usually appear in ImmiAccount messages when a request is made. Confirm the current request and appointment steps on the official popular questions guidance before attending. This is general information, not immigration assistance.",
+          "keywords": [
+            "need",
+            "provide",
+            "biometrics"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-document-checklist-guide",
+            "title": "Visa document checklist guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-07",
+          "question": "Do my documents need to be translated?",
+          "answer": "Documents not in English need an English translation. NAATI translators are used for translations done in Australia. Confirm translation expectations on the official popular questions page before lodging. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "documents",
+            "need",
+            "be",
+            "translated"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-document-checklist-guide",
+            "title": "Visa document checklist guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-08",
+          "question": "Which police certificate is accepted for Australia?",
+          "answer": "Australian police certificates come from the Australian Federal Police. State and territory police certificates are not accepted. Confirm AFP Code settings and overseas police certificate rules on the official character and popular questions pages. This is general information, not immigration assistance.",
+          "keywords": [
+            "police",
+            "certificate",
+            "accepted",
+            "australia"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "visa-conditions-vevo-09",
+          "question": "Can Home Affairs speed up my application?",
+          "answer": "Home Affairs says it cannot expedite applications unless there is an urgent reason, such as for some Bridging visa or Resident Return visa requests, and cannot report on individual progress beyond the status in ImmiAccount. Confirm status only through ImmiAccount messages and the published processing times tools.",
+          "keywords": [
+            "home",
+            "affairs",
+            "speed",
+            "up"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-processing-times-guide",
+            "title": "Visa processing times guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "health-character",
+      "title": "Health and character questions answered",
+      "metaTitle": "Health & Character Visa Questions Answered | MinRosh",
+      "metaDescription": "Answers about health examinations, health waivers, the character requirement, visa cancellation on character grounds and police certificates.",
+      "intro": "Short answers about health and character requirements for Australian visas, linked to official Home Affairs pages.",
+      "guideHref": "/health-and-character-requirements-australia",
+      "guideTitle": "Health and character requirements",
+      "keywords": [
+        "health requirement visa australia",
+        "character requirement",
+        "police certificate australia",
+        "health waiver visa"
+      ],
+      "questions": [
+        {
+          "id": "health-character-01",
+          "question": "What is the health requirement for an Australian visa?",
+          "answer": "Applicants must be free from a disease or condition likely to result in significant cost to the Australian community or prejudice access to services in short supply. Family members not migrating might also need to meet it. Confirm current health settings and any linked family-member rules on the official health requirements page.",
+          "keywords": [
+            "health",
+            "requirement",
+            "australian",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Health requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-02",
+          "question": "Where do I have a visa medical examination?",
+          "answer": "In Australia, examinations are arranged through Bupa Medical Visa Services. Outside Australia, they are done by panel physicians. Confirm booking steps and panel arrangements on the official health examinations guidance before attending. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "have",
+            "visa",
+            "medical",
+            "examination"
+          ],
+          "officialSource": {
+            "label": "Health requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-03",
+          "question": "Which health examinations do I need?",
+          "answer": "Examinations depend on the visa, length of stay, tuberculosis risk and occupation. Confirm the examination table for the visa and stay length on the official what health examinations you need page. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "health",
+            "examinations",
+            "need"
+          ],
+          "officialSource": {
+            "label": "What health examinations you need",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/what-health-examinations-you-need"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-04",
+          "question": "How long are health examination results valid?",
+          "answer": "Health results are usually valid for 12 months, and a health undertaking for 6 months. Confirm validity periods on the official popular questions and health pages before relying on older results. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "long",
+            "health",
+            "examination",
+            "results"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-05",
+          "question": "Is there a health waiver?",
+          "answer": "A health waiver is available for some visa subclasses, but not where the applicant has active tuberculosis or is a public health threat. The applicant does not apply separately. Confirm which subclasses can be considered for a waiver on the official health waiver page.",
+          "keywords": [
+            "there",
+            "health",
+            "waiver"
+          ],
+          "officialSource": {
+            "label": "Health waivers",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/health-waiver"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-06",
+          "question": "What is the character requirement?",
+          "answer": "It is set out in section 501 of the Migration Act, and applicants must declare charges and convictions. Confirm declaration and police certificate expectations on the official character requirements page. This is general information, not immigration assistance. Always check the linked official source.",
+          "keywords": [
+            "character",
+            "requirement"
+          ],
+          "officialSource": {
+            "label": "Character requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/character"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-07",
+          "question": "When is a visa cancelled on character grounds?",
+          "answer": "Cancellation is mandatory where a person is serving a full-time prison sentence and has been sentenced to death, life imprisonment, or 12 months or more, or for certain child sex offences. The person has 28 days to request revocation. Confirm current character cancellation settings on the official character requirements page.",
+          "keywords": [
+            "visa",
+            "cancelled",
+            "character",
+            "grounds"
+          ],
+          "officialSource": {
+            "label": "Character requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/character"
+          },
+          "relatedGuide": {
+            "href": "/health-and-character-requirements-australia",
+            "title": "Health and character requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "health-character-08",
+          "question": "Which police certificates do I need?",
+          "answer": "Police certificates are usually required if the applicant is over 17 and lived in a listed country, including Australia, for at least 12 months in the past 10 years. Australian certificates must come from the AFP. Confirm country and time thresholds on the official character page before ordering certificates.",
+          "keywords": [
+            "police",
+            "certificates",
+            "need"
+          ],
+          "officialSource": {
+            "label": "Character requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/character"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-document-checklist-guide",
+            "title": "Visa document checklist guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "fees-processing-refusals",
+      "title": "Visa fees, processing times and refusals: questions answered",
+      "metaTitle": "Visa Fees, Processing Times & Refusals: Questions | MinRosh",
+      "metaDescription": "Answers about Australian visa fees, the onshore application charge, processing times, refunds, visa refusals and Administrative Review Tribunal review.",
+      "intro": "Short answers about costs, timing, refunds and review options, linked to official sources.",
+      "guideHref": "/australia-visa-fees-and-costs-guide",
+      "guideTitle": "Visa fees and costs guide",
+      "keywords": [
+        "australia visa fees",
+        "visa processing times australia",
+        "visa refused australia",
+        "art review visa refusal",
+        "visa refund australia"
+      ],
+      "questions": [
+        {
+          "id": "fees-processing-refusals-01",
+          "question": "Where can I check Australian visa fees?",
+          "answer": "Home Affairs publishes visa charges on each visa page and in its pricing table. Payment surcharges apply to some payment methods such as credit card and PayPal. Confirm current charges with the Visa Pricing Estimator and the relevant visa page before paying.",
+          "keywords": [
+            "check",
+            "australian",
+            "visa",
+            "fees"
+          ],
+          "officialSource": {
+            "label": "Current visa pricing",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-02",
+          "question": "What is the Onshore Application Charge?",
+          "answer": "From 28 November 2026, a new Onshore Application Charge applies to certain Family visa applications lodged in Australia, and the Student visa page says an extra Onshore Application Charge may apply to some Student visa applications made in Australia, in addition to the Visa Application Charge. Exemptions apply to some applicants.",
+          "keywords": [
+            "onshore",
+            "application",
+            "charge"
+          ],
+          "officialSource": {
+            "label": "Child visa 802",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/child-802"
+          },
+          "relatedGuide": {
+            "href": "/updates/onshore-application-charge-november-2026",
+            "title": "Onshore application charge (November 2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-03",
+          "question": "How long will my visa application take?",
+          "answer": "Processing times vary by visa and circumstances. Home Affairs publishes median processing times and a processing time guide tool, which is an indication only. Confirm the latest medians and guide-tool results on the official processing times page for the subclass.",
+          "keywords": [
+            "long",
+            "visa",
+            "application",
+            "take"
+          ],
+          "officialSource": {
+            "label": "Visa processing times",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-processing-times-guide",
+            "title": "Visa processing times guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-04",
+          "question": "Will I get a refund if my visa is refused?",
+          "answer": "Visa application charges are generally not refunded because an application was refused or unsuccessful. Refunds are available only in certain circumstances. Confirm refund circumstances on the official getting a refund page before assuming a refund is available. This is general information, not immigration assistance.",
+          "keywords": [
+            "get",
+            "refund",
+            "visa",
+            "refused"
+          ],
+          "officialSource": {
+            "label": "Getting a refund",
+            "href": "https://immi.homeaffairs.gov.au/change-in-situation/get-a-refund"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-05",
+          "question": "How will I be told if my visa is refused?",
+          "answer": "Grant and refusal notifications are sent through ImmiAccount. A refusal letter says whether review by the Administrative Review Tribunal is available. Confirm review rights and deadlines in the refusal letter itself, because they are case-specific. This is general information, not immigration assistance.",
+          "keywords": [
+            "be",
+            "told",
+            "visa",
+            "refused"
+          ],
+          "officialSource": {
+            "label": "Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-06",
+          "question": "Can I ask for a review of a visa refusal?",
+          "answer": "The Administrative Review Tribunal reviews some, but not all, visa decisions. Time limits are strict, are stated in the decision letter, and the Tribunal has no power to extend them. Confirm whether the decision is reviewable and the filing deadline on the ART immigration and citizenship page and in the letter.",
+          "keywords": [
+            "ask",
+            "review",
+            "visa",
+            "refusal"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-07",
+          "question": "How much does a Tribunal review cost?",
+          "answer": "The application fee for review of most migration decisions is $3,727. There is no fee for certain bridging visa decisions made while a person is in detention. Confirm current Tribunal fees on the ART page before lodging a review application.",
+          "keywords": [
+            "much",
+            "tribunal",
+            "review",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-08",
+          "question": "Can a no further stay waiver decision be reviewed?",
+          "answer": "No. A no further stay waiver decision is final and cannot be reviewed by the Administrative Review Tribunal. Confirm the finality of waiver outcomes on the official no further stay waiver page before requesting one. This is general information, not immigration assistance.",
+          "keywords": [
+            "no",
+            "further",
+            "stay",
+            "waiver"
+          ],
+          "officialSource": {
+            "label": "No further stay waiver",
+            "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/waivers-and-permissions/no-further-stay-waiver"
+          },
+          "relatedGuide": {
+            "href": "/updates/visitor-visa-no-further-stay-8503-2026",
+            "title": "Visitor visa 8503 update (2026)"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "fees-processing-refusals-09",
+          "question": "Where can I find registered migration agents?",
+          "answer": "The Office of the Migration Agents Registration Authority (OMARA) provides information about registered migration agents and the Code of Conduct. Confirm agent registration through OMARA before engaging immigration assistance. This is general information only. Always check the linked official source.",
+          "keywords": [
+            "find",
+            "registered",
+            "migration",
+            "agents"
+          ],
+          "officialSource": {
+            "label": "OMARA",
+            "href": "https://www.mara.gov.au/"
+          },
+          "relatedGuide": {
+            "href": "/about",
+            "title": "About"
           },
           "lastChecked": "1 Jan 2027"
         }
