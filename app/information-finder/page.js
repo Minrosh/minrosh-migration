@@ -153,6 +153,10 @@ export default async function AssessmentPage() {
           <Link href="/australian-visas-official-sources" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
             Australian visas hub
           </Link>
+          . Looking for short Q&amp;A with official links?{" "}
+          <Link href="/migration-questions" className="font-semibold text-brand-rose underline-offset-2 hover:underline">
+            Migration questions answered
+          </Link>
           .
         </p>
       </PremiumPageShell>

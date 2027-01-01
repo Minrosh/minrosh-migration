@@ -100,6 +100,22 @@ export default function SkilledMigrationPage() {
             related={[
           ...pageData.relatedGuides,
           {
+            href: "/skills-assessment-australia",
+            title: "Skills assessment Australia",
+          },
+          {
+            href: "/english-language-requirements-australian-visas",
+            title: "English language requirements",
+          },
+          {
+            href: "/state-nomination-australia",
+            title: "State nomination Australia",
+          },
+          {
+            href: "/migration-questions",
+            title: "Migration questions answered",
+          },
+          {
             href: "/migration-for-healthcare-workers-australia",
             title: "Migration for healthcare workers",
           },

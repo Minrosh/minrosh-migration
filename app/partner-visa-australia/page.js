@@ -79,6 +79,9 @@ export default function PartnerVisaPage() {
           ...pageData.relatedGuides,
           { href: "/partner-visa-820-801-guide", title: "Onshore 820/801 Guide" },
           { href: "/partner-visa-309-100-guide", title: "Offshore 309/100 Guide" },
+          { href: "/bridging-visas-australia", title: "Bridging visas Australia" },
+          { href: "/parent-visa-australia", title: "Parent visas Australia" },
+          { href: "/migration-questions", title: "Migration questions answered" },
           {
             href: "/australia-visa-processing-times-guide",
             title: "Processing Times",

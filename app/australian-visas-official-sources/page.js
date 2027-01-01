@@ -52,9 +52,14 @@ export default function AustralianVisasOfficialSourcesPage() {
           currentPath={guideData.path}
           related={[
             guideData.relatedService,
+            { href: "/migration-questions", title: "Migration questions answered" },
             { href: "/skilled-migration", title: "Skilled migration Australia" },
             { href: "/partner-visa-australia", title: "Partner visa Australia" },
             { href: "/student-visa-australia", title: "Student visa Australia" },
+            { href: "/temporary-graduate-visa-485", title: "Temporary Graduate 485" },
+            { href: "/bridging-visas-australia", title: "Bridging visas" },
+            { href: "/parent-visa-australia", title: "Parent visas" },
+            { href: "/australian-citizenship", title: "Australian citizenship" },
             { href: "/employer-sponsored-visas", title: "Employer-sponsored visas" },
             { href: "/visitor-visas", title: "Visitor visas" },
             { href: "/information-finder", title: "Official Information Finder" },

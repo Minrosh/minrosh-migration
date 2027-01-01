@@ -87,6 +87,32 @@ export default function UpdatesPage() {
         <NewsBoard initialNews={newsData} showHubCta={false} />
 
         <section className="content-section bento-hover">
+          <h2>Guides by topic</h2>
+          <p>
+            Evergreen explainers that sit alongside these news notes. Each guide links to official sources and related questions.
+          </p>
+          <div className="content-links">
+            {[
+              { path: "/migration-questions", title: "Migration questions answered" },
+              { path: "/bridging-visas-australia", title: "Bridging visas" },
+              { path: "/parent-visa-australia", title: "Parent visas" },
+              { path: "/temporary-graduate-visa-485", title: "Temporary Graduate 485" },
+              { path: "/working-holiday-visa-australia", title: "Working Holiday visas" },
+              { path: "/english-language-requirements-australian-visas", title: "English requirements" },
+              { path: "/skills-assessment-australia", title: "Skills assessment" },
+              { path: "/state-nomination-australia", title: "State nomination" },
+              { path: "/australian-citizenship", title: "Australian citizenship" },
+              { path: "/settling-in-australia-checklist", title: "Settling in Australia" },
+            ].map((guide) => (
+              <Link key={guide.path} href={guide.path} className="content-links__item">
+                <strong>{guide.title}</strong>
+                <span>Open guide</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="content-section bento-hover">
           <h2>Featured planning guides</h2>
           <p>
             Use these practical guides to plan budget, timing, and document themes discussed in public materials. Always verify on official sources.

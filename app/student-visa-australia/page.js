@@ -116,6 +116,18 @@ export default function StudentVisaPage() {
             related={[
           ...pageData.relatedGuides,
           {
+            href: "/temporary-graduate-visa-485",
+            title: "Temporary Graduate visa 485",
+          },
+          {
+            href: "/english-language-requirements-australian-visas",
+            title: "English language requirements",
+          },
+          {
+            href: "/migration-questions/graduate-visa-485",
+            title: "485 questions answered",
+          },
+          {
             href: "/student-migration-over-25-australia",
             title: "Student visa topics for applicants over 25",
           },

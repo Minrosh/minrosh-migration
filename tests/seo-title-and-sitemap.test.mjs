@@ -104,7 +104,7 @@ describe("public sitemap routes", () => {
       expect(routes).toContain(path);
     }
     expect(articleRoutes.length).toBe(10);
-    expect(routes.length).toBe(50);
+    expect(routes.length).toBe(66);
   });
 
   it("does not stamp static routes with the current time", () => {

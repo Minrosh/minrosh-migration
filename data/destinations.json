@@ -5,17 +5,17 @@
     "metaTitle": "Australia migration hub | visas & pathways",
     "metaDescription": "Australian visa pathways with official Home Affairs links. General info on skilled, student, family, and employer-sponsored routes.",
     "headline": "Australia migration hub",
-    "intro": "Australia\u2019s visa system covers skilled points-tested visas, employer sponsorship, study routes, partner and family visas, and visitor options. Rules change with government policy, so always confirm current criteria on the Department of Home Affairs website before making decisions.",
+    "intro": "Australia’s visa system covers skilled points-tested visas, employer sponsorship, study routes, partner and family visas, and visitor options. Rules change with government policy, so always confirm current criteria on the Department of Home Affairs website before making decisions.",
     "officialLinks": [
       {
-        "label": "Department of Home Affairs \u2014 visa listing",
+        "label": "Department of Home Affairs — visa listing",
         "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
       }
     ],
     "sections": [
       {
         "title": "Skilled and points-tested pathways",
-        "body": "Skilled migration usually starts with occupation fit, skills assessment, English evidence, and an Expression of Interest where applicable. Subclass 189, 190, and 491 each have different nomination and residence obligations. Competitiveness depends on points, occupation ceilings, and invitation rounds\u2014not only the legal minimum threshold.",
+        "body": "Skilled migration usually starts with occupation fit, skills assessment, English evidence, and an Expression of Interest where applicable. Subclass 189, 190, and 491 each have different nomination and residence obligations. Competitiveness depends on points, occupation ceilings, and invitation rounds—not only the legal minimum threshold.",
         "bullets": [
           "Plan skills assessment and English timing before committing to a lodgement sequence",
           "Compare independent, state-nominated, and regional options for your occupation",
@@ -57,6 +57,18 @@
       {
         "href": "/employer-sponsored-visas",
         "title": "Employer-sponsored visas"
+      },
+      {
+        "href": "/settling-in-australia-checklist",
+        "title": "Settling in Australia checklist"
+      },
+      {
+        "href": "/australian-citizenship",
+        "title": "Australian citizenship"
+      },
+      {
+        "href": "/migration-questions",
+        "title": "Migration questions answered"
       }
     ]
   },
@@ -64,19 +76,19 @@
     "slug": "new-zealand",
     "name": "New Zealand",
     "metaTitle": "New Zealand migration hub | visa planning | MinRosh Migration",
-    "metaDescription": "New Zealand visa planning with links to Immigration New Zealand\u2019s find-a-visa tool. General guidance on study, work, and residence pathways\u2014not legal advice.",
+    "metaDescription": "New Zealand visa planning with links to Immigration New Zealand’s find-a-visa tool. General guidance on study, work, and residence pathways—not legal advice.",
     "headline": "New Zealand migration hub",
-    "intro": "New Zealand\u2019s immigration system is structured around specific visa categories, each with its own criteria and application process. Use Immigration New Zealand\u2019s official tools to identify which visa types might match your situation, then seek tailored advice for your circumstances.",
+    "intro": "New Zealand’s immigration system is structured around specific visa categories, each with its own criteria and application process. Use Immigration New Zealand’s official tools to identify which visa types might match your situation, then seek tailored advice for your circumstances.",
     "officialLinks": [
       {
-        "label": "Immigration New Zealand \u2014 find a visa",
+        "label": "Immigration New Zealand — find a visa",
         "href": "https://www.immigration.govt.nz/process-to-apply/find-a-visa-tool/"
       }
     ],
     "sections": [
       {
         "title": "How to approach NZ visa selection",
-        "body": "Start by clarifying your immediate goal\u2014short visit, study, skilled work, partnership, or residence\u2014and your timeline. The find-a-visa tool helps narrow categories; from there, read the official instructions for the visa you are considering.",
+        "body": "Start by clarifying your immediate goal—short visit, study, skilled work, partnership, or residence—and your timeline. The find-a-visa tool helps narrow categories; from there, read the official instructions for the visa you are considering.",
         "bullets": [
           "Confirm passport, health, and character requirements for your category",
           "Gather employment or study offers where the visa depends on them",
@@ -108,12 +120,12 @@
     "slug": "canada",
     "name": "Canada",
     "metaTitle": "Canada migration hub | IRCC visa planning",
-    "metaDescription": "Canada immigration and visit planning with IRCC references. General guidance on entry requirements \u2014 not immigration assistance.",
+    "metaDescription": "Canada immigration and visit planning with IRCC references. General guidance on entry requirements — not immigration assistance.",
     "headline": "Canada migration hub",
-    "intro": "Canada\u2019s immigration services are delivered through IRCC, with distinct programs for visitors, students, workers, and permanent residence. Entry rules can depend on your nationality, purpose of travel, and documents such as an eTA or visa.",
+    "intro": "Canada’s immigration services are delivered through IRCC, with distinct programs for visitors, students, workers, and permanent residence. Entry rules can depend on your nationality, purpose of travel, and documents such as an eTA or visa.",
     "officialLinks": [
       {
-        "label": "Canada.ca \u2014 visit Canada entry requirements",
+        "label": "Canada.ca — visit Canada entry requirements",
         "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html"
       }
     ],
@@ -131,7 +143,7 @@
         "title": "Using official sources",
         "body": "IRCC publishes the authoritative eligibility tools and document checklists. Use them to validate assumptions before you invest in language tests or educational credential assessments.",
         "bullets": [
-          "Use IRCC\u2019s own questionnaires for visit and transit needs",
+          "Use IRCC’s own questionnaires for visit and transit needs",
           "Track processing time notices and form editions",
           "Keep biometrics and medical exam requirements in mind"
         ]
@@ -152,12 +164,12 @@
     "slug": "united-kingdom",
     "name": "United Kingdom",
     "metaTitle": "UK migration hub | visas & immigration",
-    "metaDescription": "UK visa and immigration planning with GOV.UK links. General information on work, study, and family routes \u2014 not legal advice.",
+    "metaDescription": "UK visa and immigration planning with GOV.UK links. General information on work, study, and family routes — not legal advice.",
     "headline": "United Kingdom migration hub",
     "intro": "The UK visa system includes visitor, study, work, and family routes, each governed by the Immigration Rules. GOV.UK is the primary place to confirm which visa matches your situation and what evidence you will need.",
     "officialLinks": [
       {
-        "label": "GOV.UK \u2014 visas and immigration",
+        "label": "GOV.UK — visas and immigration",
         "href": "https://www.gov.uk/browse/visas-immigration"
       }
     ],

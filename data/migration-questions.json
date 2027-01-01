@@ -1,0 +1,1389 @@
+{
+  "hub": {
+    "path": "/migration-questions",
+    "metaTitle": "Migration Questions Answered | Australian Visa & Citizenship FAQs | MinRosh Migration",
+    "metaDescription": "Plain-English answers to common Australian migration questions, each linked to the official government source.",
+    "title": "Migration questions answered",
+    "intro": "Find plain-English answers to common questions about Australian visas, citizenship, English tests, skills assessments and settling in. Each answer summarises publicly available official information and links to the government page, where the current rules are published. This is general information, not immigration assistance.",
+    "mostAsked": [
+      {
+        "question": "How do I become an Australian citizen?",
+        "topicSlug": "citizenship",
+        "href": "/migration-questions/citizenship"
+      },
+      {
+        "question": "What IELTS score is competent English?",
+        "topicSlug": "english-tests",
+        "href": "/migration-questions/english-tests"
+      },
+      {
+        "question": "What is a skills assessment?",
+        "topicSlug": "skills-assessment-and-occupations",
+        "href": "/migration-questions/skills-assessment-and-occupations"
+      },
+      {
+        "question": "What is the difference between bridging visas A, B, C and E?",
+        "topicSlug": "bridging-visas",
+        "href": "/migration-questions/bridging-visas"
+      },
+      {
+        "question": "How long does a parent visa take?",
+        "topicSlug": "parent-and-family-visas",
+        "href": "/migration-questions/parent-and-family-visas"
+      },
+      {
+        "question": "What is the age limit for the 485 visa?",
+        "topicSlug": "graduate-visa-485",
+        "href": "/migration-questions/graduate-visa-485"
+      },
+      {
+        "question": "What is the residence requirement for citizenship?",
+        "topicSlug": "citizenship",
+        "href": "/migration-questions/citizenship"
+      },
+      {
+        "question": "Are online or at-home English tests accepted?",
+        "topicSlug": "english-tests",
+        "href": "/migration-questions/english-tests"
+      },
+      {
+        "question": "How long is a skills assessment valid?",
+        "topicSlug": "skills-assessment-and-occupations",
+        "href": "/migration-questions/skills-assessment-and-occupations"
+      },
+      {
+        "question": "Can I work on a bridging visa?",
+        "topicSlug": "bridging-visas",
+        "href": "/migration-questions/bridging-visas"
+      },
+      {
+        "question": "What is the balance of family test?",
+        "topicSlug": "parent-and-family-visas",
+        "href": "/migration-questions/parent-and-family-visas"
+      },
+      {
+        "question": "How long can I stay on a 485 visa?",
+        "topicSlug": "graduate-visa-485",
+        "href": "/migration-questions/graduate-visa-485"
+      }
+    ],
+    "officialPages": [
+      {
+        "label": "Home Affairs — Popular questions",
+        "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+      },
+      {
+        "label": "Home Affairs — Partner visa FAQ",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/partner-visa-frequently-asked-questions"
+      }
+    ]
+  },
+  "topics": [
+    {
+      "slug": "citizenship",
+      "title": "Citizenship questions answered",
+      "metaTitle": "Australian Citizenship Questions Answered | MinRosh Migration",
+      "metaDescription": "Plain-English answers about Australian citizenship by conferral, residence, the test, fees, ceremonies and processing, each linked to Home Affairs.",
+      "intro": "These answers summarise how Home Affairs describes Australian citizenship by conferral for permanent residents and eligible New Zealand citizens. Each answer links to the official page where the current rules are published. This is general information, not immigration assistance.",
+      "guideHref": "/australian-citizenship",
+      "guideTitle": "Australian citizenship guide",
+      "keywords": [
+        "citizenship",
+        "citizenship test",
+        "citizenship by conferral",
+        "pr to citizenship",
+        "australian citizenship"
+      ],
+      "questions": [
+        {
+          "id": "q-158",
+          "question": "How do I become an Australian citizen?",
+          "answer": "Home Affairs describes citizenship by conferral as a common way to become an Australian citizen. A person generally needs to be a permanent resident, or an eligible New Zealand citizen holding a Special Category visa, and meet published criteria before applying. At the time of applying and at decision, the applicant must be living in Australia and hold an Australian permanent visa, or be an eligible New Zealand citizen. Separate information is published for people aged 17 or under, aged 60 or over, and people with an incapacity. Confirm current rules on the official page.",
+          "keywords": [
+            "become citizen",
+            "citizenship by conferral"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-159",
+          "question": "What is the residence requirement for citizenship?",
+          "answer": "On the day of applying, the general residence requirement on the Home Affairs page means the person must have lived in Australia on a valid visa for the last 4 years; held a permanent visa or Special Category visa for the last 12 months; spent no more than 12 months outside Australia in the last 4 years; and spent no more than 90 days outside Australia in the last 12 months. Other pathways include the special residence requirement and the defence service requirement. A child under 16 included in a parent's application does not need to meet the residence requirement, but must be a permanent resident.",
+          "keywords": [
+            "residence requirement",
+            "citizenship residence",
+            "4 years"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-160",
+          "question": "How many questions are in the citizenship test and what is the pass mark?",
+          "answer": "Home Affairs says the citizenship test has 20 multiple-choice questions and takes 45 minutes. To pass, the applicant must answer all 5 Australian values questions correctly and score at least 15 out of 20 (75%) overall. There is no extra cost to sit the test; the application fee includes it. Preparation resources named by Home Affairs include the booklet Australian Citizenship: Our Common Bond and the official practice test. Always check the official test page for the current description.",
+          "keywords": [
+            "citizenship test",
+            "pass mark",
+            "20 questions"
+          ],
+          "officialSource": {
+            "label": "Learn about the citizenship test",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/learn-about-citizenship-interview-and-test/learn-about-citizenship-test"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-161",
+          "question": "Who has to sit the citizenship test?",
+          "answer": "Most applicants aged 18 to 59 on the day Home Affairs receives the application generally need to sit the test, according to the official citizenship test page. People who generally do not need to sit the test include those aged 17 or younger or 60 or over when they apply, and people with a permanent or enduring incapacity. They may have an interview instead. Passing the test shows a basic knowledge of English, an understanding of citizenship, knowledge of Australia and its responsibilities and privileges, and a commitment to Australian values, as described on the permanent resident citizenship page.",
+          "keywords": [
+            "who sits citizenship test",
+            "test age",
+            "exempt from test"
+          ],
+          "officialSource": {
+            "label": "Learn about the citizenship test",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/learn-about-citizenship-interview-and-test/learn-about-citizenship-test"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-162",
+          "question": "How do I prepare for the citizenship test?",
+          "answer": "Home Affairs names preparation resources for the citizenship test, including the booklet Australian Citizenship: Our Common Bond, which is available in 40 community languages, and the official practice test. The prepare-for-test page explains how to use those materials. There is no extra cost to sit the test; it is included in the application fee. This page summarises publicly available information only. Use the official prepare-for-test page for the current study materials and practice options.",
+          "keywords": [
+            "prepare citizenship test",
+            "Our Common Bond",
+            "practice test"
+          ],
+          "officialSource": {
+            "label": "Prepare for the citizenship test",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/test-and-interview/prepare-for-test"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-163",
+          "question": "How long does a citizenship application take?",
+          "answer": "As published on the official permanent resident citizenship page, checked 1 January 2027, Home Affairs states that 75% of applications are processed in 13 months and 90% in 16 months, usually counted from lodgement to ceremony. Processing figures change, so confirm the current statement on the official page. Home Affairs cannot approve an application while the applicant is outside Australia. Permanent residents who travel may need a Resident Return visa. This is general information only.",
+          "keywords": [
+            "citizenship processing time",
+            "how long citizenship"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-164",
+          "question": "How much does citizenship cost?",
+          "answer": "As published on the official page, checked 1 January 2027: citizenship costs AUD 285 for applicants aged 18 to 59 who must sit the test (AUD 40 for some concession card holders). It costs AUD 180 for applicants aged 16 or 17 who are not required to sit the test. There is no extra charge to include children under 16 on a parent's form. The page notes that citizenship fees usually increase on 1 July each year. Confirm current fees on the official page before applying.",
+          "keywords": [
+            "citizenship cost",
+            "citizenship fee",
+            "AUD 285"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-165",
+          "question": "When will my citizenship ceremony be?",
+          "answer": "Home Affairs says invitations are sent about four weeks before the ceremony, from the local council or Home Affairs. People cannot choose where and when to attend. People who must attend include those who were 16 or older when they applied. Children under 16 do not have to attend. If the person does not attend a ceremony within 12 months of approval, the approval may be cancelled unless there is an acceptable reason with evidence. Bring the invitation and one form of photo identification.",
+          "keywords": [
+            "citizenship ceremony",
+            "ceremony invitation"
+          ],
+          "officialSource": {
+            "label": "Citizenship ceremony",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/ceremony"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-166",
+          "question": "When do I become a citizen?",
+          "answer": "For most people, making the Australian citizenship pledge of commitment at a ceremony is a legal requirement and the final step. Home Affairs states that a person becomes a citizen when they make the pledge. After attending the ceremony and making the pledge, a person can apply for an Australian passport. The citizenship certificate is evidence of citizenship. New citizens aged 16 and over receive electoral enrolment information at the ceremony. Confirm the current ceremony process on the official pages.",
+          "keywords": [
+            "when become citizen",
+            "pledge",
+            "ceremony"
+          ],
+          "officialSource": {
+            "label": "Citizenship ceremony",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/ceremony"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-167",
+          "question": "Can I include my children in my citizenship application?",
+          "answer": "Home Affairs says there is no extra charge to include children under 16 on a parent's citizenship form. A child under 16 included in a parent's application does not need to meet the residence requirement, but must be a permanent resident. Children under 16 do not have to attend the ceremony. People who must attend include those who were 16 or older when they applied. Confirm how to include children and what documents are needed on the official permanent resident citizenship page.",
+          "keywords": [
+            "children citizenship",
+            "include children",
+            "under 16"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-168",
+          "question": "Are New Zealand citizens treated as permanent residents for citizenship?",
+          "answer": "Yes, according to the Home Affairs permanent resident citizenship page: New Zealand citizens who hold a Special Category visa (SCV) are considered permanent residents for citizenship purposes. At the time of applying and at decision, the applicant must be living in Australia and hold an Australian permanent visa, or be an eligible New Zealand citizen. Residence and other published criteria still apply as described on that page. This is a summary of official information only; check the current page for full detail.",
+          "keywords": [
+            "New Zealand citizen",
+            "SCV",
+            "Special Category visa"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-169",
+          "question": "Can I travel while my citizenship application is being processed?",
+          "answer": "Home Affairs cannot approve a citizenship application while the applicant is outside Australia. Permanent residents who travel may need a Resident Return visa to return. A bridging visa cannot be used while waiting for a citizenship application to be decided. Plan travel carefully and read the official citizenship and Resident Return visa pages before leaving Australia. This answer restates publicly available information only and is not travel or eligibility advice.",
+          "keywords": [
+            "travel citizenship application",
+            "Resident Return visa",
+            "outside Australia"
+          ],
+          "officialSource": {
+            "label": "Become a citizen — permanent resident",
+            "href": "https://immi.homeaffairs.gov.au/citizenship/become-a-citizen/permanent-resident"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-170",
+          "question": "How do I check my citizenship application status?",
+          "answer": "Home Affairs publishes guidance on checking application progress under its Popular questions help pages. Citizenship applicants generally use their ImmiAccount or the contact options described on the official site for status updates. Processing is often measured from lodgement through to ceremony for many conferral applications. Exact status tools and wording can change, so use the official Popular questions page and your ImmiAccount for the current method. This is general information only.",
+          "keywords": [
+            "citizenship status",
+            "check application",
+            "ImmiAccount"
+          ],
+          "officialSource": {
+            "label": "Home Affairs — Popular questions",
+            "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+          },
+          "relatedGuide": {
+            "href": "/australian-citizenship",
+            "title": "Australian citizenship guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "english-tests",
+      "title": "English test questions answered",
+      "metaTitle": "English Test Questions for Australian Visas | MinRosh Migration",
+      "metaDescription": "Answers about IELTS, PTE, TOEFL, competent English and online test rules for Australian visas, linked to official Home Affairs pages.",
+      "intro": "Home Affairs describes English in levels and publishes which tests and scores apply. These answers restate the official English pages in plain English and link to the source. Confirm the level required on the relevant visa page.",
+      "guideHref": "/english-language-requirements-australian-visas",
+      "guideTitle": "English language requirements guide",
+      "keywords": [
+        "IELTS",
+        "PTE",
+        "competent English",
+        "English test",
+        "TOEFL",
+        "OET"
+      ],
+      "questions": [
+        {
+          "id": "q-38",
+          "question": "Which English tests are accepted for Australian visas?",
+          "answer": "For tests taken on or after 7 August 2025 at a secure test centre, Home Affairs accepts Cambridge C1 Advanced; CELPIP General; IELTS Academic and IELTS General Training (including One Skill Retake); LANGUAGECERT Academic; Michigan English Test (including Single Section Retake); OET; PTE Academic; and TOEFL iBT. For TOEFL iBT, the applicant must select Taking TOEFL for Australia when registering. Tests delivered completely online are not accepted. Results from tests taken on or before 6 August 2025 may be used until 6 August 2028 inclusive, depending on the visa.",
+          "keywords": [
+            "accepted English tests",
+            "IELTS",
+            "PTE",
+            "TOEFL"
+          ],
+          "officialSource": {
+            "label": "English language requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-39",
+          "question": "What IELTS score is competent English?",
+          "answer": "For tests taken on or after 7 August 2025, Home Affairs lists competent English for IELTS Academic or General Training as a score of at least 6 in each component. Competent English can also be shown with a valid passport from Canada, New Zealand, the Republic of Ireland, the United Kingdom or the United States. Points-tested skilled visas generally require at least competent English at the time of invitation. Scores differ for tests taken on or before 6 August 2025. Check the official competent English page for the table that matches your test date.",
+          "keywords": [
+            "IELTS competent",
+            "IELTS 6",
+            "competent English"
+          ],
+          "officialSource": {
+            "label": "Competent English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-40",
+          "question": "What PTE score is competent English?",
+          "answer": "For PTE Academic tests taken on or after 7 August 2025, Home Affairs lists competent English as at least Listening 47, Reading 48, Writing 51 and Speaking 54. These are minimum scores in each component. Scores differ for tests taken on or before 6 August 2025. Competent English can also be shown with certain passports instead of a test result. Always confirm the current score table on the official competent English page, because visa pages say which English level applies.",
+          "keywords": [
+            "PTE competent",
+            "PTE Academic",
+            "PTE score"
+          ],
+          "officialSource": {
+            "label": "Competent English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-41",
+          "question": "What IELTS score is proficient English?",
+          "answer": "For tests taken on or after 7 August 2025, Home Affairs lists proficient English for IELTS Academic or General Training as a score of at least 7 in each component. On the current points table, proficient English scores 10 points. Scores differ for tests taken on or before 6 August 2025. A new points test begins on 1 July 2027 and will reward stronger English. Confirm the matching score table and points rules on the official proficient English and points-table pages.",
+          "keywords": [
+            "IELTS proficient",
+            "IELTS 7",
+            "proficient English"
+          ],
+          "officialSource": {
+            "label": "Proficient English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/proficient-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-42",
+          "question": "What IELTS score is superior English?",
+          "answer": "For tests taken on or after 7 August 2025, Home Affairs lists superior English for IELTS Academic or General Training as a score of at least 8 in each component. On the current points table, superior English scores 20 points. Scores differ for tests taken on or before 6 August 2025. The 1 July 2027 points test changes how English is rewarded. Check the official superior English page for the score table that matches your test date, and the points table for how points are currently awarded.",
+          "keywords": [
+            "IELTS superior",
+            "IELTS 8",
+            "superior English"
+          ],
+          "officialSource": {
+            "label": "Superior English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/superior-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-43",
+          "question": "What is functional English?",
+          "answer": "Functional English is one of five English levels Home Affairs lists: Functional, Vocational, Competent, Proficient and Superior. For tests taken on or after 7 August 2025, functional English for IELTS is described as an average band of at least 4.5, and for PTE Academic an overall score of at least 24. Functional English can also be shown through certain English-language study, for example a degree, diploma or trade certificate requiring at least 2 years of full-time study with all instruction in English. Test scores for functional English must be from the 12 months before the visa application.",
+          "keywords": [
+            "functional English",
+            "English levels"
+          ],
+          "officialSource": {
+            "label": "Functional English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/functional-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-44",
+          "question": "Are online or at-home English tests accepted?",
+          "answer": "No. Home Affairs states that tests delivered completely online (remote-proctored or at-home) are not accepted. Examples named include IELTS Online, OET@Home, CELPIP Online, LANGUAGECERT Academic Online, MET Digital (at home) and TOEFL iBT Home Edition. Accepted tests taken on or after 7 August 2025 must be at a secure test centre. Always confirm the current list of accepted and not-accepted formats on the official English language requirements page before booking a test.",
+          "keywords": [
+            "online English test",
+            "at-home test",
+            "remote-proctored"
+          ],
+          "officialSource": {
+            "label": "English language requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-45",
+          "question": "How long is an English test result valid?",
+          "answer": "Validity depends on the English level and the visa. For competent English, Home Affairs says test scores must have been achieved in the 3 years before the visa application, depending on the visa subclass. For functional English, test scores must be from the 12 months before the visa application. The Temporary Graduate visa (485) has its own minimum scores and requires the test within the 12 months before applying. Check the English page for your level and the relevant visa page for the exact timing rule.",
+          "keywords": [
+            "English test validity",
+            "how long valid",
+            "3 years"
+          ],
+          "officialSource": {
+            "label": "Competent English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-46",
+          "question": "Do UK, US, Canadian, NZ or Irish passport holders need an English test?",
+          "answer": "For competent English, Home Affairs says a person can show they are a citizen holding a valid passport from Canada, New Zealand, the Republic of Ireland, the United Kingdom or the United States. Student visa (500) English exemptions are listed separately on the student visa page, including citizens of those countries and certain courses. The Temporary Graduate visa (485) also allows passport holders from the UK, USA, Canada, NZ or Ireland to use their passport as English evidence. Always confirm which exemption, if any, applies on the relevant visa page.",
+          "keywords": [
+            "passport English exemption",
+            "UK passport",
+            "Irish passport"
+          ],
+          "officialSource": {
+            "label": "Competent English",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-47",
+          "question": "Do I need English evidence for a student visa?",
+          "answer": "Student visa (subclass 500) English requirements and exemptions are set out on the official student visa page. Home Affairs lists exemptions such as citizens of the UK, USA, Canada, NZ or Republic of Ireland, and certain courses. Where a test is required, the accepted tests and scores depend on the rules published for that visa. Confirm the current English evidence options, exemptions and any related Genuine Student settings on the official student visa page before you lodge.",
+          "keywords": [
+            "student visa English",
+            "500 English",
+            "English exemption"
+          ],
+          "officialSource": {
+            "label": "Student visa (subclass 500)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-48",
+          "question": "What changed with English tests on 7 August 2025?",
+          "answer": "The approved English tests changed on 7 August 2025. From that date, Home Affairs accepts a revised set of secure test-centre products, including Cambridge C1 Advanced, CELPIP General, IELTS Academic and General Training, LANGUAGECERT Academic, Michigan English Test, OET, PTE Academic and TOEFL iBT with Taking TOEFL for Australia selected. Completely online tests are not accepted. Results from tests taken on or before 6 August 2025 may be used until 6 August 2028 inclusive, depending on the visa. Score tables also differ by test date.",
+          "keywords": [
+            "7 August 2025",
+            "English test changes",
+            "approved tests"
+          ],
+          "officialSource": {
+            "label": "English language requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-49",
+          "question": "What is the TOEFL 'Taking TOEFL for Australia' option?",
+          "answer": "For TOEFL iBT tests that Home Affairs accepts for Australian visas, the official English language page says the applicant must select Taking TOEFL for Australia when registering. That option is part of using TOEFL iBT for Australian visa purposes after the 7 August 2025 test changes. Completely online TOEFL iBT Home Edition results are not accepted. Confirm registration steps and the score table that matches your test date on the official Home Affairs English language pages before you book.",
+          "keywords": [
+            "TOEFL Australia",
+            "Taking TOEFL for Australia",
+            "TOEFL iBT"
+          ],
+          "officialSource": {
+            "label": "English language requirements",
+            "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+          },
+          "relatedGuide": {
+            "href": "/english-language-requirements-australian-visas",
+            "title": "English language requirements guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "skills-assessment-and-occupations",
+      "title": "Skills assessment and occupation questions answered",
+      "metaTitle": "Skills Assessment & Occupation List Questions | MinRosh Migration",
+      "metaDescription": "Answers about skills assessments, assessing authorities, validity, CSOL and ANZSCO for Australian migration, linked to Home Affairs.",
+      "intro": "A skills assessment checks whether a person's skills meet the standard for an occupation. These answers summarise the official Home Affairs skills assessment and occupation list pages. Always confirm the assessing authority for your occupation on the combined list.",
+      "guideHref": "/skills-assessment-australia",
+      "guideTitle": "Skills assessment guide",
+      "keywords": [
+        "skills assessment",
+        "ANZSCO",
+        "CSOL",
+        "VETASSESS",
+        "ACS",
+        "occupation list"
+      ],
+      "questions": [
+        {
+          "id": "q-28",
+          "question": "What is a skills assessment?",
+          "answer": "Home Affairs explains that skills assessments are issued by relevant skills assessing authorities. An assessing authority is an organisation that checks whether a person's skills meet the standards it sets for working in an occupation. Each assessing authority has its own procedures, timeframes and charges. Home Affairs can only accept a skills assessment issued by the relevant assessing authority. Find the assessing authority for an occupation on the combined list of eligible skilled occupations.",
+          "keywords": [
+            "skills assessment",
+            "what is skills assessment"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-29",
+          "question": "Who assesses my skills for Australian migration?",
+          "answer": "The combined list of eligible skilled occupations shows the assessing authority for each occupation. Authorities named on that list include VETASSESS, Trades Recognition Australia, the Australian Computer Society, Engineers Australia, ANMAC, the Medical Board of Australia, AITSL, CPA Australia, Chartered Accountants Australia and New Zealand, and the Institute of Public Accountants. Some occupations list more than one authority. Home Affairs can only accept a skills assessment issued by the relevant assessing authority for the nominated occupation.",
+          "keywords": [
+            "assessing authority",
+            "VETASSESS",
+            "ACS",
+            "who assesses"
+          ],
+          "officialSource": {
+            "label": "Skilled occupation list",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-30",
+          "question": "How long is a skills assessment valid?",
+          "answer": "Home Affairs states that if no validity period is shown on the assessment, it is valid for 3 years from the date of issue. If the stated period is less than 3 years, that period applies. If it is more than 3 years, it is valid for 3 years from the date of assessment. For points-tested visas, a suitable skills assessment must be valid at invitation, and Home Affairs also accepts a suitable assessment obtained within the 60-day invitation period. Confirm wording on the official skills assessment page.",
+          "keywords": [
+            "skills assessment validity",
+            "3 years",
+            "how long valid"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-31",
+          "question": "Is a 485 provisional skills assessment accepted for a points-tested visa?",
+          "answer": "No. Home Affairs states that a provisional skills assessment issued for a subclass 485 application is not a suitable skills assessment for a points-tested visa. Points-tested skilled visas that need a suitable skills assessment include the 189 Points-tested stream, 190, 489 Invited Pathway and 491. A suitable assessment must have been obtained by the time the person is invited to apply, and must be valid at invitation. Check the official skills assessment page for the current wording.",
+          "keywords": [
+            "485 provisional assessment",
+            "points-tested",
+            "suitable skills assessment"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-32",
+          "question": "What counts as a skills assessment for doctors?",
+          "answer": "For doctors, Home Affairs says evidence of full registration from AHPRA is a suitable skills assessment. For solicitors, evidence of admission to practice in the relevant state or territory is accepted. Other occupations use the assessing authority named on the combined skilled occupation list. Each assessing authority still has its own procedures, timeframes and charges where an authority assessment is required. Confirm the occupation entry and any caveats on the official skilled occupation list.",
+          "keywords": [
+            "doctors skills assessment",
+            "AHPRA",
+            "Medical Board"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-33",
+          "question": "What is ANZSCO?",
+          "answer": "ANZSCO describes the skill level of jobs and the qualifications or experience needed. The combined list of eligible skilled occupations gives the ANZSCO code for each occupation, any caveats, whether the occupation is on the CSOL, MLTSSL, STSOL or ROL, and the assessing authority. Home Affairs uses two ANZSCO versions depending on the visa. The list applies to visas including 186, 189 Points-tested, 190, 407, 482 Core Skills stream, 485, 491 and 494. Use the official occupation list to look up a code.",
+          "keywords": [
+            "ANZSCO",
+            "occupation code",
+            "skill level"
+          ],
+          "officialSource": {
+            "label": "Skilled occupation list",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-34",
+          "question": "What is the Core Skills Occupation List (CSOL)?",
+          "answer": "The combined list of eligible skilled occupations shows whether an occupation is on the CSOL, MLTSSL, STSOL or ROL, along with the ANZSCO code, any caveats and the assessing authority. The CSOL is one of the lists Home Affairs uses for certain skilled and employer sponsored pathways, including the 482 Core Skills stream. Exact visa eligibility still depends on the visa page and the occupation entry. Look up the occupation on the official combined list rather than relying on an unofficial table.",
+          "keywords": [
+            "CSOL",
+            "Core Skills Occupation List",
+            "occupation list"
+          ],
+          "officialSource": {
+            "label": "Skilled occupation list",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-35",
+          "question": "What is the difference between the MLTSSL, STSOL and ROL?",
+          "answer": "Home Affairs publishes a combined list of eligible skilled occupations that shows whether each occupation appears on the CSOL, MLTSSL, STSOL or ROL. Those list labels help identify which visas and streams an occupation may relate to, together with ANZSCO codes, caveats and assessing authorities. The same combined list applies to visas including 186, 189 Points-tested, 190, 407, 482 Core Skills stream, 485, 491 and 494. Check the occupation entry and the relevant visa page for how a list label is used.",
+          "keywords": [
+            "MLTSSL",
+            "STSOL",
+            "ROL",
+            "occupation lists"
+          ],
+          "officialSource": {
+            "label": "Skilled occupation list",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-36",
+          "question": "Which visas need a skills assessment?",
+          "answer": "Applicants for the points-tested skilled visas must have a suitable skills assessment for their nominated occupation: 189 Points-tested stream, 190, 489 Invited Pathway and 491. Employer sponsored visas have different rules. For example, the 186 Temporary Residence Transition and Labour Agreement streams do not require a skills assessment (see the official page for each stream). The combined occupation list also notes visas that use listed occupations, including 186, 407, 482 Core Skills, 485 and 494. Confirm each visa page.",
+          "keywords": [
+            "which visas skills assessment",
+            "189",
+            "190",
+            "491"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-37",
+          "question": "How much does a skills assessment cost?",
+          "answer": "Home Affairs does not set a single skills assessment fee. Each assessing authority has its own procedures, timeframes and charges. Costs therefore depend on the authority named for the occupation on the combined skilled occupation list, and on the type of assessment requested. Check the relevant assessing authority's published fee schedule, and confirm that Home Affairs will only accept an assessment from the authority listed for that occupation. This answer does not invent fee amounts.",
+          "keywords": [
+            "skills assessment cost",
+            "assessment fees"
+          ],
+          "officialSource": {
+            "label": "Skills assessment",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment"
+          },
+          "relatedGuide": {
+            "href": "/skills-assessment-australia",
+            "title": "Skills assessment guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "bridging-visas",
+      "title": "Bridging visa questions answered",
+      "metaTitle": "Bridging Visa Questions: BVA, BVB, BVC & BVE | MinRosh Migration",
+      "metaDescription": "Answers about Bridging visas A, B, C and E, work rights, travel and the December 2026 change, linked to Home Affairs.",
+      "intro": "Bridging visas can keep a person lawful in Australia while another visa matter is decided. These answers summarise the official subclass pages and note the December 2026 validity change. Check your grant letter and VEVO for conditions.",
+      "guideHref": "/bridging-visas-australia",
+      "guideTitle": "Bridging visas guide",
+      "keywords": [
+        "bridging visa",
+        "BVA",
+        "BVB",
+        "BVC",
+        "BVE",
+        "bridging visa work rights"
+      ],
+      "questions": [
+        {
+          "id": "q-139",
+          "question": "What is a bridging visa?",
+          "answer": "Bridging visas can keep a person lawful in Australia while another visa matter is decided. Home Affairs explains that nearly all bridging visas are applied for automatically as part of applying for a substantive visa, and that Home Affairs tells the applicant if this happens. A bridging visa cannot be used while waiting for a citizenship application to be decided. Common bridging visas include Bridging visa A (010), B (020), C (030) and E (050/051). Read the official subclass pages for conditions and travel rules.",
+          "keywords": [
+            "bridging visa",
+            "what is bridging visa"
+          ],
+          "officialSource": {
+            "label": "Bridging visa A (010)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-a-010"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-140",
+          "question": "What is the difference between bridging visas A, B, C and E?",
+          "answer": "A Bridging visa A generally lets a person stay after a substantive visa ceases while a new substantive visa application is processed, and does not support return travel. Bridging visa B allows leave and return during a specified travel period. Bridging visa C may be granted when a person applied in Australia for a substantive visa but does not already hold a substantive visa, and is free. Bridging visa E lets a person stay lawfully while making arrangements to leave, finalising a matter or waiting for a decision. Conditions differ; check each official page.",
+          "keywords": [
+            "BVA",
+            "BVB",
+            "BVC",
+            "BVE",
+            "difference"
+          ],
+          "officialSource": {
+            "label": "Bridging visa C (030)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-c-030"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-141",
+          "question": "Can I work on a bridging visa?",
+          "answer": "Work rights depend on the conditions on the bridging visa, which are shown in the grant letter and in VEVO. On a Bridging visa A, a person whose visa does not let them work can apply for another BVA, usually by showing financial hardship. The initial Bridging visa C does not let the holder work unless the substantive visa applied for is one of a listed set, including 186, 189, 190, 491 and 494. For Bridging visa E, the grant letter says whether the holder can work. Working without permission can lead to cancellation, detention or removal.",
+          "keywords": [
+            "bridging visa work rights",
+            "work on bridging visa"
+          ],
+          "officialSource": {
+            "label": "Bridging visa A (010)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-a-010"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-142",
+          "question": "Can I travel overseas on a bridging visa?",
+          "answer": "A Bridging visa A does not support return travel to Australia. A Bridging visa B lets the holder leave and return during a specified travel period while an eligible substantive visa application is processed. The BVB applicant must be in Australia, hold a BVA or BVB, and have applied in Australia for a substantive visa that can be granted in Australia and is not a Protection visa. A Bridging visa C also does not support return travel. Confirm travel conditions in the grant letter and on the official BVB page before leaving.",
+          "keywords": [
+            "bridging visa travel",
+            "BVB",
+            "return travel"
+          ],
+          "officialSource": {
+            "label": "Bridging visa B (020)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-b-020"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-143",
+          "question": "Do I get a bridging visa automatically when I apply for another visa?",
+          "answer": "Home Affairs says nearly all bridging visas are applied for automatically as part of applying for a substantive visa, and that Home Affairs tells the applicant if this happens. From 5 December 2026, an application for a Bridging visa A, B or C is valid only if the substantive visa application it is linked to is for a visa that can be granted while the applicant is in Australia. A bridging visa cannot be used while waiting for citizenship. See the official BVA page and the linked reform update for detail.",
+          "keywords": [
+            "automatic bridging visa",
+            "apply automatically"
+          ],
+          "officialSource": {
+            "label": "Bridging visa A (010)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-a-010"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-144",
+          "question": "What changed for bridging visas on 5 December 2026?",
+          "answer": "From 5 December 2026, an application for a Bridging visa A, B or C is valid only if the substantive visa application it is linked to is for a visa that can be granted while the applicant is in Australia. The change is set out in legislation and summarised in MinRosh's December 2026 bridging visa reform update. Read the official Bridging visa A page and the legislation instrument for the formal wording, and the site update for a plain-English summary of the change.",
+          "keywords": [
+            "5 December 2026",
+            "bridging visa reform",
+            "BVA BVB BVC"
+          ],
+          "officialSource": {
+            "label": "Bridging visa A (010)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-a-010"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-145",
+          "question": "Can I use a bridging visa while waiting for citizenship?",
+          "answer": "No. Home Affairs states that a bridging visa cannot be used while waiting for a citizenship application to be decided. Bridging visas are linked to substantive visa matters, not citizenship processing. Home Affairs also cannot approve a citizenship application while the applicant is outside Australia. Permanent residents who travel may need a Resident Return visa. Confirm citizenship processing and travel rules on the official citizenship pages rather than relying on a bridging visa.",
+          "keywords": [
+            "bridging visa citizenship",
+            "waiting for citizenship"
+          ],
+          "officialSource": {
+            "label": "Bridging visa A (010)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-a-010"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-146",
+          "question": "What is a bridging visa E?",
+          "answer": "A Bridging visa E (subclasses 050 and 051) lets a person stay lawfully in Australia while they make arrangements to leave, finalise an immigration matter or wait for an immigration decision. The grant letter says whether the holder can work. Working without permission can lead to cancellation, detention or removal. Conditions and purposes differ from Bridging visas A, B and C, so read the official Bridging visa E pages and the grant letter carefully. This is general information only.",
+          "keywords": [
+            "bridging visa E",
+            "BVE",
+            "050",
+            "051"
+          ],
+          "officialSource": {
+            "label": "Bridging visa E (050/051)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/bridging-visa-e-050-051"
+          },
+          "relatedGuide": {
+            "href": "/bridging-visas-australia",
+            "title": "Bridging visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "parent-and-family-visas",
+      "title": "Parent and family visa questions answered",
+      "metaTitle": "Parent & Family Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about parent visas 103, 143, 804, 864 and 870, the balance of family test, queues and related family visas.",
+      "intro": "Australia has several permanent and temporary parent visas, plus other family pathways. These answers restate official Home Affairs information about types, tests, costs as published, and queueing. Figures are labelled with checked dates where used.",
+      "guideHref": "/parent-visa-australia",
+      "guideTitle": "Parent visas guide",
+      "keywords": [
+        "parent visa",
+        "143",
+        "870",
+        "balance of family test",
+        "Assurance of Support",
+        "family visa"
+      ],
+      "questions": [
+        {
+          "id": "q-88",
+          "question": "What parent visas are available in Australia?",
+          "answer": "Home Affairs lists several parent visas. Permanent options include Parent (103), Contributory Parent (143), Aged Parent (804) and Contributory Aged Parent (864). Temporary contributory options include Contributory Parent (Temporary) (173) and Contributory Aged Parent (Temporary) (884), which can lead to a permanent contributory visa. The Sponsored Parent (Temporary) (870) visa allows a visit for up to 3 or 5 years per visa, up to 10 years in total, and cannot be used for work. A person cannot apply for 103, 143, 173, 804, 864 or 884 if they have already applied for or hold an 870.",
+          "keywords": [
+            "parent visas",
+            "103",
+            "143",
+            "870"
+          ],
+          "officialSource": {
+            "label": "Parent visa (103)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/parent-103"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-89",
+          "question": "What is the difference between contributory and non-contributory parent visas?",
+          "answer": "Non-contributory permanent parent visas include Parent (103) and Aged Parent (804). Contributory permanent options include Contributory Parent (143) and Contributory Aged Parent (864), with temporary contributory visas 173 and 884 that can lead to those permanent visas. As published on the official pages, checked 1 January 2027, 103 and 804 start from AUD 8,665 over 2 instalments for a single applicant, while 143 and 864 start from AUD 49,900 over 2 instalments. All of these (except 870) are subject to capping and queueing. Confirm current costs with the Visa Pricing Estimator.",
+          "keywords": [
+            "contributory parent",
+            "non-contributory",
+            "143 vs 103"
+          ],
+          "officialSource": {
+            "label": "Contributory Parent visa (143)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/contributory-parent-143"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-90",
+          "question": "How long does a parent visa take?",
+          "answer": "All parent visa applications are subject to capping and queueing. As published by Home Affairs, key dates as at 31 August 2026, released applications included Contributory Parent with a queue date up to November 2018; Contributory Aged Parent up to November 2020; Parent up to March 2014; and Aged Parent up to October 2014. Home Affairs estimates for new applications: contributory parent visas 18 years; parent and aged parent visas 42 years. Parent and other family visas are also processed by queue date under Direction 118. Confirm current release dates on the official parent visas processing page.",
+          "keywords": [
+            "parent visa processing time",
+            "queue",
+            "how long"
+          ],
+          "officialSource": {
+            "label": "Parent visas processing",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/parent-visas"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-91",
+          "question": "What is the balance of family test?",
+          "answer": "The balance of family test applies to parent visas 103, 143, 173, 804, 864 and 884. A parent meets the test if at least half of their children and step-children are eligible children, or if more eligible children live in Australia than in any other single country. All children are counted, including stepchildren and adopted children, with some exceptions listed on the official page. Children in Australia on a temporary visa do not count as living permanently in Australia. Read the official balance of family test page for the full rules.",
+          "keywords": [
+            "balance of family test",
+            "eligible children"
+          ],
+          "officialSource": {
+            "label": "Balance of family test",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/parent-103/balance-of-family-test"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-92",
+          "question": "What is an Assurance of Support?",
+          "answer": "On the Parent (103) and related parent visa pages, Home Affairs explains that the parent must have an eligible sponsor, usually an eligible child, and that Home Affairs must approve the sponsorship. An Assurance of Support guarantees that the parent will not need to rely on government assistance for the Assurance of Support period. The Assurance of Support sits alongside sponsorship approval as part of the published parent visa process. Confirm current Assurance of Support requirements on the relevant parent visa page.",
+          "keywords": [
+            "Assurance of Support",
+            "AoS",
+            "sponsor"
+          ],
+          "officialSource": {
+            "label": "Parent visa (103)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/parent-103"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-93",
+          "question": "What is the Sponsored Parent (Temporary) visa 870?",
+          "answer": "The Sponsored Parent (Temporary) visa (870) is a temporary visa that lets a parent visit for up to 3 or 5 years per visa, up to 10 years in total, and cannot be used for work. The parent needs an approved Parent Sponsor before lodging, applies online, and must lodge within 6 months of the sponsorship approval (or 60 days if given permission to apply in Australia). A person cannot apply for 103, 143, 173, 804, 864 or 884 if they have already applied for or hold an 870. Confirm details on the official 870 page.",
+          "keywords": [
+            "870 visa",
+            "Sponsored Parent Temporary"
+          ],
+          "officialSource": {
+            "label": "Sponsored Parent (Temporary) 870",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/sponsored-parent-temporary-870"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-94",
+          "question": "Can aged parents apply in Australia?",
+          "answer": "Home Affairs publishes Aged Parent (804) and Contributory Aged Parent (864) permanent visas, plus the temporary Contributory Aged Parent (884) visa that can lead to a permanent 864. The aged parent must be old enough to receive the age pension in Australia, as described on the Aged Parent page. These visas are subject to the balance of family test and to capping and queueing. Whether a particular application can be lodged in Australia depends on the rules on the relevant visa page. Confirm onshore and offshore settings on the official pages.",
+          "keywords": [
+            "aged parent",
+            "804",
+            "864",
+            "apply in Australia"
+          ],
+          "officialSource": {
+            "label": "Aged Parent visa (804)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/aged-parent-804"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-95",
+          "question": "How much does a parent visa cost?",
+          "answer": "As published on the official pages, checked 1 January 2027: Parent 103 and Aged Parent 804 start from AUD 8,665 over 2 instalments for a single applicant; Contributory Parent 143 and Contributory Aged Parent 864 start from AUD 49,900 over 2 instalments; Contributory Parent (Temporary) 173 starts from AUD 33,375; and Contributory Aged Parent (Temporary) 884 starts from AUD 35,430. Fees change. Use the Visa Pricing Estimator and the relevant visa page for current figures before lodging.",
+          "keywords": [
+            "parent visa cost",
+            "parent visa fee",
+            "143 cost"
+          ],
+          "officialSource": {
+            "label": "Contributory Parent visa (143)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/contributory-parent-143"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-96",
+          "question": "How can a child migrate to Australia?",
+          "answer": "Home Affairs publishes child visa subclasses such as Child (101) and related family pathways. The Child (101) page describes how a child of an Australian citizen, permanent resident or eligible New Zealand citizen may apply under the rules published there. Other family visas, such as Dependent Child (445) and onshore Child (802), are listed separately. Requirements, sponsorship and processing priorities differ by subclass. This answer points to the official Child (101) page as the starting official source; confirm the matching subclass page for your situation.",
+          "keywords": [
+            "child visa",
+            "101",
+            "child migrate"
+          ],
+          "officialSource": {
+            "label": "Child visa (101)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/child-101"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-97",
+          "question": "What is a carer visa?",
+          "answer": "Home Affairs lists the Carer visa (subclass 116) among other family visas. The official Carer (116) page explains the purpose and published requirements for that subclass. Carer and remaining relative pathways are separate from parent visas and have their own sponsorship and processing settings. Family visa processing priorities are described on the family visa processing page and in related directions. Read the official Carer (116) page for the current description rather than relying on unofficial summaries.",
+          "keywords": [
+            "carer visa",
+            "116",
+            "family visa"
+          ],
+          "officialSource": {
+            "label": "Carer visa (116)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/carer-116"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-98",
+          "question": "How are family visas prioritised for processing?",
+          "answer": "Home Affairs publishes family visa processing priorities, including how partner and other family applications are ordered. Parent and other family visas are processed by queue date under Direction 118, as summarised in MinRosh's December 2026 family visa processing directions update. Parent visas are also subject to capping and queueing with released queue dates published periodically. Confirm the current priority wording on the official family visa processing priorities page and the parent visas processing page.",
+          "keywords": [
+            "family visa priorities",
+            "Direction 118",
+            "processing order"
+          ],
+          "officialSource": {
+            "label": "Family visa processing priorities",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/family-visa"
+          },
+          "relatedGuide": {
+            "href": "/parent-visa-australia",
+            "title": "Parent visas guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "graduate-visa-485",
+      "title": "Temporary Graduate (485) questions answered",
+      "metaTitle": "485 Temporary Graduate Visa Questions | MinRosh Migration",
+      "metaDescription": "Answers about the Temporary Graduate visa subclass 485: streams, age, English, stay length, family rules and cost.",
+      "intro": "The Temporary Graduate visa lets eligible international graduates live, work and study in Australia temporarily after their studies. These answers summarise the official 485 stream pages. Confirm stream rules before applying, because streams cannot be changed after lodgement.",
+      "guideHref": "/temporary-graduate-visa-485",
+      "guideTitle": "Temporary Graduate 485 guide",
+      "keywords": [
+        "485 visa",
+        "temporary graduate",
+        "post study work",
+        "485 age limit",
+        "485 English"
+      ],
+      "questions": [
+        {
+          "id": "q-113",
+          "question": "What is the Temporary Graduate visa (subclass 485)?",
+          "answer": "Home Affairs describes the Temporary Graduate visa as a temporary visa that allows international students to live, work and study after finishing their studies. Summary requirements on the official page include being aged 35 or under when applying (exceptions apply), holding an eligible visa, having held a Student visa in the last 6 months, having a recent qualification from a CRICOS-registered course, and applying for the eligible stream. Streams cannot be changed after applying. Confirm current rules on the official 485 page.",
+          "keywords": [
+            "485 visa",
+            "Temporary Graduate",
+            "post study work"
+          ],
+          "officialSource": {
+            "label": "Temporary Graduate visa (485)",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-114",
+          "question": "What is the age limit for the 485 visa?",
+          "answer": "On the Post-Higher Education Work stream page, Home Affairs says the applicant must be 35 or under when applying. They can be under 50 if they are using a Masters (research) or Doctoral degree (PhD) to meet the study requirement, or hold a Hong Kong or British National (Overseas) passport. Age is assessed at application. Confirm the current age wording and any exceptions on the official Post-Higher Education Work stream page before lodging.",
+          "keywords": [
+            "485 age limit",
+            "35 or under",
+            "under 50"
+          ],
+          "officialSource": {
+            "label": "485 Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-115",
+          "question": "How long can I stay on a 485 visa?",
+          "answer": "For the Post-Higher Education Work stream, Home Affairs lists stay lengths including Bachelor (including honours) 2 years; Masters (coursework and extended) 2 years; Masters (research) 3 years; and Doctoral degree 3 years. Hong Kong and BNO passport holders may stay 5 years. Indian nationals have different periods under AI-ECTA, for example up to 3 years for a Bachelor with first class honours in STEM. The Post-Vocational Education Work stream stay is up to 18 months. The visa cannot be extended. Confirm stay length on the official stream page.",
+          "keywords": [
+            "485 stay length",
+            "how long 485",
+            "2 years"
+          ],
+          "officialSource": {
+            "label": "485 Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-116",
+          "question": "What English score do I need for a 485 visa?",
+          "answer": "For tests taken on or after 7 August 2025, the Post-Higher Education Work stream lists minimum scores including IELTS overall 6.5 with at least 5.5 in each component, and PTE Academic overall 55. The test must be within the 12 months immediately before applying. Passport holders from the UK, USA, Canada, NZ or Ireland can use their passport as evidence. Confirm the full score table and passport exemptions on the official Post-Higher Education Work page.",
+          "keywords": [
+            "485 English",
+            "IELTS 6.5",
+            "PTE 55"
+          ],
+          "officialSource": {
+            "label": "485 Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-117",
+          "question": "What is the difference between the Post-Higher Education Work and Post-Vocational Education Work streams?",
+          "answer": "The Post-Higher Education Work stream is for recent graduates with a degree from an Australian institution. The applicant must be in Australia when applying and provide evidence of adequate health insurance, of having applied for an AFP check, and of the required English level. The Post-Vocational Education Work stream is for recent graduates with an associate degree, diploma or trade qualification relevant to an occupation on the skilled occupation list. That stream requires having applied for a skills assessment in the nominated occupation, and stay is up to 18 months. Streams cannot be changed after applying.",
+          "keywords": [
+            "Post-Higher Education Work",
+            "Post-Vocational",
+            "485 streams"
+          ],
+          "officialSource": {
+            "label": "485 Post-Vocational Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-vocational-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-118",
+          "question": "Can I get a second 485 visa after regional study?",
+          "answer": "Home Affairs describes a Second Post-Higher Education Work stream for Temporary Graduate holders with a degree from an institution in a designated regional area, who have lived in an eligible regional area for at least 2 years immediately before applying. Stay is between 1 and 2 years depending on location. Confirm eligibility settings, regional definitions and stay length on the official Second Post-Higher Education Work page. This is a summary of published information only.",
+          "keywords": [
+            "second 485",
+            "regional 485",
+            "Second Post-Higher Education Work"
+          ],
+          "officialSource": {
+            "label": "485 Second Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/second-post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-119",
+          "question": "Can I include my family in a 485 application?",
+          "answer": "From 13 November 2026, family members must apply at the same time as the primary applicant and can no longer apply later as subsequent entrants, unless an exemption applies. Home Affairs publishes the family member rule change on its Temporary Graduate family member rules page, and MinRosh summarises it in the linked 2026 update. Confirm current family member timing rules on the official change page before lodging.",
+          "keywords": [
+            "485 family members",
+            "subsequent entrants",
+            "13 November 2026"
+          ],
+          "officialSource": {
+            "label": "485 family member rules",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-120",
+          "question": "Do I need to be in Australia to apply for a 485?",
+          "answer": "For the Post-Higher Education Work stream, Home Affairs says the applicant must be in Australia when applying. Summary requirements on the main 485 page also include holding an eligible visa and having held a Student visa in the last 6 months. Other streams have their own published settings. Confirm location-at-application rules on the official stream page you are using, because stream rules differ and cannot be changed after applying.",
+          "keywords": [
+            "485 apply in Australia",
+            "onshore 485"
+          ],
+          "officialSource": {
+            "label": "485 Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "q-121",
+          "question": "How much does a 485 visa cost?",
+          "answer": "As published on the official Post-Higher Education Work page, checked 1 January 2027, the Temporary Graduate visa costs from AUD 5,750 for the Post-Higher Education Work and Post-Vocational Education Work streams. Unless exempt, an extra Onshore Application Charge applies. Fees change, so confirm current charges on the official stream page and related onshore charge information before lodging. This answer only restates published figures with a checked date.",
+          "keywords": [
+            "485 cost",
+            "485 fee",
+            "AUD 5750",
+            "onshore charge"
+          ],
+          "officialSource": {
+            "label": "485 Post-Higher Education Work",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+          },
+          "relatedGuide": {
+            "href": "/temporary-graduate-visa-485",
+            "title": "Temporary Graduate 485 guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    }
+  ]
+}

@@ -6,9 +6,9 @@ import { buildMetadata, breadcrumbJsonLd, webPageSpeakableJsonLd } from "../../l
 import { mergedFaqItems } from "../../lib/intelligence/faq";
 
 export const metadata = buildMetadata({
-  title: "Migration FAQ | MinRosh Migration",
+  title: "About MinRosh and Common Questions | MinRosh Migration",
   description:
-    "FAQ on Australian visa timing, costs, official sources, and when to seek a registered migration agent or Australian legal practitioner.",
+    "Common questions about MinRosh information pages, official sources, and when to seek a registered migration agent. For visa topic Q&A, see Migration questions answered.",
   path: "/faq",
   keywords: [
     "migration FAQ Australia",
@@ -29,6 +29,11 @@ const faqOfficialResources = [
 ];
 
 const faqExtraSections = [
+  {
+    title: "Migration questions answered",
+    body:
+      "For plain-English answers to common visa, citizenship, English, skills assessment, bridging, parent and graduate questions — each linked to the official government source — open Migration questions answered at /migration-questions.",
+  },
   {
     title: "Where to verify Australian visa rules",
     body:
@@ -73,9 +78,9 @@ export default function FAQPage() {
         ]}
       />
       <ContentPage
-        eyebrow="FAQ"
-        title="Frequently asked questions about migration information and next steps"
-        intro="These answers cover some of the most common general questions MinRosh receives. They are general in nature and are not personalised advice or an eligibility assessment. For subclass-specific rules, always use the Department of Home Affairs visa listing and the page for the visa of interest. For a walkthrough of those tools with links to MinRosh information pages, see the official sources hub."
+        eyebrow="About MinRosh FAQ"
+        title="About MinRosh and common questions"
+        intro="These answers cover some of the most common general questions about MinRosh information pages and next steps. They are general in nature and are not personalised advice or an eligibility assessment. For topic Q&A with official source links, use Migration questions answered. For subclass-specific rules, always use the Department of Home Affairs visa listing."
         breadcrumbs={[
           { href: "/", label: "Home" },
           { href: "/faq", label: "FAQ" },
@@ -85,6 +90,7 @@ export default function FAQPage() {
         sections={faqExtraSections}
         faq={faqItems}
         related={[
+          { href: "/migration-questions", title: "Migration questions answered" },
           { href: "/australian-visas-official-sources", title: "Australian visas official sources hub" },
           { href: "/information-finder", title: "Official Information Finder" },
           { href: "/education-course-enquiry", title: "Education Course Enquiry" },
