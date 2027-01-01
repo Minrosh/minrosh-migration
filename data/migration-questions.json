@@ -4321,6 +4321,29 @@
             "title": "Employer-sponsored visas"
           },
           "lastChecked": "1 Jan 2027"
+        },
+        {
+          "question": "How do sponsors tell Home Affairs about changes?",
+          "answer": "Since 18 December 2026, approved sponsors notify Home Affairs of certain events through the Sponsor Notifications Webform or the \"Notification of sponsorship changes\" form in ImmiAccount. The earlier email method was replaced (LIN 26/085). The kind of information sponsors must give has not changed. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "sponsors",
+            "notify",
+            "home",
+            "affairs",
+            "webform",
+            "immiaccount",
+            "changes"
+          ],
+          "officialSource": {
+            "label": "Federal Register of Legislation — F2026L01737",
+            "href": "https://www.legislation.gov.au/F2026L01737/asmade"
+          },
+          "relatedGuide": {
+            "href": "/updates/sponsor-notifications-webform-december-2026",
+            "title": "Sponsor notifications webform (Dec 2026)"
+          },
+          "lastChecked": "2 Jan 2027",
+          "id": "employer-sponsored-14"
         }
       ]
     },
@@ -4779,6 +4802,28 @@
             "title": "Fees, processing and refusals questions"
           },
           "lastChecked": "1 Jan 2027"
+        },
+        {
+          "question": "Can a registered migration agent assist with every ART review application?",
+          "answer": "From 16 December 2026, with a transition period until 15 March 2027, the Migration Agents Code of Conduct stops registered migration agents assisting with merits review applications that have no reasonable prospect of a favourable outcome. Confirm the current Code on the official sources. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "registered",
+            "migration",
+            "agent",
+            "art",
+            "review",
+            "prospect"
+          ],
+          "officialSource": {
+            "label": "Federal Register of Legislation — F2026L01744",
+            "href": "https://www.legislation.gov.au/F2026L01744/asmade"
+          },
+          "relatedGuide": {
+            "href": "/updates/migration-agents-code-of-conduct-december-2026",
+            "title": "Migration agents Code of Conduct changes (Dec 2026)"
+          },
+          "lastChecked": "2 Jan 2027",
+          "id": "refusals-and-review-11"
         }
       ]
     },
@@ -4986,6 +5031,29 @@
             "title": "Immigration lawyer vs registered migration agent"
           },
           "lastChecked": "1 Jan 2027"
+        },
+        {
+          "question": "What changed in the migration agents Code of Conduct in December 2026?",
+          "answer": "The Migration (Migration Agents Code of Conduct) Amendment Regulations 2026 replace the former duty in section 19 of the Code, which said agents must not give \"futile\" immigration assistance. The new duty stops registered migration agents giving certain kinds of immigration assistance on a visa application with no reasonable prospect of being granted. It also stops that assistance on review applications with no reasonable prospect of a favourable outcome. A transition period runs until 15 March 2027. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "code",
+            "conduct",
+            "section",
+            "19",
+            "futile",
+            "december",
+            "2026"
+          ],
+          "officialSource": {
+            "label": "Federal Register of Legislation — F2026L01744",
+            "href": "https://www.legislation.gov.au/F2026L01744/asmade"
+          },
+          "relatedGuide": {
+            "href": "/updates/migration-agents-code-of-conduct-december-2026",
+            "title": "Migration agents Code of Conduct changes (Dec 2026)"
+          },
+          "lastChecked": "2 Jan 2027",
+          "id": "migration-agents-10"
         }
       ]
     },

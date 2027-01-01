@@ -699,7 +699,7 @@
         },
         {
           "title": "Worker protections",
-          "body": "Sponsors must meet sponsorship obligations. Employers cannot keep a worker's passport, threaten visa cancellation or ask a worker to repay sponsorship costs.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+          "body": "Sponsors must meet sponsorship obligations. Employers cannot keep a worker's passport, threaten visa cancellation or ask a worker to repay sponsorship costs.\n\nSince 18 December 2026, approved sponsors notify Home Affairs of certain events through the Sponsor Notifications Webform or the \"Notification of sponsorship changes\" form in ImmiAccount. The earlier email method was replaced (LIN 26/085).\n\nRead more: /updates/sponsor-notifications-webform-december-2026\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream ; https://www.legislation.gov.au/F2026L01737/asmade"
         },
         {
           "title": "How employer-sponsored visas usually work",
@@ -763,6 +763,10 @@
         }
       ],
       "related": [
+        {
+          "href": "/updates/sponsor-notifications-webform-december-2026",
+          "title": "Sponsor notifications webform (Dec 2026)"
+        },
         {
           "href": "/migration-questions/employer-sponsored",
           "title": "Employer-sponsored visa questions"
@@ -1689,7 +1693,7 @@
         },
         {
           "title": "How MinRosh supports readers after a refusal",
-          "body": "MinRosh provides general information on refusal triage themes and practical next-step orientation using publicly available sources. We do not provide immigration assistance or legal representation. Where legal representation by an Australian legal practitioner is required, or where you need regulated immigration assistance, applicants should seek an immigration lawyer or a registered migration agent with appropriate credentials."
+          "body": "MinRosh provides general information on refusal triage themes and practical next-step orientation using publicly available sources. We do not provide immigration assistance or legal representation. Where legal representation by an Australian legal practitioner is required, or where you need regulated immigration assistance, applicants should seek an immigration lawyer or a registered migration agent with appropriate credentials.\n\nFrom 16 December 2026, with a transition period until 15 March 2027, the Migration Agents Code of Conduct stops registered migration agents assisting with merits review applications that have no reasonable prospect of a favourable outcome.\n\nRead more: /updates/migration-agents-code-of-conduct-december-2026"
         },
         {
           "title": "Reading the refusal against the published criteria",
@@ -1737,6 +1741,10 @@
         {
           "label": "Find a Registered Migration Agent",
           "href": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
+        },
+        {
+          "label": "Federal Register of Legislation — Migration Agents Code of Conduct amendments (F2026L01744)",
+          "href": "https://www.legislation.gov.au/F2026L01744/asmade"
         }
       ],
       "sections": [
@@ -1746,7 +1754,7 @@
         },
         {
           "title": "How to check the Register of Migration Agents",
-          "body": "Anyone wanting a migration agent should only use an agent registered with the Office of the Migration Agents Registration Authority (OMARA). The Register can be searched by location, name, or the migration agent registration number (MARN), and includes agents working outside Australia.\n\nRegister search: https://portal.mara.gov.au/search-the-register-of-migration-agents/\n\nA registered migration agent must give the client the Consumer guide, which is available in 38 community languages and explains the role of agents, who can provide immigration assistance, and how to complain to OMARA.\n\nThe current Code of Conduct for registered migration agents came into effect on 1 March 2022. Changes to section 19 of the Code took effect on 16 December 2026, with transitional arrangements until 15 March 2027.\n\nOfficial sources: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent ; https://www.mara.gov.au/tools-for-registered-agents/code-of-conduct"
+          "body": "Anyone wanting a migration agent should only use an agent registered with the Office of the Migration Agents Registration Authority (OMARA). The Register can be searched by location, name, or the migration agent registration number (MARN), and includes agents working outside Australia.\n\nRegister search: https://portal.mara.gov.au/search-the-register-of-migration-agents/\n\nA registered migration agent must give the client the Consumer guide, which is available in 38 community languages and explains the role of agents, who can provide immigration assistance, and how to complain to OMARA.\n\nThe current Code of Conduct for registered migration agents came into effect on 1 March 2022. Changes to section 19 of the Code took effect on 16 December 2026, with transitional arrangements until 15 March 2027. The new duty replaces the former \"futile assistance\" rule and covers visa and review applications with no reasonable prospect of success.\n\nRead more: /updates/migration-agents-code-of-conduct-december-2026\n\nOfficial sources: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent ; https://www.mara.gov.au/tools-for-registered-agents/code-of-conduct ; https://www.legislation.gov.au/F2026L01744/asmade"
         },
         {
           "title": "Complaints",
@@ -1794,7 +1802,8 @@
       "relatedService": {
         "title": "Book an information session",
         "href": "/book-information-session"
-      }
+      },
+      "related": []
     }
   }
 }

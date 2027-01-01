@@ -32,7 +32,7 @@ export default function CodeOfConductPage() {
           },
           {
             title: "Official code reference",
-            body: "Readers who want authorised help should review the official OMARA Code of Conduct and search the Register of Migration Agents before engaging anyone for immigration assistance.",
+            body: "Readers who want authorised help should review the official OMARA Code of Conduct and search the Register of Migration Agents before engaging anyone for immigration assistance. The Code was amended from 16 December 2026, with a transition period until 15 March 2027. Read more: /updates/migration-agents-code-of-conduct-december-2026. Official source: https://www.legislation.gov.au/F2026L01744/asmade. MinRosh is not a registered migration agent.",
             bullets: [
               "General website information is not a substitute for immigration assistance or legal advice",
               "Always rely on current official requirements and an authorised professional for personalised matters",
