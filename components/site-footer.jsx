@@ -51,7 +51,7 @@ export function SiteFooter({ siteData }) {
     "MinRosh Migration provides general information based on publicly available sources and education-related support. We are not registered migration agents or Australian legal practitioners and do not provide immigration assistance.";
 
   return (
-    <footer className="site-footer site-footer--rich">
+    <footer className="site-footer site-footer--rich" data-cta-location="footer">
       <div className="site-footer__inner site-footer__inner--rich">
         <SiteFooterInteractive brand={publicBrand}>
           <>

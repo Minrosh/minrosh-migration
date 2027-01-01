@@ -9,6 +9,7 @@ import { ScrollRestorer } from "../components/scroll-restorer";
 import { PWARegister } from "../components/pwa-register";
 import { RuntimeChunkRecovery } from "../components/runtime-chunk-recovery";
 import { PublicSiteWidgetsGate } from "../components/public-site-widgets-gate";
+import { GaEnquiryTracking } from "../components/ga-enquiry-tracking";
 import { getDeployBuildId } from "../lib/deploy-build-id";
 import { buildRouteLoadingBootstrapScript } from "../lib/route-loading-bootstrap-script";
 import { rootRobotsMetadata } from "../lib/seo-robots";
@@ -135,6 +136,8 @@ export default async function RootLayout({ children }) {
         </a>
         {children}
         <PublicSiteWidgetsGate siteData={publicSiteData} />
+        {/* After GA4 (MarketingHeadExtras / SiteShell): site-wide enquiry click + MQ search events */}
+        <GaEnquiryTracking />
       </body>
     </html>
   );

@@ -44,14 +44,14 @@ export function DestinationPlanningBlocks({ destinationName, blocks = [] }) {
         >
           Official Information Finder
         </TrackedLink>
-        <TrackedLink
+        <Link
           href="/book-information-session"
-          eventName="consultation_booking_clicked"
-          eventParams={{ cta_id: "destination_book_consult", cta_location: "destination_planning", destination: "/book-information-session" }}
+          data-cta-id="destination_book_consult"
+          data-cta-location="body"
           className="btn btn-ghost inline-flex min-h-[48px] items-center justify-center rounded-full px-6"
         >
           Book information session
-        </TrackedLink>
+        </Link>
         <Link
           href="/tools/student-country-cost-planner"
           className="btn btn-ghost inline-flex min-h-[48px] items-center justify-center rounded-full px-6"

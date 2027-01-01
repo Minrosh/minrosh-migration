@@ -67,14 +67,14 @@ export function HomeTrustSection() {
             >
               info@minroshmigration.com.au
             </TrackedLink>
-            <TrackedLink
+            <a
               href="tel:+61478100542"
-              eventName="cta_click"
-              eventParams={{ cta_id: "trust_phone", cta_location: "home_trust", destination: "tel" }}
+              data-cta-id="trust_phone"
+              data-cta-location="body"
               className="inline-flex min-h-[48px] items-center justify-center border border-[var(--line)] bg-white px-6 py-3 text-sm font-bold text-[var(--ink)] transition hover:border-[var(--brand-gold)]/40"
             >
               0478 100 542
-            </TrackedLink>
+            </a>
           </div>
         </div>
       </div>

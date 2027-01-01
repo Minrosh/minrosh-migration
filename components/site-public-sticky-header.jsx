@@ -54,6 +54,7 @@ export function SitePublicStickyHeader({ backdropModifier, className = "", child
   return (
     <header
       ref={headerRef}
+      data-cta-location="header"
       className={`site-header site-header--backdrop ${backdropModifier} ${scrolled ? "is-scrolled" : ""} ${className}`.trim()}
     >
       {tone !== "none" && (

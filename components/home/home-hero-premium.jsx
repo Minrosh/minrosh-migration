@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { HERO_BRISBANE_BLUR_DATA_URL } from "@/lib/marketing/hero-brisbane-blur";
-import { TrackedAnchor, TrackedLink } from "../tracked-link";
+import { TrackedLink } from "../tracked-link";
 
 /** LCP hero: crisp Australian harbour skyline (≥1920px; see `/public/images/hero-brisbane-river-cbd-hd.jpg`). */
 const HERO_BRISBANE_IMAGE = {
@@ -131,6 +131,8 @@ export function HomeHeroPremium({ whatsappHref }) {
     <section
       className="home-hero-premium-section home-hero-premium-section--viewport-fit relative flex w-full min-w-0 flex-col overflow-x-clip"
       aria-labelledby="home-hero-heading"
+      data-cta-location="hero"
+      data-hero
     >
       <div className="relative flex min-h-0 w-full flex-col">
         <div className="pointer-events-none absolute inset-0 z-0">
@@ -232,18 +234,18 @@ export function HomeHeroPremium({ whatsappHref }) {
                       </TrackedLink>
                     </div>
 
-                    <TrackedAnchor
+                    <a
                       id="hero-cta-whatsapp"
                       href={whatsappHref}
-                      eventName="whatsapp_clicked"
-                      eventParams={{ cta_id: "hero_whatsapp", cta_location: "home_hero", destination: "whatsapp" }}
+                      data-cta-id="hero_whatsapp"
+                      data-cta-location="hero"
                       aria-label="Ask a general information question on WhatsApp"
                       className="inline-flex min-h-11 w-fit items-center text-sm font-semibold text-[#562c49] underline decoration-[#562c49]/35 underline-offset-4 outline-none ring-offset-2 focus-visible:ring-2 focus-visible:ring-[#562c49]/40"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
                       Ask a General Information Question
-                    </TrackedAnchor>
+                    </a>
                   </div>
                 </div>
               </div>

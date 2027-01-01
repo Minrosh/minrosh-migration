@@ -133,6 +133,7 @@ export function SiteMobileTabBar() {
       className="site-mobile-tab-bar hidden max-[920px]:flex"
       aria-label="Primary mobile navigation"
       data-component="site-mobile-tab-bar"
+      data-cta-location="mobile_bar"
     >
       <div className="site-mobile-tab-bar__inner">
         {TABS.map((tab, index) => {

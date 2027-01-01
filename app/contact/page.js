@@ -8,7 +8,7 @@ import { SiteShell } from "../../components/site-shell";
 import { StructuredData } from "../../components/structured-data";
 import { buildMetadata, breadcrumbJsonLd } from "../../lib/seo";
 import { SiteSocialIcons } from "../../components/site-social-icons";
-import { TrackedAnchor, TrackedLink } from "../../components/tracked-link";
+import { TrackedLink } from "../../components/tracked-link";
 import readinessSignals from "../../data/contact-readiness-signals.json";
 import {
   PremiumContentGrid,
@@ -98,18 +98,23 @@ export default function ContactPage() {
               description="Choose the channel that fits your urgency. For structured enquiries, use the form — it helps us route you faster."
             />
             <PremiumCTAGroup>
-              <TrackedAnchor
+              <a
                 href={waPrimary}
                 target="_blank"
                 rel="noreferrer"
-                eventName="whatsapp_clicked"
-                eventParams={{ cta_id: "contact_panel_whatsapp", cta_location: "contact_panel", destination: "whatsapp" }}
+                data-cta-id="contact_panel_whatsapp"
+                data-cta-location="contact_page"
                 aria-label="Chat on WhatsApp from contact panel"
                 className={`${CONVERSION_PREMIUM_PRIMARY_CTA_CLASS} w-full justify-center sm:w-auto`}
               >
                 Chat on WhatsApp
-              </TrackedAnchor>
-              <TrackedLink href="/book-information-session" className="btn btn-ghost min-h-[48px] rounded-full px-5">
+              </a>
+              <TrackedLink
+                href="/book-information-session"
+                data-cta-id="contact_panel_book"
+                data-cta-location="contact_page"
+                className="btn btn-ghost min-h-[48px] rounded-full px-5"
+              >
                 Book information discussion
               </TrackedLink>
             </PremiumCTAGroup>
@@ -119,6 +124,8 @@ export default function ContactPage() {
                 <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">Email</p>
                 <a
                   href={`mailto:${supportEmailLabel}`}
+                  data-cta-id="contact_panel_email"
+                  data-cta-location="contact_page"
                   className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
                 >
                   {supportEmailLabel}
@@ -129,6 +136,8 @@ export default function ContactPage() {
                   <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--brand-burgundy)]">Phone</p>
                   <a
                     href={telHref(siteData.brand.phone)}
+                    data-cta-id="contact_panel_phone"
+                    data-cta-location="contact_page"
                     className="mt-1 block text-sm font-medium text-[var(--ink)] transition-colors hover:text-[var(--brand-plum)]"
                   >
                     {siteData.brand.phone}
