@@ -1,5 +1,17 @@
 [
   {
+    "id": "news-au-2026-family-directions",
+    "slug": "family-visa-processing-directions-december-2026",
+    "date": "2026-12-15",
+    "country": "Australia",
+    "source": "Department of Home Affairs",
+    "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/visa-processing-priorities/family-visa",
+    "href": "/updates/family-visa-processing-directions-december-2026",
+    "title": "Family Visa Processing Order: Directions 124 and 118",
+    "summary": "On 15 December 2026, Home Affairs published updated processing priorities for family visas. Ministerial Direction 124 now applies to Partner and Child visa applications, and Ministerial Direction 118 applies to Parent and Other Family visa applications.",
+    "body": "On 15 December 2026, Home Affairs published updated processing priorities for family visas. Ministerial Direction 124 now applies to Partner and Child visa applications, and Ministerial Direction 118 applies to Parent and Other Family visa applications."
+  },
+  {
     "id": "news-au-2026-01",
     "slug": "new-skilled-points-test-july-2027",
     "date": "2026-12-15",
@@ -10,6 +22,18 @@
     "title": "New Skilled Points Test From 1 July 2027: Key Changes",
     "summary": "Home Affairs has published details of a new points test for the Skilled Independent (subclass 189), Skilled Nominated (subclass 190) and Skilled Work Regional (subclass 491) visas. The new test starts on 1 July 2027, and the Department says more detail will follow during the first half of 2027.",
     "body": "Home Affairs has published details of a new points test for the Skilled Independent (subclass 189), Skilled Nominated (subclass 190) and Skilled Work Regional (subclass 491) visas. The new test starts on 1 July 2027, and the Department says more detail will follow during the first half of 2027."
+  },
+  {
+    "id": "news-au-2026-bridging-reform",
+    "slug": "bridging-visa-reform-december-2026",
+    "date": "2026-12-05",
+    "country": "Australia",
+    "source": "Federal Register of Legislation",
+    "sourceUrl": "https://www.legislation.gov.au/F2026L01690/asmade",
+    "href": "/updates/bridging-visa-reform-december-2026",
+    "title": "Bridging Visa Changes for Offshore Visa Applications",
+    "summary": "The Migration Amendment (Bridging Visa Reform) Regulations 2026 started on 5 December 2026. They change when an application for a Bridging visa A, B or C is valid, by linking validity to whether the related substantive visa can be granted while the applicant is in Australia.",
+    "body": "The Migration Amendment (Bridging Visa Reform) Regulations 2026 started on 5 December 2026. They change when an application for a Bridging visa A, B or C is valid, by linking validity to whether the related substantive visa can be granted while the applicant is in Australia."
   },
   {
     "id": "news-au-2026-02",
@@ -104,7 +128,7 @@
     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore",
     "href": "/partner-visa-australia",
     "title": "Partner visa topics on official Home Affairs pages (2026 note)",
-    "summary": "General orientation on topics Home Affairs partner visa pages commonly cover: relationship evidence themes, documentation, health and character checks, and publicly discussed delay factors. Last checked against the linked official source (2026-04-01).",
+    "summary": "General orientation on topics Home Affairs partner visa pages commonly cover: relationship evidence themes, documentation, health and character checks, and publicly discussed delay factors. Last checked against the linked official source (1 Apr 2026).",
     "body": "General orientation on topics Home Affairs partner visa pages commonly cover: relationship evidence themes, documentation, health and character checks, and publicly discussed delay factors.\n\nMinRosh publishes these notes for orientation only and does not provide application assistance. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -116,7 +140,7 @@
     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
     "href": "/student-visa-australia-requirements",
     "title": "Student visa topics explained with official sources (2026 note)",
-    "summary": "Orientation to topics often listed on official student visa pages: Confirmation of Enrolment, financial capacity, English requirements, and processing information. Last checked against the linked official source (2026-03-21). Later published visa categories are separate and must be verified independently.",
+    "summary": "Orientation to topics often listed on official student visa pages: Confirmation of Enrolment, financial capacity, English requirements, and processing information. Last checked against the linked official source (21 Mar 2026). Later published visa categories are separate and must be verified independently.",
     "body": "Orientation to topics often listed on official student visa pages: Confirmation of Enrolment, financial capacity, English requirements, and processing information.\n\nMinRosh publishes these notes for orientation only and does not assess eligibility or prepare applications. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -128,7 +152,7 @@
     "sourceUrl": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list",
     "href": "/skilled-migration-australia-points-guide",
     "title": "Skilled migration points themes and invitation context (2026 note)",
-    "summary": "Public materials often note that while 65 points may be a published minimum for an Expression of Interest in some subclasses, invitation competitiveness can vary by occupation and round. Last checked against the linked official source (2026-03-08). MinRosh does not score individual profiles.",
+    "summary": "Public materials often note that while 65 points may be a published minimum for an Expression of Interest in some subclasses, invitation competitiveness can vary by occupation and round. Last checked against the linked official source (8 Mar 2026). MinRosh does not score individual profiles.",
     "body": "Public materials often note that while 65 points may be a published minimum for an Expression of Interest in some subclasses, invitation competitiveness can vary by occupation and round.\n\nMinRosh publishes these notes for orientation only and does not assess competitiveness or recommend a visa. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -140,7 +164,7 @@
     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2025/03/strengthening-immigration-and-stopping-fraud.html",
     "href": "/destinations/canada",
     "title": "Canada immigration integrity and fraud-prevention measures",
-    "summary": "Official Canadian updates continue to emphasise fraud prevention, application integrity, and stronger penalties for dishonest immigration representation. Last checked against the linked official source (2026-03-03).",
+    "summary": "Official Canadian updates continue to emphasise fraud prevention, application integrity, and stronger penalties for dishonest immigration representation. Last checked against the linked official source (3 Mar 2026).",
     "body": "Official Canadian updates continue to emphasise fraud prevention, application integrity, and stronger penalties for dishonest immigration representation.\n\nMinRosh publishes these notes for orientation only. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -152,7 +176,7 @@
     "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2025/01/measures-to-strengthen-border-security-and-canadas-immigration-system.html",
     "href": "/destinations/canada",
     "title": "Canada border security and immigration-system integrity changes",
-    "summary": "IRCC has continued publishing measures tied to border security, study permit integrity, and broader immigration-system control. Last checked against the linked official source (2026-01-21).",
+    "summary": "IRCC has continued publishing measures tied to border security, study permit integrity, and broader immigration-system control. Last checked against the linked official source (21 Jan 2026).",
     "body": "IRCC has continued publishing measures tied to border security, study permit integrity, and broader immigration-system control.\n\nMinRosh publishes these notes for orientation only. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -164,7 +188,7 @@
     "sourceUrl": "https://www.gov.uk/government/news/no-permission-no-travel-uk-set-to-enforce-eta-scheme",
     "href": "/destinations/united-kingdom",
     "title": "UK ETA enforcement and travel permission updates",
-    "summary": "UK immigration changes continue to affect visitors, travellers, and applicants who need to understand ETA and digital-permission requirements. Last checked against the linked official source (2025-11-24).",
+    "summary": "UK immigration changes continue to affect visitors, travellers, and applicants who need to understand ETA and digital-permission requirements. Last checked against the linked official source (24 Nov 2025).",
     "body": "UK immigration changes continue to affect visitors, travellers, and applicants who need to understand ETA and digital-permission requirements.\n\nMinRosh publishes these notes for orientation only. Confirm requirements on the official source linked below before acting."
   },
   {
@@ -176,7 +200,7 @@
     "sourceUrl": "https://www.immigration.govt.nz/about-us/news-centre/new-zealand-joins-international-partners-to-fight-visa-fraud/",
     "href": "/destinations/new-zealand",
     "title": "New Zealand joins international partners to fight visa fraud",
-    "summary": "Immigration New Zealand has continued publishing guidance and announcements around visa fraud prevention and official-source awareness. Last checked against the linked official source (2025-11-17).",
+    "summary": "Immigration New Zealand has continued publishing guidance and announcements around visa fraud prevention and official-source awareness. Last checked against the linked official source (17 Nov 2025).",
     "body": "Immigration New Zealand has continued publishing guidance and announcements around visa fraud prevention and official-source awareness.\n\nMinRosh publishes these notes for orientation only. Confirm requirements on the official source linked below before acting."
   }
 ]

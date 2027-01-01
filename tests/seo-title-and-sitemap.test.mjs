@@ -103,8 +103,8 @@ describe("public sitemap routes", () => {
     for (const path of articleRoutes) {
       expect(routes).toContain(path);
     }
-    expect(articleRoutes.length).toBe(8);
-    expect(routes.length).toBe(48);
+    expect(articleRoutes.length).toBe(10);
+    expect(routes.length).toBe(50);
   });
 
   it("does not stamp static routes with the current time", () => {
