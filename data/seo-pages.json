@@ -155,6 +155,14 @@
         {
           "title": "Migration from Sri Lanka to Australia",
           "href": "/migration-sri-lanka-to-australia"
+        },
+        {
+          "title": "Regional visas 491, 494 and 191",
+          "href": "/skilled-regional-visa-491-494-191"
+        },
+        {
+          "title": "Employer-sponsored visas",
+          "href": "/employer-sponsored-visas"
         }
       ]
     },
@@ -454,6 +462,18 @@
         {
           "title": "Student visa Australia requirements explained",
           "href": "/student-visa-australia-requirements"
+        },
+        {
+          "title": "Student Guardian visa 590",
+          "href": "/student-guardian-visa-590"
+        },
+        {
+          "title": "Student visa questions",
+          "href": "/migration-questions/student-visas"
+        },
+        {
+          "title": "Temporary Graduate visa 485",
+          "href": "/temporary-graduate-visa-485"
         }
       ]
     },
@@ -610,8 +630,8 @@
     "employerSponsored": {
       "path": "/employer-sponsored-visas",
       "title": "Employer Sponsored Visas Australia: 482, 186 & 494",
-      "metaTitle": "Employer Sponsored Visas Australia: 482, 186, 494 | MinRosh",
-      "metaDescription": "Employer-sponsored visas explained: Skills in Demand 482 streams, Employer Nomination Scheme 186 and regional 494, with costs and official links.",
+      "metaTitle": "Employer-Sponsored Visas Australia: 482, 186 & 494 | MinRosh",
+      "metaDescription": "Employer sponsorship in Australia: Skills in Demand 482 streams, the 186 visa, labour market testing, salary thresholds and changing employer.",
       "keywords": [
         "employer sponsored visa Australia",
         "Skills in Demand visa Australia",
@@ -645,6 +665,26 @@
         }
       ],
       "sections": [
+        {
+          "title": "The sponsorship and nomination steps",
+          "body": "Standard business sponsor: cost AUD 420.00 as published, checked 1 January 2027. A standard business sponsor can sponsor someone to work for them on a Skills in Demand visa (subclass 482) or a Skilled Employer Sponsored Regional (Provisional) visa (subclass 494). The sponsorship lasts 5 years from the date it is approved.\n\nNomination is the process of identifying a position to be filled by an overseas skilled worker in a business. Depending on the visa type, stream and occupation, the employer may need to be approved as a sponsor or have negotiated a labour agreement.\n\nBefore submitting a nomination, the employer must conduct labour market testing and meet salary and employment requirements. Employers using labour agreements can only nominate workers in occupations specified in their agreement; skilled occupation lists limit occupations for other visa types and streams.\n\nFor the 482, the worker must have an approved sponsor and be nominated for the visa.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/becoming-a-sponsor/standard-business-sponsor ; https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+        },
+        {
+          "title": "Labour market testing",
+          "body": "For some visa types, the employer must show it can't find a suitable Australian worker. Labour market testing (LMT) generally involves advertising the position in Australia.\n\nFrom 11 December 2023 it is no longer a requirement to advertise on the Government employment service Workforce Australia, so employers must conduct two valid advertisements instead of three.\n\nFor most nominations, the position must have been advertised for at least four weeks within the four month period immediately before lodging the nomination. If an Australian citizen or permanent resident was made redundant or retrenched from the nominated occupation within 4 months before lodgement, the advertising must have occurred since that date.\n\nThe advertisement must be in Australia, in English, and include the title or description of the position, the skills or experience required, the name of the approved sponsor or recruitment agency, and the salary if annual earnings are lower than AUD 96,400.\n\nAt least 2 advertisements must be published on accepted media, such as a prominent or professional recruitment website with national reach, national print media, national radio, or the business website if the sponsor is accredited. A general classifieds website or social media notification alone is not acceptable. LinkedIn's online recruitment platform is acceptable, but vacancies restricted to LinkedIn profile members only are not.\n\nEvidence of a total of 2 advertisements must be provided when the nomination is lodged. Labour agreement streams: where the labour agreement specifies, proof of LMT must also be provided. LMT is not required where a Minister of Religion Labour Agreement is being sought.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+        },
+        {
+          "title": "Salary requirements and income thresholds",
+          "body": "Employers nominating workers for subclass 482, 494, 186 and 187 must meet salary requirements. If the overseas worker will be paid less than AUD 250,000 a year, the employer must show the annual market salary rate (AMSR) was determined correctly, the worker will not be paid less than the AMSR, and both the AMSR and the worker's pay, excluding non-monetary benefits, are no less than the relevant income threshold.\n\nAs published on the official salary requirements page, checked 1 January 2027:\n• Core Skills Income Threshold (CSIT), for 482 Core Skills stream nominations and 186 nominations lodged on or after 7 December 2024: AUD 79,423 for nominations lodged between 1 July 2026 and 30 June 2027.\n• Specialist Skills Income Threshold (SSIT), for 482 Specialist Skills stream nominations: AUD 146,576 for nominations lodged between 1 July 2026 and 30 June 2027.\n• Temporary Skilled Migration Income Threshold (TSMIT), used for the 494 and the 187: AUD 79,423 for nominations lodged between 1 July 2026 and 30 June 2027. The TSMIT does not include non-monetary benefits such as accommodation or a car.\n\nThresholds are indexed annually, and changes apply from 1 July each year. The AMSR is the earnings an Australian citizen or permanent resident earns or would earn for equivalent full-time work for one year at the same workplace and location.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+        },
+        {
+          "title": "Changing employer or job on a 482",
+          "body": "A visa holder cannot start working for a different employer until that employer has a new approved nomination.\n\nIf a sponsor stops employing or sponsoring a worker, or the worker resigns, the sponsor must tell Home Affairs within 28 days. The employee has up to 180 days from the date they finish working to find another approved sponsor to nominate them, be granted a different visa, or leave Australia.\n\nA new nomination is needed if the worker's role changes to a new role with new duties, and the employee also needs to apply for and be granted a new visa. A worker can be promoted, or paid more, as long as their duties don't change.\n\nA new employer taking over a sponsorship must be an approved sponsor for the visa and lodge a nomination. The visa holder does not need a new visa application unless the visa is about to expire, unless they are moving from a labour agreement employer to a standard business sponsor.\n\nIf the visa is expiring and the employer wants to keep employing the worker, the employer must make a new nomination and the worker must apply for a new visa. The visa can't be extended.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/change-in-situation"
+        },
+        {
+          "title": "Labour agreements and DAMAs",
+          "body": "Types of labour agreements include industry labour agreements, Designated Area Migration Agreements (DAMA) and company specific labour agreements. There are currently ten industry agreements in place.\n\nA DAMA gives access to more occupations than the standard skilled migration program and uses the 482, 494 and 186 visas. There are currently 13 DAMAs.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements ; https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)"
+        },
         {
           "title": "Skills in Demand visa (subclass 482) streams",
           "body": "Core Skills stream: up to 4 years (Hong Kong passport holders up to 5); from AUD 4,015.00 as published, checked 1 January 2027. The occupation must be on the Core Skills Occupation List; the salary must meet the annual market salary rate and be no less than the Core Skills Income Threshold; at least 1 year of relevant experience; skills assessment if required; English unless exempt.\n\nSpecialist Skills stream: for occupations in ANZSCO Major Groups 1, 2, 4, 5 or 6; salary must meet the Specialist Skills Income Threshold; at least 1 year of relevant experience.\n\nLabour agreement stream: up to 4 years depending on the agreement (Hong Kong passport holders up to 5); at least 12 months of relevant full-time experience in the last 5 years unless the agreement says otherwise; the employer may sponsor permanent residence through the 186.\n\nHolders work only for their sponsor unless exempt.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/labour-agreement-stream"
@@ -724,16 +764,28 @@
       ],
       "related": [
         {
-          "href": "/australian-visas-official-sources",
-          "title": "Australian visas: official sources hub"
+          "href": "/migration-questions/employer-sponsored",
+          "title": "Employer-sponsored visa questions"
+        },
+        {
+          "href": "/skilled-regional-visa-491-494-191",
+          "title": "Regional visas 491, 494 and 191"
+        },
+        {
+          "href": "/other-work-visas-australia",
+          "title": "Other work visas"
         },
         {
           "href": "/skilled-migration",
           "title": "Skilled Migration"
         },
         {
-          "href": "/information-finder",
-          "title": "Official Information Finder"
+          "href": "/permanent-residency-australia",
+          "title": "Permanent residency Australia"
+        },
+        {
+          "href": "/australian-visas-official-sources",
+          "title": "Australian visas: official sources hub"
         },
         {
           "href": "/contact",
@@ -741,6 +793,14 @@
         }
       ],
       "relatedGuides": [
+        {
+          "href": "/migration-questions/employer-sponsored",
+          "title": "Employer-sponsored visa questions"
+        },
+        {
+          "href": "/skilled-regional-visa-491-494-191",
+          "title": "Regional visas 491, 494 and 191"
+        },
         {
           "href": "/migration-questions/skilled-visas",
           "title": "Skilled visa questions answered"
@@ -1569,8 +1629,8 @@
     "visaRefusalAppealGuide": {
       "path": "/visa-refusal-help-australia-art-review-guide",
       "title": "Visa refusal and ART review: general information",
-      "metaTitle": "Visa refusal and ART review information",
-      "metaDescription": "General information on visa refusal next steps in Australia, current Administrative Review Tribunal (ART) review themes, historical AAT context.",
+      "metaTitle": "Visa Refusal, ART Review and Appeals in Australia | MinRosh",
+      "metaDescription": "After an Australian visa refusal or cancellation: ART review, fees and time limits, the section 48 bar, cancellation notices and ministerial intervention.",
       "keywords": [
         "visa refusal ART review Australia",
         "Administrative Review Tribunal migration",
@@ -1595,6 +1655,26 @@
         }
       ],
       "sections": [
+        {
+          "title": "What the ART can review",
+          "body": "The Administrative Review Tribunal can review some, but not all, decisions about visas made by the Department of Home Affairs, the Minister for Home Affairs or the Minister for Immigration.\n\nThe decision letter from Home Affairs will tell the person if the ART can review the decision and if they are a person who can apply for review.\n\nThe ART cannot review a decision to cancel a visa made personally by the Minister for Home Affairs or Minister for Immigration, or review a decision if the person is not entitled to apply for review.\n\nThe ART can also review nomination refusals and decisions to bar, refuse to approve or cancel the approval of a sponsor.\n\nOfficial source: https://www.art.gov.au/applying-review/immigration-and-citizenship"
+        },
+        {
+          "title": "Time limits and fees for ART review",
+          "body": "Strict time limits apply when applying for a review. The time limit depends on the decision type and whether the person is in immigration detention, and the Home Affairs decision letter shows the time limit.\n\nFor migration visa refusal or cancellation reviews, the ART says it has no power to extend the time limit to apply for a review.\n\nAs published on the ART fees page, checked 1 January 2027, the fee for other migration decisions made under Part 5 of the Migration Act 1958 is $3,727. The reduced fee is 50% of the full fee if paying it would cause financial hardship (if eligible). The fee must be paid before the deadline for applying for review; if it is not, the application will be invalid.\n\nCharacter-related decisions under section 501 are listed separately, with a fee of $1,195.\n\nOfficial sources: https://www.art.gov.au/applying-review/immigration-and-citizenship ; https://www.art.gov.au/help-and-resources/fees"
+        },
+        {
+          "title": "Section 48 of the Migration Act",
+          "body": "Section 48 of the Migration Act 1958 applies to a non-citizen in the migration zone who does not hold a substantive visa and, after last entering Australia, was refused a visa (other than a refusal of a bridging visa or a refusal under section 501, 501A or 501B), or held a visa that was cancelled under listed sections, including 109, 116, 133A, 133C, 134, 137J or 137Q.\n\nSuch a person may, subject to the regulations, apply for a visa of a class prescribed for the purposes of the section, but not for a visa of any other class. This is commonly called the \"section 48 bar\".\n\nSource: Migration Act compilation read on 1 January 2027. Official source: https://www.legislation.gov.au/C1958A00062/latest/text"
+        },
+        {
+          "title": "Notice of proposed cancellation",
+          "body": "Under section 119 of the Migration Act, if the Minister is considering cancelling a visa under section 116, the Minister must notify the holder in writing that there appear to be grounds for cancelling it, give particulars of those grounds and of the information because of which they appear to exist, and invite the holder to show within a specified time that the grounds do not exist or that there is a reason why the visa should not be cancelled.\n\nPeople sometimes call this a \"NOICC\", but that acronym was not found on the official pages fetched for this research. The Migration Act heading is \"Notice of proposed cancellation\".\n\nOfficial source: https://www.legislation.gov.au/C1958A00062/latest/text"
+        },
+        {
+          "title": "Ministerial intervention",
+          "body": "Ministerial intervention under sections 351 and 501J is a process where the immigration minister may consider granting a visa. The person must have a decision from a review tribunal before the minister can exercise ministerial intervention. The minister is not required to consider a request and is not bound by any timeframes.\n\nThe minister's intervention powers are non-delegable and non-compellable: they may only be used by the minister personally, and the minister is not required to consider exercising them. Requests do not form part of the statutory visa application process.\n\nA request can be made after a decision by the Administrative Review Tribunal or the Administrative Appeals Tribunal. The powers are not available if there is no review decision by a merits review tribunal, a minister has already intervened to grant a visa, the review decision has been quashed by a court, or a tribunal returned the case and Home Affairs made a later decision.\n\nOn 4 September 2025 the Minister made Personal Procedural Decisions under sections 351 and 501J, and issued new Ministerial Instructions (amended 17 September 2025).\n\nOfficial source: https://immi.homeaffairs.gov.au/what-we-do/status-resolution-service/ministerial-intervention"
+        },
         {
           "title": "What to do immediately after a refusal",
           "body": "Start by reviewing the refusal notice carefully, especially review rights, deadlines, and reasons cited. Missing a review deadline can close options quickly, so early triage is critical."
@@ -1660,6 +1740,22 @@
         }
       ],
       "sections": [
+        {
+          "title": "Who can give immigration assistance",
+          "body": "Immigration assistance includes preparing or helping to prepare a visa application, advising about a visa application or visa matter, and representing a person in proceedings before a court or review authority. A person appointed to give immigration assistance must be a registered migration agent, a legal practitioner, or an exempt person.\n\nIn Australia, only registered migration agents and legal practitioners can lawfully charge for immigration assistance.\n\nOfficial sources: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application ; https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+        },
+        {
+          "title": "How to check the Register of Migration Agents",
+          "body": "Anyone wanting a migration agent should only use an agent registered with the Office of the Migration Agents Registration Authority (OMARA). The Register can be searched by location, name, or the migration agent registration number (MARN), and includes agents working outside Australia.\n\nRegister search: https://portal.mara.gov.au/search-the-register-of-migration-agents/\n\nA registered migration agent must give the client the Consumer guide, which is available in 38 community languages and explains the role of agents, who can provide immigration assistance, and how to complain to OMARA.\n\nThe current Code of Conduct for registered migration agents came into effect on 1 March 2022. Changes to section 19 of the Code took effect on 16 December 2026, with transitional arrangements until 15 March 2027.\n\nOfficial sources: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent ; https://www.mara.gov.au/tools-for-registered-agents/code-of-conduct"
+        },
+        {
+          "title": "Complaints",
+          "body": "Complaining about a registered migration agent will not affect the visa application. If an issue cannot be resolved with the agent, a complaint can be made to OMARA. OMARA does not have the power to order an agent to refund fees.\n\nOfficial source: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+        },
+        {
+          "title": "Visa scams and warning signs",
+          "body": "Home Affairs says any provider of immigration assistance who tells a person they can fast track or guarantee an Australian visa is lying and may be trying to scam them.\n\nHome Affairs warns about scam agents who pretend to be registered migration agents. Scam agents might not know migration law, give incorrect advice or make false promises, not lodge the application and simply take the money, provide false documents, or not tell the person when a decision is made.\n\nThe applicant is responsible for checking the conditions of the visa applied for, even if someone else completes and submits the application.\n\nIn Australia, it is illegal for a third party to provide paid immigration assistance unless they are a registered migration agent with OMARA or an Australian legal practitioner.\n\nSuspected visa scams can be reported to Border Watch, and reports can be made anonymously.\n\nOfficial sources: https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent ; https://immi.homeaffairs.gov.au/help-support/visa-scams/overview"
+        },
         {
           "title": "What a registered migration agent usually handles",
           "body": "A registered migration agent can provide regulated migration advice and application strategy within migration practice settings. Many applicants use this model for skilled, partner, student, and employer-sponsored pathways. MinRosh is not an RMA and does not offer these services."

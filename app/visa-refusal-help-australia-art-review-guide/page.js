@@ -54,6 +54,14 @@ export default function VisaRefusalAppealGuidePage() {
         faq={guideData.faq}
         related={[
           guideData.relatedService,
+          { href: "/migration-questions/refusals-and-review", title: "Visa refusal and review questions" },
+          { href: "/migration-questions/fees-processing-refusals", title: "Fees, processing and refusals questions" },
+          { href: "/bridging-visas-australia", title: "Bridging visas Australia" },
+          {
+            href: "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            title: "Lawyer vs migration agent",
+          },
+          { href: "/updates/bridging-visa-reform-december-2026", title: "Bridging visa reform (Dec 2026)" },
           { href: "/contact", title: "Contact MinRosh Migration" },
           { href: "/book-information-session", title: "Book a session" },
         ]}

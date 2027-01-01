@@ -54,8 +54,12 @@ export default function ImmigrationLawyerVsAgentGuidePage() {
         faq={guideData.faq}
         related={[
           guideData.relatedService,
+          { href: "/migration-questions/migration-agents", title: "Migration agent questions" },
+          { href: "/code-of-conduct", title: "Code of conduct" },
+          { href: "/complaints", title: "Complaints" },
+          { href: "/visa-refusal-help-australia-art-review-guide", title: "Visa refusal and ART review" },
           { href: "/contact", title: "Contact MinRosh Migration" },
-          { href: "/skilled-migration", title: "Skilled migration service" },
+          { href: "/skilled-migration", title: "Skilled migration" },
         ]}
       />
         </div>

@@ -95,6 +95,31 @@
         "question": "What is SkillSelect?",
         "topicSlug": "skillselect-eoi",
         "href": "/migration-questions/skillselect-eoi"
+      },
+      {
+        "question": "What is the Skills in Demand visa (subclass 482)?",
+        "topicSlug": "employer-sponsored",
+        "href": "/migration-questions/employer-sponsored"
+      },
+      {
+        "question": "What is a designated regional area?",
+        "topicSlug": "regional-migration",
+        "href": "/migration-questions/regional-migration"
+      },
+      {
+        "question": "What is the Student Guardian visa (subclass 590)?",
+        "topicSlug": "student-visas",
+        "href": "/migration-questions/student-visas"
+      },
+      {
+        "question": "Can every visa refusal be reviewed by the ART?",
+        "topicSlug": "refusals-and-review",
+        "href": "/migration-questions/refusals-and-review"
+      },
+      {
+        "question": "How do I check if a migration agent is registered?",
+        "topicSlug": "migration-agents",
+        "href": "/migration-questions/migration-agents"
       }
     ],
     "officialPages": [
@@ -2639,7 +2664,11 @@
         "student visa cost",
         "student visa work hours",
         "genuine student requirement",
-        "oshc"
+        "oshc",
+        "student guardian visa",
+        "590 visa",
+        "oshc exceptions",
+        "course change"
       ],
       "questions": [
         {
@@ -2816,6 +2845,201 @@
           "relatedGuide": {
             "href": "/tools/student-country-cost-planner",
             "title": "Student country cost planner"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-10",
+          "question": "What is the Student Guardian visa (subclass 590)?",
+          "answer": "The Student Guardian visa is for a visit to support a child who holds a student visa. It is a temporary visa, and Home Affairs determines its length by the student visa holder's stay and their age. The holder can care for more than one student but cannot work. Confirm current rules on the official Student Guardian visa page.",
+          "keywords": [
+            "student",
+            "guardian",
+            "visa",
+            "subclass",
+            "590",
+            "student guardian"
+          ],
+          "officialSource": {
+            "label": "Student Guardian visa 590",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+          },
+          "relatedGuide": {
+            "href": "/student-guardian-visa-590",
+            "title": "Student Guardian visa 590"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-11",
+          "question": "Who can be a student guardian?",
+          "answer": "The applicant must be the student's parent, a person who has custody of the student, or a relative aged 21 or older who is nominated in writing by a parent or custodian. Relatives for this visa include grandparents, siblings, aunts, uncles, nieces and nephews. Confirm eligibility details on the official Student Guardian visa page.",
+          "keywords": [
+            "student",
+            "guardian",
+            "590"
+          ],
+          "officialSource": {
+            "label": "Student Guardian visa 590",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+          },
+          "relatedGuide": {
+            "href": "/student-guardian-visa-590",
+            "title": "Student Guardian visa 590"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-12",
+          "question": "How much does a Student Guardian visa cost?",
+          "answer": "As published on the official 590 page, checked 1 January 2027, the cost is from AUD 2,500.00, with concessions in limited circumstances. If the applicant is eligible to apply in Australia, an extra application charge may apply. Confirm current charges on the official page before applying.",
+          "keywords": [
+            "much",
+            "student",
+            "guardian",
+            "visa",
+            "cost",
+            "590"
+          ],
+          "officialSource": {
+            "label": "Student Guardian visa 590",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-13",
+          "question": "Can a student guardian study in Australia?",
+          "answer": "A 590 holder can study an English Language Intensive Course for Overseas Students (ELICOS) for less than 20 hours per week, or any other study or training for no more than 3 months. The holder cannot work. Confirm current study limits on the official Student Guardian visa page.",
+          "keywords": [
+            "student",
+            "guardian",
+            "study",
+            "australia",
+            "elicos",
+            "590"
+          ],
+          "officialSource": {
+            "label": "Student Guardian visa 590",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+          },
+          "relatedGuide": {
+            "href": "/student-guardian-visa-590",
+            "title": "Student Guardian visa 590"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-14",
+          "question": "Can a student guardian apply from inside Australia?",
+          "answer": "A person can apply for a new Student Guardian visa in Australia if they currently hold a Student Guardian visa and the student they care for continues to study in Australia. Holders of some visas, including visitor, working holiday, 482 and 485 visas, can't apply for a 590 in Australia. Confirm eligibility on the official page.",
+          "keywords": [
+            "student",
+            "guardian",
+            "apply",
+            "inside",
+            "australia",
+            "onshore",
+            "590"
+          ],
+          "officialSource": {
+            "label": "Student Guardian visa 590",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+          },
+          "relatedGuide": {
+            "href": "/student-guardian-visa-590",
+            "title": "Student Guardian visa 590"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-15",
+          "question": "What is the difference between the Genuine Student and Genuine Temporary Entrant requirements?",
+          "answer": "The Genuine Student (GS) requirement applies to student visa applications lodged on or after 23 March 2024. Applications lodged before that date are assessed under the Genuine Temporary Entrant (GTE) requirement. Under GS, future intentions such as later applying for permanent residence do not count against an applicant. Confirm current details on the official Genuine Student page.",
+          "keywords": [
+            "difference",
+            "between",
+            "genuine",
+            "student",
+            "temporary",
+            "entrant",
+            "gs",
+            "gte"
+          ],
+          "officialSource": {
+            "label": "Genuine Student requirement",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-16",
+          "question": "Who does not need OSHC?",
+          "answer": "Students must hold Overseas Student Health Cover unless an exception applies. Home Affairs lists exceptions for a Norwegian student covered by the Norwegian National Insurance Scheme, a Swedish student covered by Kammarkollegiet, and a Belgian student covered under the Reciprocal Health Care Agreement with Australia. Confirm exceptions on the official Student visa page.",
+          "keywords": [
+            "need",
+            "oshc",
+            "exception"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-17",
+          "question": "What happens if a Confirmation of Enrolment is cancelled?",
+          "answer": "A CoE is no longer valid if it is cancelled or the course is complete. The student must hold a valid CoE when Home Affairs decides the visa, and if a CoE is not provided at lodgement, the application will be invalid. Confirm CoE requirements on the official Student visa page before lodging or changing enrolment.",
+          "keywords": [
+            "happens",
+            "confirmation",
+            "enrolment",
+            "cancelled",
+            "coe"
+          ],
+          "officialSource": {
+            "label": "Student visa 500",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+          },
+          "relatedGuide": {
+            "href": "/student-visa-australia-requirements",
+            "title": "Student visa requirements"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "student-visas-18",
+          "question": "What should a student do before changing course?",
+          "answer": "Home Affairs asks students to tell it if they want to make changes to their education situation before doing so, and to make sure they continue to meet their visa conditions, or the visa may be cancelled. Conditions that might be attached to a student visa include 8203 \"Limited study change\" and 8202 \"Meet course requirements\". Confirm current guidance on the official pages.",
+          "keywords": [
+            "should",
+            "student",
+            "before",
+            "changing",
+            "course",
+            "course change",
+            "8203"
+          ],
+          "officialSource": {
+            "label": "Change in study situation",
+            "href": "https://immi.homeaffairs.gov.au/change-in-situation/study-situation"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
           },
           "lastChecked": "1 Jan 2027"
         }
@@ -3548,6 +3772,1919 @@
           "relatedGuide": {
             "href": "/about",
             "title": "About"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "regional-migration",
+      "title": "Regional migration questions answered",
+      "metaTitle": "Regional Migration Questions Answered | MinRosh Migration",
+      "metaDescription": "Plain-English answers about regional visas 491, 494 and 191, designated regional areas and regional postcodes, linked to official Home Affairs sources.",
+      "intro": "Short answers about Australia's regional visas and designated regional areas, each linked to the official Home Affairs page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/skilled-regional-visa-491-494-191",
+      "guideTitle": "Skilled regional visas 491, 494 and 191",
+      "keywords": [
+        "regional visa australia",
+        "designated regional area australia",
+        "491 visa to pr",
+        "191 visa",
+        "494 visa",
+        "dama visa"
+      ],
+      "questions": [
+        {
+          "id": "regional-migration-01",
+          "question": "What is a designated regional area?",
+          "answer": "Most locations in Australia outside Sydney, Melbourne and Brisbane are classed as designated regional areas for migration purposes. Home Affairs groups areas into Category 1 Major Cities, Category 2 Cities and Major Regional Centres, and Category 3 Regional Centres and Other Regional Areas. A postcode list specifies the designated regional areas. Confirm the current list on the official page.",
+          "keywords": [
+            "designated",
+            "regional",
+            "area"
+          ],
+          "officialSource": {
+            "label": "Eligible regional areas",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration/eligible-regional-areas"
+          },
+          "relatedGuide": {
+            "href": "/skilled-regional-visa-491-494-191",
+            "title": "Skilled regional visas 491, 494 and 191"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-02",
+          "question": "Are Perth, Adelaide, the Gold Coast or Canberra regional for migration?",
+          "answer": "Yes, for regional incentives. Category 2 \"Cities and Major Regional Centres\" lists Perth, Adelaide, the Gold Coast, the Sunshine Coast, Canberra, Newcastle/Lake Macquarie, Wollongong/Illawarra, Geelong and Hobart. Sydney, Melbourne and Brisbane are Category 1 and do not receive regional incentives. Confirm current categories on the official regional migration page.",
+          "keywords": [
+            "perth",
+            "adelaide",
+            "gold",
+            "coast",
+            "canberra",
+            "regional"
+          ],
+          "officialSource": {
+            "label": "Regional migration",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration"
+          },
+          "relatedGuide": {
+            "href": "/state-nomination-australia",
+            "title": "State nomination Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-03",
+          "question": "Where is the regional postcode list?",
+          "answer": "Home Affairs publishes a list of postcodes that specify designated regional areas. It applies to visas including the 491, 494, 189, 190, 186, 482 and the second Temporary Graduate 485. The Working Holiday Maker program uses a different postcode list. Confirm the current postcodes on the official eligible regional areas page.",
+          "keywords": [
+            "regional",
+            "postcode",
+            "list"
+          ],
+          "officialSource": {
+            "label": "Eligible regional areas",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration/eligible-regional-areas"
+          },
+          "relatedGuide": {
+            "href": "/skilled-regional-visa-491-494-191",
+            "title": "Skilled regional visas 491, 494 and 191"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-04",
+          "question": "What is the 491 visa?",
+          "answer": "The Skilled Work Regional (Provisional) visa (subclass 491) is for skilled workers who want to live and work in regional Australia. It lets the holder stay 5 years, live, work and study in a designated regional area, and apply for permanent residence after 3 years from grant. Confirm current settings on the official 491 application page.",
+          "keywords": [
+            "491",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+          },
+          "relatedGuide": {
+            "href": "/skilled-regional-visa-491-494-191",
+            "title": "Skilled regional visas 491, 494 and 191"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-05",
+          "question": "How much does a 491 visa cost?",
+          "answer": "As published on the official 491 page, checked 1 January 2027, the cost is from AUD 6,140.00, with concessions in limited circumstances. The Visa Pricing Estimator shows the cost for a particular application. Confirm current charges on the official page before lodging.",
+          "keywords": [
+            "much",
+            "491",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-06",
+          "question": "Can a relative sponsor me for a 491 visa?",
+          "answer": "Home Affairs says a 491 applicant must be nominated by a state or territory government agency, or sponsored by an eligible relative. The sponsor must be 18 or older, usually resident in a designated area, an Australian citizen, permanent resident or eligible New Zealand citizen, and an eligible relative such as a parent, sibling, aunt, uncle, grandparent or first cousin. Home Affairs must approve the sponsorship.",
+          "keywords": [
+            "relative",
+            "sponsor",
+            "491",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+          },
+          "relatedGuide": {
+            "href": "/skilled-regional-visa-491-494-191",
+            "title": "Skilled regional visas 491, 494 and 191"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-07",
+          "question": "How do I go from a 491 visa to PR?",
+          "answer": "The 491 holder can apply for permanent residence through the Permanent Residence (Skilled Regional) visa (subclass 191). Unless the 491 has been held for 3 years, holders cannot apply for other permanent visas such as the 189, 190 or 186. Confirm pathway rules on the official 491 application page.",
+          "keywords": [
+            "go",
+            "491",
+            "visa",
+            "pr",
+            "191"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+          },
+          "relatedGuide": {
+            "href": "/state-nomination-australia",
+            "title": "State nomination Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-08",
+          "question": "What is the 494 visa?",
+          "answer": "The Skilled Employer Sponsored Regional (Provisional) visa (subclass 494) lets regional employers sponsor skilled workers where they can't find an appropriately skilled Australian worker. It allows the holder to live, work and study only in designated regional areas for 5 years, and to apply for permanent residence after 3 years from grant. Confirm current streams on the official 494 pages.",
+          "keywords": [
+            "494",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skilled Employer Sponsored Regional 494",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-09",
+          "question": "What is the 191 visa?",
+          "answer": "The Permanent Residence (Skilled Regional) visa (subclass 191) Regional Provisional stream is for people who have lived and worked in designated regional areas on an eligible visa. The applicant must hold an eligible visa for at least 3 years, provide ATO notices of assessment for 3 income years out of the 5 years of the eligible visa, and have complied with visa conditions. There is no minimum income requirement.",
+          "keywords": [
+            "191",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skilled Regional 191 Regional Provisional",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-regional-191/regional-provisional"
+          },
+          "relatedGuide": {
+            "href": "/permanent-residency-australia",
+            "title": "Permanent residency Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-10",
+          "question": "How much does the 191 visa cost?",
+          "answer": "As published on the official 191 Regional Provisional stream page, checked 1 January 2027, the cost is from AUD 630.00, with concessions in limited circumstances. The Hong Kong stream is listed separately from AUD 6,135.00. Confirm current charges on the official pages before applying.",
+          "keywords": [
+            "much",
+            "191",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Skilled Regional 191 Regional Provisional",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-regional-191/regional-provisional"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-11",
+          "question": "Do 491 holders have to live in a regional area?",
+          "answer": "The 491 page says the holder and family members who hold the visa need to live, work and study in a designated regional area. The 491 conditions list includes condition 8579, \"Live, study and work in a designated regional area\". Confirm current conditions on the official pages and in VEVO after grant.",
+          "keywords": [
+            "491",
+            "holders",
+            "live",
+            "regional",
+            "area",
+            "8579"
+          ],
+          "officialSource": {
+            "label": "Skilled Work Regional 491",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "regional-migration-12",
+          "question": "What is a DAMA?",
+          "answer": "A Designated Area Migration Agreement is a formal agreement between the Australian Government and a state or territory government or regional authority. It gives access to more occupations than the standard skilled migration program and uses the 482, 494 and 186 visas. Home Affairs lists 13 DAMAs currently in place. Confirm current DAMA arrangements on the official page.",
+          "keywords": [
+            "dama"
+          ],
+          "officialSource": {
+            "label": "Designated Area Migration Agreements",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)"
+          },
+          "relatedGuide": {
+            "href": "/skilled-regional-visa-491-494-191",
+            "title": "Skilled regional visas 491, 494 and 191"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "employer-sponsored",
+      "title": "Employer-sponsored visa questions answered",
+      "metaTitle": "Employer-Sponsored Visa Questions Answered | MinRosh",
+      "metaDescription": "Answers about the Skills in Demand 482 visa, the 186 visa, labour market testing, salary thresholds and changing employer, with official sources.",
+      "intro": "Short answers about employer sponsorship in Australia, each linked to the official Home Affairs page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/employer-sponsored-visas",
+      "guideTitle": "Employer-sponsored visas",
+      "keywords": [
+        "482 visa requirements",
+        "skills in demand visa streams",
+        "labour market testing australia",
+        "core skills income threshold",
+        "482 change employer",
+        "186 visa requirements"
+      ],
+      "questions": [
+        {
+          "id": "employer-sponsored-01",
+          "question": "What is the Skills in Demand visa (subclass 482)?",
+          "answer": "The Skills in Demand visa is a temporary visa that lets an employer sponsor a suitably skilled worker to fill a position they can't find a suitably skilled Australian to fill. The worker must have an approved sponsor and be nominated for the visa. Home Affairs lists three streams: Core Skills, Specialist Skills and Labour agreement. Confirm current streams on the official page.",
+          "keywords": [
+            "skills",
+            "demand",
+            "visa",
+            "subclass",
+            "482"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand 482",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-02",
+          "question": "How long can I stay on a 482 visa?",
+          "answer": "The Core Skills and Specialist Skills streams allow a stay of up to 4 years, and Hong Kong passport holders may stay up to 5 years. The Labour agreement stream allows up to a maximum of 4 years, depending on the terms of the labour agreement. Confirm current stay settings on the official Skills in Demand page.",
+          "keywords": [
+            "long",
+            "stay",
+            "482",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand 482",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-03",
+          "question": "How much does a 482 visa cost?",
+          "answer": "As published on the official 482 page, checked 1 January 2027, the cost is from AUD 4,015.00 for each stream, with concessions in limited circumstances. Confirm current charges on the official Skills in Demand page before lodging an application.",
+          "keywords": [
+            "much",
+            "482",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand 482",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-04",
+          "question": "What is the difference between the Core Skills and Specialist Skills streams?",
+          "answer": "In the Core Skills stream, the worker must be nominated for an occupation on the Core Skills Occupation List, be paid the annual market salary rate and no less than the Core Skills Income Threshold, and have at least 1 year of relevant work experience. In the Specialist Skills stream, the occupation must be in ANZSCO Major Groups 1, 2, 4, 5 or 6, the salary must meet the Specialist Skills Income Threshold, and at least 1 year of relevant work experience is required.",
+          "keywords": [
+            "difference",
+            "between",
+            "core",
+            "skills",
+            "specialist",
+            "streams",
+            "core skills",
+            "specialist skills"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand Core Skills stream",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-05",
+          "question": "What is labour market testing?",
+          "answer": "Labour market testing generally involves advertising a position in Australia to show that a suitable Australian worker can't be found. Since 11 December 2023, employers must conduct two valid advertisements instead of three. For most nominations, the position must have been advertised for at least four weeks within the four months before the nomination is lodged. Confirm current LMT rules on the official page.",
+          "keywords": [
+            "labour",
+            "market",
+            "testing",
+            "lmt"
+          ],
+          "officialSource": {
+            "label": "Labour market testing",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-06",
+          "question": "Does a job advertisement have to show the salary?",
+          "answer": "Home Affairs says the advertisement must include the salary for the position if the annual earnings are lower than AUD 96,400. A salary range is acceptable. Confirm current advertising requirements on the official labour market testing page before lodging a nomination.",
+          "keywords": [
+            "job",
+            "advertisement",
+            "show",
+            "salary"
+          ],
+          "officialSource": {
+            "label": "Labour market testing",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-07",
+          "question": "What is the Core Skills Income Threshold?",
+          "answer": "The Core Skills Income Threshold applies to 482 Core Skills stream nominations and to 186 nominations lodged on or after 7 December 2024. As published on the official salary requirements page, checked 1 January 2027, it is AUD 79,423 for nominations lodged between 1 July 2026 and 30 June 2027. Thresholds are indexed from 1 July each year.",
+          "keywords": [
+            "core",
+            "skills",
+            "income",
+            "threshold",
+            "csit"
+          ],
+          "officialSource": {
+            "label": "Salary requirements",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-08",
+          "question": "What is the Specialist Skills Income Threshold?",
+          "answer": "The Specialist Skills Income Threshold applies to 482 Specialist Skills stream nominations. As published on the official salary requirements page, checked 1 January 2027, it is AUD 146,576 for nominations lodged between 1 July 2026 and 30 June 2027. Confirm the current indexed figure on the official salary requirements page.",
+          "keywords": [
+            "specialist",
+            "skills",
+            "income",
+            "threshold",
+            "ssit"
+          ],
+          "officialSource": {
+            "label": "Salary requirements",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-09",
+          "question": "How much does it cost an employer to become a standard business sponsor?",
+          "answer": "As published on the official standard business sponsor page, checked 1 January 2027, the cost is AUD 420.00. The sponsorship lasts 5 years from approval and lets the business sponsor workers on the 482 or 494 visa. Confirm current sponsorship charges on the official page.",
+          "keywords": [
+            "much",
+            "cost",
+            "employer",
+            "become",
+            "standard",
+            "business",
+            "sponsor",
+            "420"
+          ],
+          "officialSource": {
+            "label": "Standard business sponsor",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/becoming-a-sponsor/standard-business-sponsor"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-10",
+          "question": "Can a 482 visa holder change employer?",
+          "answer": "Home Affairs says a visa holder cannot start working for a different employer until that employer has a new approved nomination. If employment ends, the worker has up to 180 days to find another approved sponsor to nominate them, be granted a different visa, or leave Australia. Confirm current change-in-situation rules on the official page.",
+          "keywords": [
+            "482",
+            "visa",
+            "holder",
+            "change",
+            "employer",
+            "change employer"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand change in situation",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/change-in-situation"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-11",
+          "question": "Can a 482 visa lead to permanent residence?",
+          "answer": "The 482 Labour agreement stream page says the holder can have their employer sponsor them for permanent residence through the Employer Nomination Scheme (subclass 186). The 186 Temporary Residence Transition stream is for people who hold a 457, 482 or eligible bridging visa and usually have worked in eligible sponsored employment for at least 2 years full time. Confirm stream rules on the official pages.",
+          "keywords": [
+            "482",
+            "visa",
+            "lead",
+            "permanent",
+            "residence",
+            "186"
+          ],
+          "officialSource": {
+            "label": "Skills in Demand labour agreement stream",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/labour-agreement-stream"
+          },
+          "relatedGuide": {
+            "href": "/permanent-residency-australia",
+            "title": "Permanent residency Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-12",
+          "question": "What is the 186 visa?",
+          "answer": "The Employer Nomination Scheme visa (subclass 186) lets skilled workers nominated by their employer live and work in Australia permanently. It has Direct Entry, Temporary Residence Transition and Labour agreement streams. As published on the official page, checked 1 January 2027, the cost is from AUD 6,140.00. Confirm current stream rules and charges on the official page.",
+          "keywords": [
+            "186",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Employer Nomination Scheme 186",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "employer-sponsored-13",
+          "question": "Can an employer keep a sponsored worker's passport?",
+          "answer": "No. Home Affairs says it is a crime for an employer to keep a migrant worker's passport, and employers cannot threaten to cancel a visa or ask a worker to repay sponsorship, nomination or recruitment costs. Employers cannot cancel a visa, even if visa conditions have been broken. Confirm worker protections on the official migrant worker information page.",
+          "keywords": [
+            "employer",
+            "keep",
+            "sponsored",
+            "worker's",
+            "passport",
+            "protections"
+          ],
+          "officialSource": {
+            "label": "Information for migrant workers",
+            "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/migrant-worker-protections/information-for-migrant-workers"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "other-work-visas",
+      "title": "Other work visa questions answered",
+      "metaTitle": "Other Work Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about Australia's Training 407, short stay specialist 400, Temporary Activity 408 and National Innovation 858 visas, with official sources.",
+      "intro": "Short answers about Australian work visas outside the main skilled and employer-sponsored routes, each linked to the official Home Affairs page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/other-work-visas-australia",
+      "guideTitle": "Other work visas Australia",
+      "keywords": [
+        "training visa 407",
+        "subclass 400 visa",
+        "408 visa",
+        "temporary activity visa",
+        "national innovation visa",
+        "business innovation visa 188 closed"
+      ],
+      "questions": [
+        {
+          "id": "other-work-visas-01",
+          "question": "What is the Training visa (subclass 407)?",
+          "answer": "The Training visa lets the holder take part in workplace-based occupational training to improve skills for their job, area of tertiary study or field of expertise, or in a professional development training program. It is temporary, with a stay of up to 2 years. Home Affairs says it is not intended to fill workforce shortages. Confirm current rules on the official Training visa page.",
+          "keywords": [
+            "training",
+            "visa",
+            "subclass",
+            "407"
+          ],
+          "officialSource": {
+            "label": "Training visa 407",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/training-407"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-02",
+          "question": "Can I apply for a Training visa while in Australia?",
+          "answer": "From 12 November 2026, applicants must be outside Australia when they apply for a Training visa and when it is granted. An application made while in Australia from that date is invalid, even if ImmiAccount allows it to be submitted. Confirm the current application rules on the official changes page.",
+          "keywords": [
+            "apply",
+            "training",
+            "visa",
+            "while",
+            "australia",
+            "407",
+            "onshore"
+          ],
+          "officialSource": {
+            "label": "Changes to Training visa 407 application rules",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-03",
+          "question": "How much does a Training visa cost?",
+          "answer": "As published on the official 407 page, checked 1 January 2027, the cost is from AUD 535.00, with concessions in limited circumstances. Confirm current charges on the official Training visa page before lodging an application. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "much",
+            "training",
+            "visa",
+            "cost",
+            "407"
+          ],
+          "officialSource": {
+            "label": "Training visa 407",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/training-407"
+          },
+          "relatedGuide": {
+            "href": "/australia-visa-fees-and-costs-guide",
+            "title": "Visa fees and costs guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-04",
+          "question": "What is the subclass 400 visa?",
+          "answer": "The Temporary Work (Short Stay Specialist) visa, Highly Specialised Work stream, lets the holder do short-term, highly specialised work in Australia. It can be granted for up to 6 months, and generally a strong business case is needed for a stay longer than 3 months. It can't be applied for in Australia or extended. Confirm current rules on the official page.",
+          "keywords": [
+            "subclass",
+            "400",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Temporary Work 400",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-work-400"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-05",
+          "question": "What is the Temporary Activity visa (subclass 408)?",
+          "answer": "The 408 visa lets the holder come to Australia to do specific types of work on a short-term, temporary basis. It has several streams, including Australian Government Endorsed Events, Special Program, Religious Work, Research activities, Sporting Activities, Entertainment Activities and Superyacht Crew. Confirm current streams on the official Temporary Activity visa page.",
+          "keywords": [
+            "temporary",
+            "activity",
+            "visa",
+            "subclass",
+            "408"
+          ],
+          "officialSource": {
+            "label": "Temporary Activity 408",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-06",
+          "question": "How long can I stay on a 408 visa?",
+          "answer": "The stay depends on the stream. For example, the Invited Participant stream allows up to 3 months, Special Program and Superyacht Crew up to 12 months, and Religious Work, Research, Sporting and Entertainment activities up to 2 years. The Australian Government Endorsed Events stream allows the duration of the event, or up to 4 years depending on circumstances. Confirm stream stays on the official page.",
+          "keywords": [
+            "long",
+            "stay",
+            "408",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "Temporary Activity 408",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-07",
+          "question": "What is the National Innovation visa (subclass 858)?",
+          "answer": "The National Innovation visa is a permanent, invitation-only visa for people with an internationally recognised record of exceptional and outstanding achievement in a profession, a sport, the arts, or academia and research. Some Home Affairs pages still refer to subclass 858 as the Global Talent visa. Confirm current settings on the official National Innovation visa pages.",
+          "keywords": [
+            "national",
+            "innovation",
+            "visa",
+            "subclass",
+            "858"
+          ],
+          "officialSource": {
+            "label": "National Innovation visa 858",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-08",
+          "question": "Do I need a nomination for the National Innovation visa?",
+          "answer": "Yes. The applicant needs a nominator with a national reputation in their area of talent who is an Australian citizen, permanent resident, eligible New Zealand citizen or Australian organisation. The applicant must also be invited and apply within 60 days of the invitation. Confirm nomination and invitation rules on the official page.",
+          "keywords": [
+            "need",
+            "nomination",
+            "national",
+            "innovation",
+            "visa",
+            "858"
+          ],
+          "officialSource": {
+            "label": "National Innovation visa 858",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-09",
+          "question": "How long does a National Innovation visa EOI stay active?",
+          "answer": "Home Affairs says EOIs remain active for 2 years from the date of submission. If no invitation is received within that period, the EOI expires. Confirm current EOI settings on the official National Innovation visa page before submitting an expression of interest.",
+          "keywords": [
+            "long",
+            "national",
+            "innovation",
+            "visa",
+            "eoi",
+            "stay",
+            "858"
+          ],
+          "officialSource": {
+            "label": "National Innovation visa",
+            "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/visas-for-innovation/national-innovation-visa"
+          },
+          "relatedGuide": {
+            "href": "/migration-questions/skillselect-eoi",
+            "title": "SkillSelect and EOI questions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "other-work-visas-10",
+          "question": "Can I still apply for a business innovation visa?",
+          "answer": "Home Affairs says the Business Innovation and Investment Program (BIIP) is closed as of 31 July 2024, and applications made before that date will still be processed. The 188 Business Innovation and Investor stream pages state those streams closed to new applications on 31 July 2024. Confirm current status on the official Business Innovation and Investment page.",
+          "keywords": [
+            "still",
+            "apply",
+            "business",
+            "innovation",
+            "visa",
+            "188",
+            "biip"
+          ],
+          "officialSource": {
+            "label": "Business Innovation and Investment 188",
+            "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/business-innovation-and-investment-188"
+          },
+          "relatedGuide": {
+            "href": "/other-work-visas-australia",
+            "title": "Other work visas Australia"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "refusals-and-review",
+      "title": "Visa refusal and review questions answered",
+      "metaTitle": "Visa Refusal and Review Questions Answered | MinRosh",
+      "metaDescription": "Answers about visa refusals, ART review fees and time limits, section 48, cancellation notices and ministerial intervention, with official sources.",
+      "intro": "Short answers about what official sources say after a visa refusal or cancellation, each linked to the official page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/visa-refusal-help-australia-art-review-guide",
+      "guideTitle": "Visa refusal and ART review guide",
+      "keywords": [
+        "art review",
+        "visa refusal australia",
+        "section 48",
+        "ministerial intervention",
+        "notice of proposed cancellation",
+        "art fees"
+      ],
+      "questions": [
+        {
+          "id": "refusals-and-review-01",
+          "question": "Can every visa refusal be reviewed by the ART?",
+          "answer": "No. The Administrative Review Tribunal can review some, but not all, decisions about visas. The decision letter from Home Affairs will tell the person if the ART can review the decision and if they can apply for review. Confirm review rights from the decision letter and the official ART immigration page.",
+          "keywords": [
+            "every",
+            "visa",
+            "refusal",
+            "reviewed",
+            "art"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-02",
+          "question": "How long do I have to apply for ART review?",
+          "answer": "The ART says strict time limits apply, and the time limit depends on the decision type and whether the person is in immigration detention. The Home Affairs decision letter shows the time limit. For migration visa refusal or cancellation reviews, the ART says it has no power to extend the time limit. Confirm the deadline on the decision letter.",
+          "keywords": [
+            "long",
+            "apply",
+            "art",
+            "review",
+            "time limit"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-03",
+          "question": "How much does an ART migration review cost?",
+          "answer": "As published on the ART fees page, checked 1 January 2027, the fee for other migration decisions under Part 5 of the Migration Act is $3,727. A reduced fee of 50% may apply if paying the full fee would cause financial hardship and the person is eligible. Confirm current fees on the official ART fees page.",
+          "keywords": [
+            "much",
+            "art",
+            "migration",
+            "review",
+            "cost",
+            "fee"
+          ],
+          "officialSource": {
+            "label": "ART fees",
+            "href": "https://www.art.gov.au/help-and-resources/fees"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-04",
+          "question": "Can the ART review a cancellation made by the Minister?",
+          "answer": "The ART says it cannot review a decision to cancel a visa made personally by the Minister for Home Affairs or Minister for Immigration. Confirm what the decision letter says about review rights and check the official ART immigration and citizenship page for current guidance.",
+          "keywords": [
+            "art",
+            "review",
+            "cancellation",
+            "made",
+            "minister"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-05",
+          "question": "What is the section 48 bar?",
+          "answer": "Section 48 of the Migration Act limits the visas that some people in Australia can apply for. It applies to a non-citizen in the migration zone who does not hold a substantive visa and, after last entering Australia, was refused a visa (with listed exceptions) or held a visa cancelled under listed sections. That person may apply only for a visa of a prescribed class.",
+          "keywords": [
+            "section",
+            "48",
+            "bar",
+            "section 48"
+          ],
+          "officialSource": {
+            "label": "Migration Act 1958",
+            "href": "https://www.legislation.gov.au/C1958A00062/latest/text"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-06",
+          "question": "What is a notice of proposed cancellation?",
+          "answer": "Under section 119 of the Migration Act, if cancellation under section 116 is being considered, the visa holder must be notified in writing of the grounds, given particulars of the grounds and relevant information, and invited to show within a specified time that the grounds do not exist or that the visa should not be cancelled. Confirm the Act text on the official legislation page.",
+          "keywords": [
+            "notice",
+            "proposed",
+            "cancellation",
+            "section 119"
+          ],
+          "officialSource": {
+            "label": "Migration Act 1958",
+            "href": "https://www.legislation.gov.au/C1958A00062/latest/text"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-07",
+          "question": "What is ministerial intervention?",
+          "answer": "Ministerial intervention under sections 351 and 501J is a process where the immigration minister may consider granting a visa. The person must have a decision from a review tribunal first. The minister is not required to consider a request and is not bound by any timeframes. Confirm current guidance on the official ministerial intervention page.",
+          "keywords": [
+            "ministerial",
+            "intervention",
+            "ministerial intervention"
+          ],
+          "officialSource": {
+            "label": "Ministerial intervention",
+            "href": "https://immi.homeaffairs.gov.au/what-we-do/status-resolution-service/ministerial-intervention"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-08",
+          "question": "Can the minister's intervention powers be delegated?",
+          "answer": "No. Home Affairs says the minister's intervention powers are non-delegable and non-compellable, meaning they may only be used by the minister personally and the minister is not required to consider exercising them. Confirm current wording on the official ministerial intervention page.",
+          "keywords": [
+            "minister's",
+            "intervention",
+            "powers",
+            "delegated",
+            "non-delegable"
+          ],
+          "officialSource": {
+            "label": "Ministerial intervention",
+            "href": "https://immi.homeaffairs.gov.au/what-we-do/status-resolution-service/ministerial-intervention"
+          },
+          "relatedGuide": {
+            "href": "/visa-refusal-help-australia-art-review-guide",
+            "title": "Visa refusal and ART review guide"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-09",
+          "question": "Can a nomination or sponsorship decision be reviewed?",
+          "answer": "The ART lists nomination refusal and sponsorship decisions among the migration and refugee decisions it can review. The decision letter says whether review is available. Confirm review rights from the decision letter and the official ART immigration and citizenship page.",
+          "keywords": [
+            "nomination",
+            "sponsorship",
+            "decision",
+            "reviewed",
+            "review"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/employer-sponsored-visas",
+            "title": "Employer-sponsored visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "refusals-and-review-10",
+          "question": "Where can I find refusal and review information for my visa?",
+          "answer": "The ART's immigration and citizenship page explains which decisions it can review, how to apply, and the time limits. Home Affairs decision letters state whether review is available and the time limit. Confirm the details for a particular decision from the letter and the official ART page.",
+          "keywords": [
+            "find",
+            "refusal",
+            "review",
+            "information",
+            "visa"
+          ],
+          "officialSource": {
+            "label": "ART — immigration and citizenship",
+            "href": "https://www.art.gov.au/applying-review/immigration-and-citizenship"
+          },
+          "relatedGuide": {
+            "href": "/migration-questions/fees-processing-refusals",
+            "title": "Fees, processing and refusals questions"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "migration-agents",
+      "title": "Migration agent questions answered",
+      "metaTitle": "Migration Agent and Scam Questions Answered | MinRosh",
+      "metaDescription": "Answers about who can help with an Australian visa, how to check the OMARA register, complaints, and how to spot visa scams, linked to official sources.",
+      "intro": "Short answers about registered migration agents, lawyers and visa scams, each linked to the official page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+      "guideTitle": "Immigration lawyer vs registered migration agent",
+      "keywords": [
+        "registered migration agent",
+        "omara register",
+        "marn",
+        "visa scams",
+        "immigration assistance",
+        "consumer guide migration agent"
+      ],
+      "questions": [
+        {
+          "id": "migration-agents-01",
+          "question": "Who can help with an Australian visa application?",
+          "answer": "If a person appoints someone to give immigration assistance, that person must be a registered migration agent, a legal practitioner, or an exempt person. Immigration assistance includes preparing a visa application, advising about a visa matter, and representing someone before a court or review authority. Confirm current rules on the official Home Affairs page.",
+          "keywords": [
+            "help",
+            "australian",
+            "visa",
+            "application",
+            "immigration assistance"
+          ],
+          "officialSource": {
+            "label": "Who can help with your application",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-02",
+          "question": "Who can charge for immigration assistance in Australia?",
+          "answer": "Home Affairs says that in Australia, only registered migration agents and legal practitioners can lawfully charge for immigration assistance. Confirm current rules on the official using a migration agent page before paying anyone for visa help. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "charge",
+            "immigration",
+            "assistance",
+            "australia",
+            "omara"
+          ],
+          "officialSource": {
+            "label": "Using a migration agent",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-03",
+          "question": "How do I check if a migration agent is registered?",
+          "answer": "The Register of Migration Agents can be searched by location, name, or the migration agent registration number (MARN). It also includes registered migration agents working outside Australia. Confirm registration through the official OMARA register search before engaging an agent. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "check",
+            "migration",
+            "agent",
+            "registered",
+            "register",
+            "marn"
+          ],
+          "officialSource": {
+            "label": "Using a migration agent",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-04",
+          "question": "What is a MARN?",
+          "answer": "MARN stands for migration agent registration number. Home Affairs lists it as one of the ways to search the Register of Migration Agents, alongside location and name. Confirm an agent's MARN through the official register before relying on immigration assistance.",
+          "keywords": [
+            "marn"
+          ],
+          "officialSource": {
+            "label": "Using a migration agent",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-05",
+          "question": "What is the Consumer guide for registered migration agents?",
+          "answer": "The Consumer guide explains what a registered migration agent does and the rules they must follow. The agent must give it to the client. It is available in 38 community languages. Confirm current Consumer guide information on the official using a migration agent page.",
+          "keywords": [
+            "consumer",
+            "guide",
+            "registered",
+            "migration",
+            "agents",
+            "consumer guide"
+          ],
+          "officialSource": {
+            "label": "Using a migration agent",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-06",
+          "question": "Will complaining about my migration agent affect my visa?",
+          "answer": "Home Affairs says complaining about a registered migration agent will not affect the visa application. If the issue cannot be resolved with the agent, a complaint can be made to OMARA. Confirm current complaint guidance on the official using a migration agent page.",
+          "keywords": [
+            "complaining",
+            "migration",
+            "agent",
+            "affect",
+            "visa",
+            "complaint",
+            "omara"
+          ],
+          "officialSource": {
+            "label": "Using a migration agent",
+            "href": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent"
+          },
+          "relatedGuide": {
+            "href": "/complaints",
+            "title": "Complaints"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-07",
+          "question": "How can I spot a visa scam?",
+          "answer": "Home Affairs says anyone providing immigration assistance who claims they can fast track or guarantee an Australian visa is lying and may be trying to scam. Scam agents might also give false promises, fail to lodge the application, or provide false documents. Confirm warning signs on the official visa scams overview page.",
+          "keywords": [
+            "spot",
+            "visa",
+            "scam"
+          ],
+          "officialSource": {
+            "label": "Visa scams overview",
+            "href": "https://immi.homeaffairs.gov.au/help-support/visa-scams/overview"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-08",
+          "question": "Am I responsible for my visa application if an agent lodges it?",
+          "answer": "Home Affairs says the applicant is responsible for checking the conditions of the visa applied for, even if the application is completed and submitted by someone else. Confirm current guidance on the official visa scams overview page and check visa conditions in VEVO after grant.",
+          "keywords": [
+            "responsible",
+            "visa",
+            "application",
+            "agent",
+            "lodges",
+            "responsibility",
+            "conditions"
+          ],
+          "officialSource": {
+            "label": "Visa scams overview",
+            "href": "https://immi.homeaffairs.gov.au/help-support/visa-scams/overview"
+          },
+          "relatedGuide": {
+            "href": "/immiaccount-vevo-visa-conditions",
+            "title": "ImmiAccount, VEVO and visa conditions"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "migration-agents-09",
+          "question": "How do I report a visa scam?",
+          "answer": "Home Affairs says suspected scams about Australian visas can be reported to Border Watch, and reports can be made anonymously. Someone unlawfully providing immigration assistance can also be reported through Border Watch Online. Confirm current reporting options on the official visa scams overview page.",
+          "keywords": [
+            "report",
+            "visa",
+            "scam",
+            "border watch"
+          ],
+          "officialSource": {
+            "label": "Visa scams overview",
+            "href": "https://immi.homeaffairs.gov.au/help-support/visa-scams/overview"
+          },
+          "relatedGuide": {
+            "href": "/immigration-lawyer-australia-vs-registered-migration-agent-guide",
+            "title": "Immigration lawyer vs registered migration agent"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "new-zealand",
+      "title": "New Zealand visa questions answered",
+      "metaTitle": "New Zealand Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about New Zealand's Skilled Migrant Category, Green List, Accredited Employer Work Visa, student visa and post-study work visa, with sources.",
+      "intro": "Short answers about New Zealand skilled, work and study visas, each linked to the official Immigration New Zealand page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/new-zealand-skilled-and-student-visas",
+      "guideTitle": "New Zealand skilled and student visas",
+      "keywords": [
+        "skilled migrant category",
+        "green list new zealand",
+        "straight to residence",
+        "work to residence",
+        "accredited employer work visa",
+        "post-study work visa nz"
+      ],
+      "questions": [
+        {
+          "id": "new-zealand-01",
+          "question": "What is the Skilled Migrant Category Resident Visa?",
+          "answer": "It is a New Zealand residence visa. An expression of interest can be submitted if the person has a job or job offer from an accredited employer and meets one of the three SMC pathways. The applicant must be 55 or younger when applying. Confirm current pathway rules on the official Immigration New Zealand page.",
+          "keywords": [
+            "skilled",
+            "migrant",
+            "category",
+            "resident",
+            "visa",
+            "smc"
+          ],
+          "officialSource": {
+            "label": "Skilled Migrant Category Resident Visa",
+            "href": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-02",
+          "question": "How many points are needed for the SMC points-based pathway?",
+          "answer": "Immigration New Zealand says 6 points are needed for the Points-based pathway. Points can come from a qualification, New Zealand occupational registration or income, and skilled work experience in New Zealand can add further points. Confirm current points settings on the official Skilled Migrant Category page.",
+          "keywords": [
+            "many",
+            "points",
+            "needed",
+            "smc",
+            "based",
+            "pathway"
+          ],
+          "officialSource": {
+            "label": "Skilled Migrant Category Resident Visa",
+            "href": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-03",
+          "question": "What is the Green List?",
+          "answer": "The Green List lists roles New Zealand needs workers for. Tier 1 roles can lead to a Straight to Residence Visa, and Tier 2 roles can lead to a Work to Residence Visa after working in New Zealand. Confirm current Green List roles on the official Immigration New Zealand Green List page.",
+          "keywords": [
+            "green",
+            "list",
+            "green list"
+          ],
+          "officialSource": {
+            "label": "Green List roles",
+            "href": "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-04",
+          "question": "What is the Straight to Residence Visa?",
+          "answer": "It is for people with a job or job offer with an accredited employer where the job is on Tier 1 of the Green List. The applicant must be 55 or younger when applying. As published on the official page, checked 1 January 2027, the cost is from NZD $6,450. Confirm current rules and charges on the official page.",
+          "keywords": [
+            "straight",
+            "residence",
+            "visa",
+            "straight to residence"
+          ],
+          "officialSource": {
+            "label": "Straight to Residence Visa",
+            "href": "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-05",
+          "question": "What is the Work to Residence Visa?",
+          "answer": "It is for people who have a job or job offer with an accredited employer and have worked in New Zealand for 24 months in a Green List Tier 2 job. The 24 months must be within the 30 months immediately before applying. Confirm current Work to Residence rules on the official Immigration New Zealand page.",
+          "keywords": [
+            "work",
+            "residence",
+            "visa",
+            "work to residence"
+          ],
+          "officialSource": {
+            "label": "Work to Residence Visa",
+            "href": "https://www.immigration.govt.nz/visas/work-to-residence-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-06",
+          "question": "What is the Accredited Employer Work Visa?",
+          "answer": "The AEWV is for people with a job offer from an accredited employer. It can allow a stay of up to 5 years depending on the job, and the employer must have offered at least 30 hours of work a week. Confirm current AEWV settings on the official Immigration New Zealand page.",
+          "keywords": [
+            "accredited",
+            "employer",
+            "work",
+            "visa",
+            "aewv"
+          ],
+          "officialSource": {
+            "label": "Accredited Employer Work Visa",
+            "href": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-07",
+          "question": "Can a New Zealand employer charge recruitment fees?",
+          "answer": "Immigration New Zealand says New Zealand employers or agents cannot charge fees for a job or make the worker pay any of their recruitment costs. Confirm current worker protection wording on the official Accredited Employer Work Visa page. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "new",
+            "zealand",
+            "employer",
+            "charge",
+            "recruitment",
+            "fees",
+            "recruitment fees"
+          ],
+          "officialSource": {
+            "label": "Accredited Employer Work Visa",
+            "href": "https://www.immigration.govt.nz/visas/accredited-employer-work-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-08",
+          "question": "How long can a Fee Paying Student Visa last?",
+          "answer": "The Fee Paying Student Visa can be issued for a maximum of 4 years. Depending on visa conditions, it may allow part-time work up to 25 hours a week while studying and full-time work in holidays. Confirm current stay and work settings on the official Immigration New Zealand page.",
+          "keywords": [
+            "long",
+            "fee",
+            "paying",
+            "student",
+            "visa",
+            "last",
+            "student visa",
+            "nz"
+          ],
+          "officialSource": {
+            "label": "Fee Paying Student Visa",
+            "href": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+          },
+          "relatedGuide": {
+            "href": "/destinations/new-zealand",
+            "title": "New Zealand destination hub"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-09",
+          "question": "How much money is needed for a Fee Paying Student Visa?",
+          "answer": "As published on the official page, checked 1 January 2027, students studying for 1 year or more need NZD $20,000 for each year, or NZD $1,667 for each month if study is shorter than 1 year. Compulsory education lists NZD $17,000 for each year. Confirm current funds requirements on the official page.",
+          "keywords": [
+            "much",
+            "money",
+            "needed",
+            "fee",
+            "paying",
+            "student",
+            "funds"
+          ],
+          "officialSource": {
+            "label": "Fee Paying Student Visa",
+            "href": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "new-zealand-10",
+          "question": "How long is a New Zealand Post-Study Work Visa?",
+          "answer": "It allows a stay and work for up to 3 years, or 4 years for Indian PhD graduates, depending on what was studied. The applicant needs at least NZD $5,000, and the visa can only be held once. Confirm current Post-Study Work Visa settings on the official Immigration New Zealand page.",
+          "keywords": [
+            "long",
+            "new",
+            "zealand",
+            "post",
+            "study",
+            "work",
+            "post-study"
+          ],
+          "officialSource": {
+            "label": "Post-Study Work Visa",
+            "href": "https://www.immigration.govt.nz/visas/post-study-work-visa/"
+          },
+          "relatedGuide": {
+            "href": "/new-zealand-skilled-and-student-visas",
+            "title": "New Zealand skilled and student visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "united-kingdom",
+      "title": "United Kingdom visa questions answered",
+      "metaTitle": "UK Visa Questions Answered | MinRosh Migration",
+      "metaDescription": "Answers about UK Skilled Worker, Health and Care Worker, Graduate, Student and family visas, indefinite leave to remain and the ETA, with GOV.UK sources.",
+      "intro": "Short answers about United Kingdom work, study, family and settlement routes, each linked to the official GOV.UK page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/uk-skilled-student-family-visas",
+      "guideTitle": "UK skilled, student and family visas",
+      "keywords": [
+        "uk skilled worker visa",
+        "health and care worker visa",
+        "uk graduate visa",
+        "uk student visa",
+        "indefinite leave to remain",
+        "uk eta"
+      ],
+      "questions": [
+        {
+          "id": "united-kingdom-01",
+          "question": "What is a UK Skilled Worker visa?",
+          "answer": "A Skilled Worker visa allows a person to come to or stay in the UK to do an eligible job with an approved employer. The person needs a certificate of sponsorship, a job on the eligible occupations list, and a minimum salary that depends on the work and the certificate date. Confirm current rules on the official GOV.UK Skilled Worker page.",
+          "keywords": [
+            "uk",
+            "skilled",
+            "worker",
+            "visa",
+            "skilled worker"
+          ],
+          "officialSource": {
+            "label": "UK Skilled Worker visa",
+            "href": "https://www.gov.uk/skilled-worker-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-02",
+          "question": "Can a Skilled Worker visa lead to settlement?",
+          "answer": "After 5 years, a Skilled Worker visa holder may be able to apply to settle permanently in the UK, also known as indefinite leave to remain, if they meet the other eligibility requirements. Confirm current settlement pathways on the official GOV.UK Skilled Worker page.",
+          "keywords": [
+            "skilled",
+            "worker",
+            "visa",
+            "lead",
+            "settlement",
+            "ilr"
+          ],
+          "officialSource": {
+            "label": "UK Skilled Worker visa",
+            "href": "https://www.gov.uk/skilled-worker-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-03",
+          "question": "What is the UK Health and Care Worker visa?",
+          "answer": "It allows medical professionals to come to or stay in the UK to do an eligible job with the NHS, an NHS supplier or in adult social care. GOV.UK says it is cheaper to apply for than a Skilled Worker visa and does not require the annual immigration health surcharge. Confirm current settings on the official Health and Care Worker page.",
+          "keywords": [
+            "uk",
+            "health",
+            "care",
+            "worker",
+            "visa",
+            "health and care"
+          ],
+          "officialSource": {
+            "label": "UK Health and Care Worker visa",
+            "href": "https://www.gov.uk/health-care-worker-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-04",
+          "question": "How long does a UK Graduate visa last?",
+          "answer": "A Graduate visa lasts 2 years if applied for on or before 31 December 2026, and 18 months if applied for on or after 1 January 2027. If the person has a PhD or other doctoral qualification, it lasts 3 years. It cannot be extended. Confirm current duration rules on the official GOV.UK Graduate visa page.",
+          "keywords": [
+            "long",
+            "uk",
+            "graduate",
+            "visa",
+            "last",
+            "graduate visa"
+          ],
+          "officialSource": {
+            "label": "UK Graduate visa",
+            "href": "https://www.gov.uk/graduate-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-05",
+          "question": "How much does a UK Graduate visa cost?",
+          "answer": "As published on GOV.UK, checked 1 January 2027, the application fee is £937, and the healthcare surcharge is usually £1,035 for each year in the UK. Confirm current charges on the official Graduate visa page before applying. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "much",
+            "uk",
+            "graduate",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "UK Graduate visa",
+            "href": "https://www.gov.uk/graduate-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-06",
+          "question": "Who can apply for a UK Student visa?",
+          "answer": "A person can apply if they are 16 or over, have been offered a place by a licensed student sponsor, have enough money, can speak, read, write and understand English, and have parental consent if aged 16 or 17. Confirm current eligibility on the official GOV.UK Student visa page.",
+          "keywords": [
+            "apply",
+            "uk",
+            "student",
+            "visa",
+            "student visa"
+          ],
+          "officialSource": {
+            "label": "UK Student visa",
+            "href": "https://www.gov.uk/student-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-07",
+          "question": "How much does a UK Student visa cost?",
+          "answer": "As published on GOV.UK, checked 1 January 2027, it costs £558 to apply from outside the UK and £558 to extend or switch to a Student visa from inside the UK. Confirm current charges on the official Student visa page before applying.",
+          "keywords": [
+            "much",
+            "uk",
+            "student",
+            "visa",
+            "cost"
+          ],
+          "officialSource": {
+            "label": "UK Student visa",
+            "href": "https://www.gov.uk/student-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-08",
+          "question": "What is a UK family visa?",
+          "answer": "A family visa is needed to live with a family member in the UK for more than 6 months, such as a spouse or partner, child, parent, or a relative who will provide long-term care. As published on GOV.UK, checked 1 January 2027, joining a partner, parent or child costs £2,064 from outside the UK and £1,407 from inside the UK.",
+          "keywords": [
+            "uk",
+            "family",
+            "visa",
+            "family visa"
+          ],
+          "officialSource": {
+            "label": "UK family visa",
+            "href": "https://www.gov.uk/uk-family-visa"
+          },
+          "relatedGuide": {
+            "href": "/uk-skilled-student-family-visas",
+            "title": "UK skilled, student and family visas"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-09",
+          "question": "What is indefinite leave to remain?",
+          "answer": "Indefinite leave to remain is how a person settles in the UK. It gives the right to live, work and study there for as long as they like. People on a work visa must usually have lived and worked in the UK for 5 years. Confirm current settlement rules on the official GOV.UK indefinite leave to remain page.",
+          "keywords": [
+            "indefinite",
+            "leave",
+            "remain",
+            "ilr",
+            "settlement"
+          ],
+          "officialSource": {
+            "label": "Indefinite leave to remain",
+            "href": "https://www.gov.uk/indefinite-leave-to-remain"
+          },
+          "relatedGuide": {
+            "href": "/destinations/united-kingdom",
+            "title": "United Kingdom destination hub"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "united-kingdom-10",
+          "question": "What is a UK ETA?",
+          "answer": "An electronic travel authorisation lets a person travel to the UK for up to 6 months for tourism, visiting family or certain other reasons. As published on GOV.UK, checked 1 January 2027, it costs £20. An ETA does not guarantee entry. Confirm current ETA rules and charges on the official GOV.UK page.",
+          "keywords": [
+            "uk",
+            "eta"
+          ],
+          "officialSource": {
+            "label": "UK ETA",
+            "href": "https://www.gov.uk/eta"
+          },
+          "relatedGuide": {
+            "href": "/destinations/united-kingdom",
+            "title": "United Kingdom destination hub"
+          },
+          "lastChecked": "1 Jan 2027"
+        }
+      ]
+    },
+    {
+      "slug": "canada",
+      "title": "Canada immigration questions answered",
+      "metaTitle": "Canada Immigration Questions Answered | MinRosh",
+      "metaDescription": "Answers about Canada Express Entry, the Provincial Nominee Program, study permits and the post-graduation work permit, with Government of Canada sources.",
+      "intro": "Short answers about Express Entry, provincial nomination and Canadian study-to-work routes, each linked to the official Government of Canada page it is based on. This is general information, not advice about any person's situation.",
+      "guideHref": "/canada-express-entry-study-pgwp",
+      "guideTitle": "Canada Express Entry, study and PGWP",
+      "keywords": [
+        "express entry",
+        "provincial nominee program",
+        "canada study permit",
+        "post-graduation work permit",
+        "pgwp",
+        "canada immigration"
+      ],
+      "questions": [
+        {
+          "id": "canada-01",
+          "question": "What is Express Entry?",
+          "answer": "Express Entry is an online system the Government of Canada uses to manage immigration applications from skilled workers. It manages the Canadian Experience Class, the Federal Skilled Worker Program and the Federal Skilled Trades Program. Confirm current program details on the official Express Entry page.",
+          "keywords": [
+            "express",
+            "entry",
+            "express entry"
+          ],
+          "officialSource": {
+            "label": "Express Entry",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-02",
+          "question": "How does the Express Entry process work?",
+          "answer": "The person creates a profile and enters the pool. Candidates with the most points are invited in rounds. If invited, the person fills out the application, which is then reviewed and decided. Confirm current process steps on the official Express Entry page.",
+          "keywords": [
+            "express",
+            "entry",
+            "process",
+            "work",
+            "express entry"
+          ],
+          "officialSource": {
+            "label": "Express Entry",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-03",
+          "question": "What is the difference between the Express Entry programs?",
+          "answer": "Canadian Experience Class is for skilled workers with eligible Canadian work experience. Federal Skilled Worker is for skilled workers with eligible foreign or Canadian work experience. Federal Skilled Trades is for skilled workers qualified in a skilled trade. Confirm current eligibility on the official who-can-apply page.",
+          "keywords": [
+            "difference",
+            "between",
+            "express",
+            "entry",
+            "programs",
+            "cec",
+            "fsw",
+            "fst"
+          ],
+          "officialSource": {
+            "label": "Express Entry who can apply",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-04",
+          "question": "Did Express Entry job offer rules change in 2026?",
+          "answer": "Yes. As of 3 November 2026, Canada changed how points are awarded for Canadian work experience and valid job offers, and removed Labour Market Impact Assessment requirements for all Express Entry job offers. Confirm current Comprehensive Ranking System settings on the official check-score page.",
+          "keywords": [
+            "express",
+            "entry",
+            "job",
+            "offer",
+            "rules",
+            "change",
+            "lmia",
+            "2026"
+          ],
+          "officialSource": {
+            "label": "Express Entry check score",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-05",
+          "question": "What is the Provincial Nominee Program?",
+          "answer": "The PNP lets provinces and territories nominate people who have the skills, education and work experience to help their economy, want to live there, and want to become permanent residents. Each province and territory has its own requirements. Confirm current program details on the official provincial nominees page.",
+          "keywords": [
+            "provincial",
+            "nominee",
+            "program",
+            "pnp"
+          ],
+          "officialSource": {
+            "label": "Provincial nominees",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-06",
+          "question": "Do all provinces have a Provincial Nominee Program?",
+          "answer": "No. The Government of Canada says Quebec and Nunavut don't have programs, and points to other ways to immigrate to those places. Confirm current program coverage on the official provincial nominees page. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "provinces",
+            "provincial",
+            "nominee",
+            "program",
+            "quebec",
+            "nunavut"
+          ],
+          "officialSource": {
+            "label": "Provincial nominees",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"
+          },
+          "relatedGuide": {
+            "href": "/destinations/canada",
+            "title": "Canada destination hub"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-07",
+          "question": "How many points does a provincial nomination add in Express Entry?",
+          "answer": "If a person is nominated and applies through Express Entry, they get 600 extra points, which helps them get invited to apply for permanent residence. Confirm current nomination points on the official provincial nominees page. This is general information only; always check the linked official source for the current rules.",
+          "keywords": [
+            "many",
+            "points",
+            "provincial",
+            "nomination",
+            "add",
+            "express",
+            "600"
+          ],
+          "officialSource": {
+            "label": "Provincial nominees",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-08",
+          "question": "What is a Canadian study permit?",
+          "answer": "A study permit allows foreign nationals to study at designated learning institutions in Canada. Most foreign nationals need one and should apply before travelling. As published on the official page, checked 1 January 2027, the fee is $CAN 150. Confirm current study permit rules and charges on the official page.",
+          "keywords": [
+            "canadian",
+            "study",
+            "permit",
+            "study permit"
+          ],
+          "officialSource": {
+            "label": "Study permit",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-09",
+          "question": "What is a post-graduation work permit?",
+          "answer": "The PGWP allows students who have graduated from eligible designated learning institutions to gain Canadian work experience. The program must be at least 8 months long, or 900 hours for Quebec programs. As published on the official page, checked 1 January 2027, the fee is $255. Confirm current eligibility on the official PGWP pages.",
+          "keywords": [
+            "post",
+            "graduation",
+            "work",
+            "permit",
+            "pgwp"
+          ],
+          "officialSource": {
+            "label": "Post-graduation work permit about",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
+          },
+          "lastChecked": "1 Jan 2027"
+        },
+        {
+          "id": "canada-10",
+          "question": "How long can a post-graduation work permit last?",
+          "answer": "The length depends on the program. A master's program of at least 8 months can lead to a 3-year PGWP. Other programs of at least 8 months but less than 2 years may get a PGWP up to the length of the program, and programs of 2 years or more may get up to 3 years. A person can't get a PGWP if they already had one after an earlier program.",
+          "keywords": [
+            "long",
+            "post",
+            "graduation",
+            "work",
+            "permit",
+            "last",
+            "pgwp",
+            "length"
+          ],
+          "officialSource": {
+            "label": "Post-graduation work permit about",
+            "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
+          },
+          "relatedGuide": {
+            "href": "/canada-express-entry-study-pgwp",
+            "title": "Canada Express Entry, study and PGWP"
           },
           "lastChecked": "1 Jan 2027"
         }
