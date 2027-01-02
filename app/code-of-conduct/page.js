@@ -8,9 +8,9 @@ import { articleJsonLd, breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 const PATH = "/code-of-conduct";
 
 export const metadata = buildMetadata({
-  title: "OMARA Code of Conduct for registered migration agents",
+  title: "OMARA Code of Conduct for agents",
   description:
-    "Plain-English summary of the OMARA Code of Conduct for registered migration agents, including the 16 December 2026 amendments. MinRosh is not a registered migration agent.",
+    "Summary of the OMARA Code of Conduct for registered migration agents, including the 16 December 2026 amendments. MinRosh is not a registered migration agent.",
   path: PATH,
 });
 
