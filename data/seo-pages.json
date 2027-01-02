@@ -631,7 +631,7 @@
       "path": "/employer-sponsored-visas",
       "title": "Employer Sponsored Visas Australia: 482, 186 & 494",
       "metaTitle": "Employer-Sponsored Visas: 482, 186 & 494",
-      "metaDescription": "Employer sponsorship in Australia: Skills in Demand 482 streams, the 186 visa, labour market testing, salary thresholds and changing employer.",
+      "metaDescription": "Plain-English overview of Australian employer-sponsored visas 482, 186 and 494, with official Home Affairs sources and the December 2026 sponsor notification change.",
       "keywords": [
         "employer sponsored visa Australia",
         "Skills in Demand visa Australia",
@@ -643,93 +643,160 @@
       ],
       "eyebrow": "Employer-Sponsored Visas",
       "headline": "Employer-sponsored visas in Australia: 482, 186 and 494",
-      "intro": "If you are researching employer sponsorship, timing and role-fit themes matter as much as published eligibility criteria. MinRosh provides general information from publicly available sources on what applicants often prepare first and how sponsorship topics compare with other pathways. We do not assess whether sponsorship is realistic for you, recommend a visa, or prepare or lodge applications.",
+      "intro": "Australian businesses can nominate suitably skilled overseas workers for temporary or permanent visas. This page summarises the Skills in Demand visa (subclass 482), the Employer Nomination Scheme (subclass 186), and the Skilled Employer Sponsored Regional (Provisional) visa (subclass 494), using publicly published Home Affairs information. MinRosh provides general information only and does not assess sponsorship or prepare visa applications.",
       "alertBanner": {
-        "title": "TSMIT and Skills in Demand (SID)",
-        "body": "The Temporary Skilled Migration Income Threshold (TSMIT) is updated over time (including typical indexation from 1 July each financial year). Sponsored roles must meet the threshold and Skills in Demand settings that apply when the nomination is assessed — figures in blog posts or forums go out of date quickly. Always confirm the current TSMIT, occupation list, and stream (Specialist / Core / Essential) on the Department of Home Affairs website before you rely on any number.",
-        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing",
-        "linkLabel": "Department of Home Affairs visa listing"
+        "title": "Last reviewed 2 Jan 2027",
+        "body": "Income thresholds, occupation lists and streams change. Confirm CSIT, SSIT, TSMIT and the stream that applies to a nomination on the official Home Affairs salary requirements and visa listing pages before relying on any figure. Streams are Core Skills, Specialist Skills and Labour agreement.",
+        "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements",
+        "linkLabel": "Home Affairs salary requirements"
       },
       "officialResources": [
         {
-          "label": "Department of Home Affairs — visa listing",
-          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
+          "label": "Home Affairs — Standard business sponsorship",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/learn-about-sponsoring/standard-business-sponsorship"
         },
         {
-          "label": "Department of Home Affairs — Visa Finder (work)",
-          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/work"
+          "label": "Home Affairs — Nominating a position",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position"
         },
         {
-          "label": "Working in Australia (Home Affairs)",
-          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia"
+          "label": "Home Affairs — Labour market testing",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+        },
+        {
+          "label": "Home Affairs — Salary requirements (CSIT, SSIT, TSMIT)",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+        },
+        {
+          "label": "Home Affairs — Skills in Demand visa (482)",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+        },
+        {
+          "label": "Home Affairs — Employer Nomination Scheme (186)",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186"
+        },
+        {
+          "label": "Home Affairs — Skilled Employer Sponsored Regional (494)",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494"
+        },
+        {
+          "label": "Home Affairs — Labour agreements",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements"
+        },
+        {
+          "label": "Federal Register — Sponsor notifications instrument (F2026L01737)",
+          "href": "https://www.legislation.gov.au/F2026L01737/asmade"
         }
       ],
       "sections": [
         {
-          "title": "The sponsorship and nomination steps",
-          "body": "Standard business sponsor: cost AUD 420.00 as published, checked 1 January 2027. A standard business sponsor can sponsor someone to work for them on a Skills in Demand visa (subclass 482) or a Skilled Employer Sponsored Regional (Provisional) visa (subclass 494). The sponsorship lasts 5 years from the date it is approved.\n\nNomination is the process of identifying a position to be filled by an overseas skilled worker in a business. Depending on the visa type, stream and occupation, the employer may need to be approved as a sponsor or have negotiated a labour agreement.\n\nBefore submitting a nomination, the employer must conduct labour market testing and meet salary and employment requirements. Employers using labour agreements can only nominate workers in occupations specified in their agreement; skilled occupation lists limit occupations for other visa types and streams.\n\nFor the 482, the worker must have an approved sponsor and be nominated for the visa.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/becoming-a-sponsor/standard-business-sponsor ; https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482"
+          "id": "compare-482-186-494",
+          "legacyIds": [
+            "skills-in-demand-visa-subclass-482-streams-5",
+            "employer-nomination-scheme-subclass-186-6",
+            "skilled-employer-sponsored-regional-provisional--7"
+          ],
+          "title": "Compare the 482, 186 and 494 visas",
+          "body": "These three employer-linked visas are published on the Home Affairs visa listing. Figures below were checked against official pages on 1 January 2027.",
+          "bullets": [
+            "Skills in Demand visa (subclass 482): temporary visa with Core Skills, Specialist Skills and Labour agreement streams. Core Skills stay up to 4 years (Hong Kong passport holders up to 5). From AUD 4,015.00 as published.",
+            "Employer Nomination Scheme (subclass 186): permanent visa with Direct Entry, Temporary Residence Transition and labour agreement streams. From AUD 6,140.00 as published.",
+            "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494): 5-year regional provisional visa; permanent residence can be applied for after 3 years. From AUD 6,140.00 as published."
+          ]
         },
         {
-          "title": "Labour market testing",
-          "body": "For some visa types, the employer must show it can't find a suitable Australian worker. Labour market testing (LMT) generally involves advertising the position in Australia.\n\nFrom 11 December 2023 it is no longer a requirement to advertise on the Government employment service Workforce Australia, so employers must conduct two valid advertisements instead of three.\n\nFor most nominations, the position must have been advertised for at least four weeks within the four month period immediately before lodging the nomination. If an Australian citizen or permanent resident was made redundant or retrenched from the nominated occupation within 4 months before lodgement, the advertising must have occurred since that date.\n\nThe advertisement must be in Australia, in English, and include the title or description of the position, the skills or experience required, the name of the approved sponsor or recruitment agency, and the salary if annual earnings are lower than AUD 96,400.\n\nAt least 2 advertisements must be published on accepted media, such as a prominent or professional recruitment website with national reach, national print media, national radio, or the business website if the sponsor is accredited. A general classifieds website or social media notification alone is not acceptable. LinkedIn's online recruitment platform is acceptable, but vacancies restricted to LinkedIn profile members only are not.\n\nEvidence of a total of 2 advertisements must be provided when the nomination is lodged. Labour agreement streams: where the labour agreement specifies, proof of LMT must also be provided. LMT is not required where a Minister of Religion Labour Agreement is being sought.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+          "id": "sponsorship-nomination-visa",
+          "legacyIds": [
+            "the-sponsorship-and-nomination-steps-0"
+          ],
+          "title": "How sponsorship, nomination and the visa application fit together",
+          "body": "Employer-sponsored pathways usually involve three linked stages published by Home Affairs.",
+          "bullets": [
+            "Sponsorship: a standard business sponsor can sponsor workers for a 482 or 494. As published, checked 1 January 2027, the standard business sponsor charge is AUD 420.00 and the sponsorship lasts 5 years from approval.",
+            "Nomination: the employer identifies a position for an overseas skilled worker. Before nominating, the employer must meet labour market testing and salary requirements that apply to that visa and stream. Labour agreement employers can only nominate occupations in their agreement.",
+            "Visa application: the worker applies for the visa linked to an approved nomination, and must meet the criteria published for that subclass and stream."
+          ]
         },
         {
-          "title": "Salary requirements and income thresholds",
-          "body": "Employers nominating workers for subclass 482, 494, 186 and 187 must meet salary requirements. If the overseas worker will be paid less than AUD 250,000 a year, the employer must show the annual market salary rate (AMSR) was determined correctly, the worker will not be paid less than the AMSR, and both the AMSR and the worker's pay, excluding non-monetary benefits, are no less than the relevant income threshold.\n\nAs published on the official salary requirements page, checked 1 January 2027:\n• Core Skills Income Threshold (CSIT), for 482 Core Skills stream nominations and 186 nominations lodged on or after 7 December 2024: AUD 79,423 for nominations lodged between 1 July 2026 and 30 June 2027.\n• Specialist Skills Income Threshold (SSIT), for 482 Specialist Skills stream nominations: AUD 146,576 for nominations lodged between 1 July 2026 and 30 June 2027.\n• Temporary Skilled Migration Income Threshold (TSMIT), used for the 494 and the 187: AUD 79,423 for nominations lodged between 1 July 2026 and 30 June 2027. The TSMIT does not include non-monetary benefits such as accommodation or a car.\n\nThresholds are indexed annually, and changes apply from 1 July each year. The AMSR is the earnings an Australian citizen or permanent resident earns or would earn for equivalent full-time work for one year at the same workplace and location.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+          "id": "labour-market-testing-and-salary",
+          "legacyIds": [
+            "labour-market-testing-1",
+            "salary-requirements-and-income-thresholds-2"
+          ],
+          "title": "Employer requirements: labour market testing and salary",
+          "body": "For some visa types, the employer must show it cannot find a suitable Australian worker. Labour market testing generally involves advertising the position in Australia. Confirm current advertising rules on the official labour market testing page.\n\nSalary requirements apply when nominating for subclasses including 482, 494 and 186. If the overseas worker will be paid less than AUD 250,000 a year, the employer must show the annual market salary rate (AMSR) was determined correctly, the worker will not be paid less than the AMSR, and both the AMSR and the worker's pay (excluding non-monetary benefits) are no less than the relevant income threshold.\n\nAs published on the official salary requirements page, checked 1 January 2027, for nominations lodged between 1 July 2026 and 30 June 2027:\n• Core Skills Income Threshold (CSIT), for 482 Core Skills stream nominations and 186 nominations lodged on or after 7 December 2024: AUD 79,423.\n• Specialist Skills Income Threshold (SSIT), for 482 Specialist Skills stream nominations: AUD 146,576.\n• Temporary Skilled Migration Income Threshold (TSMIT), used for the 494: AUD 79,423. The TSMIT does not include non-monetary benefits such as accommodation or a car.\n\nThresholds are indexed annually and changes apply from 1 July each year. Always confirm current amounts on the official salary requirements page.",
+          "links": [
+            {
+              "label": "Official labour market testing page",
+              "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-market-testing"
+            },
+            {
+              "label": "Official salary requirements (CSIT, SSIT, TSMIT)",
+              "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+            }
+          ]
         },
         {
-          "title": "Changing employer or job on a 482",
-          "body": "A visa holder cannot start working for a different employer until that employer has a new approved nomination.\n\nIf a sponsor stops employing or sponsoring a worker, or the worker resigns, the sponsor must tell Home Affairs within 28 days. The employee has up to 180 days from the date they finish working to find another approved sponsor to nominate them, be granted a different visa, or leave Australia.\n\nA new nomination is needed if the worker's role changes to a new role with new duties, and the employee also needs to apply for and be granted a new visa. A worker can be promoted, or paid more, as long as their duties don't change.\n\nA new employer taking over a sponsorship must be an approved sponsor for the visa and lodge a nomination. The visa holder does not need a new visa application unless the visa is about to expire, unless they are moving from a labour agreement employer to a standard business sponsor.\n\nIf the visa is expiring and the employer wants to keep employing the worker, the employer must make a new nomination and the worker must apply for a new visa. The visa can't be extended.\n\nOfficial source: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/change-in-situation"
+          "id": "changing-employers-or-duties",
+          "legacyIds": [
+            "changing-employer-or-job-on-a-482-3"
+          ],
+          "title": "Changing employers or duties",
+          "body": "Home Affairs publishes separate situations for 482 holders. Confirm the current change-in-situation rules on the official pages before acting.",
+          "bullets": [
+            "Starting with a different employer: the new employer needs an approved nomination before the holder can start that work.",
+            "Sponsor stops employing or the worker resigns: the sponsor must tell Home Affairs within 28 days.",
+            "Finding another sponsor after employment ends: the worker has up to 180 days from the date they finish working to find another approved sponsor to nominate them, be granted a different visa, or leave Australia, as published.",
+            "Changing duties or the role itself: check whether a new nomination (and in some cases a new visa) is required for that situation on the official change pages."
+          ]
         },
         {
+          "id": "labour-agreements-and-damas",
+          "legacyIds": [
+            "labour-agreements-and-damas-4"
+          ],
           "title": "Labour agreements and DAMAs",
-          "body": "Types of labour agreements include industry labour agreements, Designated Area Migration Agreements (DAMA) and company specific labour agreements. There are currently ten industry agreements in place.\n\nA DAMA gives access to more occupations than the standard skilled migration program and uses the 482, 494 and 186 visas. There are currently 13 DAMAs.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements ; https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)"
-        },
-        {
-          "title": "Skills in Demand visa (subclass 482) streams",
-          "body": "Core Skills stream: up to 4 years (Hong Kong passport holders up to 5); from AUD 4,015.00 as published, checked 1 January 2027. The occupation must be on the Core Skills Occupation List; the salary must meet the annual market salary rate and be no less than the Core Skills Income Threshold; at least 1 year of relevant experience; skills assessment if required; English unless exempt.\n\nSpecialist Skills stream: for occupations in ANZSCO Major Groups 1, 2, 4, 5 or 6; salary must meet the Specialist Skills Income Threshold; at least 1 year of relevant experience.\n\nLabour agreement stream: up to 4 years depending on the agreement (Hong Kong passport holders up to 5); at least 12 months of relevant full-time experience in the last 5 years unless the agreement says otherwise; the employer may sponsor permanent residence through the 186.\n\nHolders work only for their sponsor unless exempt.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/labour-agreement-stream"
-        },
-        {
-          "title": "Employer Nomination Scheme (subclass 186)",
-          "body": "Permanent visa for skilled workers nominated by their employer; from AUD 6,140.00 as published, checked 1 January 2027.\n\nDirect Entry stream: under 45 unless exempt; occupation on the Core Skills Occupation List; at least 3 years of relevant experience unless exempt; positive skills assessment unless exempt; English; health and character.\n\nTemporary Residence Transition stream: holds a 457, 482 or eligible bridging visa; as a 457 or 482 holder, worked in eligible sponsored employment for at least 2 years during the 3 years ending immediately before applying; nomination approved in the 6 months before applying.\n\nLabour agreement stream: meets the age, skills and English requirements of the agreement.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/direct-entry-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/temporary-residence-transition-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/labour-agreement-stream"
-        },
-        {
-          "title": "Skilled Employer Sponsored Regional (Provisional) visa (subclass 494)",
-          "body": "5-year provisional visa for regional areas; from AUD 6,140.00 as published, checked 1 January 2027; permanent residence can be applied for after 3 years.\n\nEmployer sponsored stream: occupation on the relevant list; at least 3 years of relevant experience; skills assessment unless exempt; under 45 unless exempt; English.\n\nLabour agreement stream also exists.\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494 ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494/employer-sponsored-stream ; https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-employer-sponsored-regional-494/labour-agreement-stream"
-        },
-        {
-          "title": "Worker protections",
-          "body": "Sponsors must meet sponsorship obligations. Employers cannot keep a worker's passport, threaten visa cancellation or ask a worker to repay sponsorship costs.\n\nSince 18 December 2026, approved sponsors notify Home Affairs of certain events through the Sponsor Notifications Webform or the \"Notification of sponsorship changes\" form in ImmiAccount. The earlier email method was replaced (LIN 26/085).\n\nRead more: /updates/sponsor-notifications-webform-december-2026\n\nOfficial sources: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream ; https://www.legislation.gov.au/F2026L01737/asmade"
-        },
-        {
-          "title": "How employer-sponsored visas usually work",
-          "body": "Employer-sponsored pathways can be relevant where a skilled independent route is not the strongest immediate option or where a business is willing to support the applicant. In practice, these pathways often depend on occupation fit, sponsorship readiness, work history, and whether the role and employer context align properly.",
-          "bullets": [
-            "Orientation to worker-side category research",
-            "Public themes around occupation, role descriptions, and timing",
-            "Topics to verify on official pages before sponsorship discussions"
+          "body": "Labour agreements let approved employers nominate workers in occupations set out in the agreement. Types include industry labour agreements, Designated Area Migration Agreements (DAMA) and company-specific labour agreements. A DAMA can give access to more occupations than the standard skilled program and uses the 482, 494 and 186 visas. Confirm current agreement lists and settings on the official labour agreements pages.",
+          "links": [
+            {
+              "label": "Types of labour agreements",
+              "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements"
+            },
+            {
+              "label": "Designated Area Migration Agreements (DAMA)",
+              "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)"
+            }
           ]
         },
         {
-          "title": "What MinRosh information covers",
-          "body": "Many applicants are unsure whether they should focus first on employer sponsorship, direct PR competitiveness, or a different interim option. MinRosh summarises publicly discussed trade-off themes so readers can verify sequences on official pages—without recommending a visa.",
-          "bullets": [
-            "Worker-side themes often discussed before researching employer-sponsored categories",
-            "Publicly discussed risk, timing, and alternative-category themes",
-            "General information where sponsorship is one of several published categories"
+          "id": "worker-protections",
+          "legacyIds": [
+            "worker-protections-8"
+          ],
+          "title": "Worker protections and sponsor obligations",
+          "body": "Sponsors must meet sponsorship obligations. Employers cannot keep a worker's passport, threaten visa cancellation or ask a worker to repay sponsorship costs.\n\nSponsor notification channels (from 18 December 2026): approved work sponsors and former sponsors with notification duties under regulation 2.84 — for example employers of 482 and 494 visa holders — notify Home Affairs of certain events through the Sponsor Notifications Webform on the Home Affairs website, or the \"Notification of sponsorship changes\" form in ImmiAccount. The earlier email method was replaced (LIN 26/085 / F2026L01737). The kind of information sponsors must provide did not change; only the electronic channels changed.",
+          "links": [
+            {
+              "label": "Sponsor notifications webform update (18 Dec 2026)",
+              "href": "/updates/sponsor-notifications-webform-december-2026"
+            },
+            {
+              "label": "Federal Register — F2026L01737",
+              "href": "https://www.legislation.gov.au/F2026L01737/asmade"
+            },
+            {
+              "label": "Home Affairs — Sponsoring workers",
+              "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers"
+            }
           ]
         },
         {
-          "title": "When an information session helps",
-          "body": "An information session can point to official employer-sponsored pages if you are researching the topic. MinRosh does not assess whether sponsorship is realistic. For personalised advice, contact a registered migration agent or Australian legal practitioner."
-        },
-        {
-          "title": "How employer-sponsored subclasses appear on the official visa list",
-          "body": "Australia publishes employer-sponsored and temporary work-related subclasses alongside other streams on the same visa listing. Names and legislative bases can change over time, so treat subclass numbers and official descriptions as the source of truth. MinRosh shares general information so readers can compare sponsorship conversations with the subclass descriptions published on Home Affairs. We do not interpret individual cases or prepare applications."
-        },
-        {
-          "title": "Worker-side evidence that often matters",
-          "body": "Beyond the sponsorship itself, decision-makers still assess whether the applicant meets visa criteria such as skills, English, health, and character. Employment history, qualifications, and identity documents should align with the nominated occupation and the employer’s statements. Weak personal evidence can undermine an otherwise willing sponsor."
+          "id": "information-commonly-used",
+          "legacyIds": [
+            "worker-side-evidence-that-often-matters-13"
+          ],
+          "title": "Information commonly used to support an application",
+          "body": "Publicly discussed worker-side themes often include consistent employment history, qualifications aligned to the nominated occupation, identity documents, and English evidence where required. MinRosh provides general information only. For personalised immigration assistance, contact a registered migration agent or Australian legal practitioner."
         }
       ],
       "faq": [
@@ -738,28 +805,28 @@
           "answer": "No. Sponsorship is only one part of the process. The applicant must still meet visa criteria, and the nomination and visa stages must align with current law and policy settings published by the Department of Home Affairs."
         },
         {
-          "question": "Where can I read official descriptions of sponsored visas?",
-          "answer": "Use the Department of Home Affairs visa listing and the specific subclass page for the visa you are considering. Visa Finder can help if you are comparing multiple work-related options."
+          "question": "What if the job title differs from a skills assessment?",
+          "answer": "Job titles used by an employer may not match the occupation description used for skills assessment or nomination. Compare the role with the official occupation and subclass requirements on Home Affairs pages before relying on an informal offer."
         },
         {
-          "question": "Should I accept a job title that does not match my skills assessment?",
-          "answer": "Occupation alignment is central to many sponsored pathways. A mismatch between nominated duties, ANZSCO positioning, and your evidence can create risk. Seek structured advice before relying on an informal job offer."
+          "question": "How do sponsors tell Home Affairs about certain events from 18 December 2026?",
+          "answer": "Approved sponsors notify Home Affairs through the Sponsor Notifications Webform or the \"Notification of sponsorship changes\" form in ImmiAccount. The earlier email method was replaced. The information sponsors must provide did not change. Read more: /updates/sponsor-notifications-webform-december-2026"
         },
         {
-          "question": "What are the streams of the 482 visa?",
-          "answer": "Home Affairs describes three Skills in Demand (482) streams: Core Skills, Specialist Skills and Labour agreement. Each stream has its own stay, salary and experience settings on the official stream pages. Confirm current criteria on those pages."
+          "question": "When can a 482 holder change employers?",
+          "answer": "A holder generally cannot start work for a different employer until that employer has an approved nomination. After employment with a sponsor ends, published settings include a period of up to 180 days to find another approved sponsor, be granted a different visa, or leave Australia. Confirm the current rules on the official Home Affairs pages."
         },
         {
-          "question": "What is the difference between the 482 and 186?",
-          "answer": "The Skills in Demand visa (482) is temporary and tied to sponsorship. The Employer Nomination Scheme (186) is a permanent visa for skilled workers nominated by their employer. Some 482 holders later explore the Temporary Residence Transition stream of the 186 if they meet the published criteria."
+          "question": "What are the 482 streams?",
+          "answer": "Home Affairs lists three Skills in Demand (482) streams: Core Skills, Specialist Skills and Labour agreement. Confirm which stream applies on the official 482 pages."
+        },
+        {
+          "question": "What is the difference between the 482 and the 186?",
+          "answer": "The 482 is a temporary Skills in Demand visa. The 186 is a permanent Employer Nomination Scheme visa. Each has its own streams and criteria on the official visa listing."
         },
         {
           "question": "What is the 494 visa?",
           "answer": "The Skilled Employer Sponsored Regional (Provisional) visa (494) is a 5-year provisional visa for regional areas. As published, permanent residence can be applied for after 3 years. Confirm criteria on the official 494 pages."
-        },
-        {
-          "question": "How much do employer-sponsored visas cost?",
-          "answer": "As published on the official pages, checked 1 January 2027: Skills in Demand 482 Core Skills from AUD 4,015.00; Employer Nomination Scheme 186 from AUD 6,140.00; Skilled Employer Sponsored Regional 494 from AUD 6,140.00. Confirm current amounts with the Visa Pricing Estimator."
         }
       ],
       "related": [
@@ -780,20 +847,12 @@
           "title": "Other work visas"
         },
         {
-          "href": "/skilled-migration",
-          "title": "Skilled Migration"
+          "href": "/english-language-requirements-australian-visas",
+          "title": "English language requirements"
         },
         {
-          "href": "/permanent-residency-australia",
-          "title": "Permanent residency Australia"
-        },
-        {
-          "href": "/australian-visas-official-sources",
-          "title": "Australian visas: official sources hub"
-        },
-        {
-          "href": "/contact",
-          "title": "Contact MinRosh"
+          "href": "/skills-assessment-australia",
+          "title": "Skills assessment"
         }
       ],
       "relatedGuides": [

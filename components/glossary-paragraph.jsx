@@ -1,7 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { buildGlossaryParts } from "../lib/glossary-split-plain";
+import { linkifyPlainText } from "../lib/content-linkify";
 
 function GlossaryTerm({ definition, children }) {
   const tipId = useId();
@@ -37,7 +39,6 @@ function GlossaryTerm({ definition, children }) {
         onMouseEnter={() => setOpen(true)}
         onMouseLeave={() => setOpen(false)}
         onFocus={(event) => {
-          /* Keyboard focus only — avoid accordion expand auto-opening tooltips over copy. */
           if (event.currentTarget.matches(":focus-visible")) {
             setOpen(true);
           }
@@ -66,9 +67,32 @@ function GlossaryTerm({ definition, children }) {
   );
 }
 
+function LinkedText({ text, baseId, startIndex = 0 }) {
+  const chunks = useMemo(() => linkifyPlainText(text), [text]);
+  return chunks.map((chunk, index) => {
+    const key = `${baseId}-l-${startIndex}-${index}`;
+    if (chunk.type === "link" && chunk.href) {
+      const external = chunk.href.startsWith("http");
+      if (external) {
+        return (
+          <a key={key} href={chunk.href} target="_blank" rel="noreferrer noopener" className="content-inline-link">
+            {chunk.text}
+          </a>
+        );
+      }
+      return (
+        <Link key={key} href={chunk.href} className="content-inline-link">
+          {chunk.text}
+        </Link>
+      );
+    }
+    return <span key={key}>{chunk.text}</span>;
+  });
+}
+
 /**
  * Long-form copy with flat hover/focus/click glossary tooltips (no heavy shadows).
- * Tooltips open only on explicit interaction and dismiss on outside click / Escape.
+ * Also turns official URLs and known internal paths into labelled links.
  * @param {{ text: string, className?: string, as?: keyof JSX.IntrinsicElements }} props
  */
 export function GlossaryParagraph({ text, className = "", as: Tag = "p" }) {
@@ -76,7 +100,7 @@ export function GlossaryParagraph({ text, className = "", as: Tag = "p" }) {
   const parts = useMemo(() => buildGlossaryParts(text), [text]);
 
   return (
-    <Tag className={className}>
+    <Tag className={`content-rich-text ${className}`.trim()}>
       {parts.map((part, index) => {
         if (part.type === "term" && part.definition) {
           return (
@@ -85,7 +109,7 @@ export function GlossaryParagraph({ text, className = "", as: Tag = "p" }) {
             </GlossaryTerm>
           );
         }
-        return <span key={`${baseId}-t-${index}`}>{part.text}</span>;
+        return <LinkedText key={`${baseId}-t-${index}`} text={part.text} baseId={baseId} startIndex={index} />;
       })}
     </Tag>
   );

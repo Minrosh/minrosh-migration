@@ -3779,6 +3779,56 @@ h2 {
   color: var(--muted);
 }
 
+.content-section--visible {
+  padding: 24px;
+}
+
+.content-section--visible > h2 {
+  margin: 0 0 12px;
+}
+
+.content-section__body,
+.content-rich-text {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.content-inline-link {
+  color: var(--brand-rose);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+.content-section__links {
+  margin: 12px 0 0;
+  padding-left: 1.2rem;
+}
+
+.content-section__links a {
+  color: var(--brand-plum);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+/* Never leave Framer Motion reveal wrappers invisible if a style sneaks through. */
+.content-page__main .content-section-anchor,
+.content-page__main .content-section--visible {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content-page__main [style*="opacity"],
+  .content-page__main [style*="transform"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 .content-accordion {
   padding: 0;
 }

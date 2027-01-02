@@ -1,17 +1,21 @@
 "use client";
 
-import { LazyMotion, domAnimation, m, useInView, useReducedMotion } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { LazyMotion, domAnimation, m, useReducedMotion } from "framer-motion";
+import { useEffect, useState } from "react";
 
 const EASE = [0.22, 1, 0.36, 1];
 const MOBILE_QUERY = "(max-width: 768px)";
 
+/**
+ * Prefer minimizing motion until the client can prove otherwise.
+ * Starting as `true` keeps SSR/hydration styles visible (opacity 1).
+ */
 function useShouldMinimizeMotion() {
   const reduce = useReducedMotion();
-  const [isMobile, setIsMobile] = useState(false);
+  const [isMobile, setIsMobile] = useState(true);
 
   useEffect(() => {
-    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return;
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return undefined;
     const query = window.matchMedia(MOBILE_QUERY);
     const sync = () => setIsMobile(query.matches);
     sync();
@@ -26,20 +30,24 @@ function useShouldMinimizeMotion() {
   return Boolean(reduce || isMobile);
 }
 
-export function MotionReveal({ as: Comp = "div", className = "", delay = 0, y = 22, children }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-10% 0px -10% 0px" });
+/**
+ * Optional progressive enhancement only. Always SSR-visible — never opacity:0.
+ */
+export function MotionReveal({ as: Comp = "div", className = "", delay = 0, y: _y = 22, children }) {
   const shouldReduce = useShouldMinimizeMotion();
   const MotionComp = m[Comp] || m.div;
+
+  if (shouldReduce) {
+    return <div className={className}>{children}</div>;
+  }
 
   return (
     <LazyMotion features={domAnimation}>
       <MotionComp
-        ref={ref}
         className={className}
-        initial={shouldReduce ? { opacity: 1 } : { opacity: 0, y }}
-        animate={inView ? { opacity: 1, y: 0 } : undefined}
-        transition={{ duration: 0.72, ease: EASE, delay: shouldReduce ? 0 : delay }}
+        initial={false}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.55, ease: EASE, delay }}
       >
         {children}
       </MotionComp>
@@ -47,49 +55,12 @@ export function MotionReveal({ as: Comp = "div", className = "", delay = 0, y = 
   );
 }
 
-export function MotionStagger({ className = "", stagger = 0.08, children }) {
-  const shouldReduce = useShouldMinimizeMotion();
-
-  return (
-    <LazyMotion features={domAnimation}>
-      <m.div
-        className={className}
-        initial={shouldReduce ? undefined : "hidden"}
-        whileInView={shouldReduce ? undefined : "show"}
-        viewport={{ once: true, amount: 0.2 }}
-        variants={{
-          hidden: {},
-          show: {
-            transition: {
-              staggerChildren: stagger,
-            },
-          },
-        }}
-      >
-        {children}
-      </m.div>
-    </LazyMotion>
-  );
+/** Never hide children — informational content must stay readable without JS. */
+export function MotionStagger({ className = "", stagger: _stagger = 0.08, children }) {
+  return <div className={className}>{children}</div>;
 }
 
+/** Never apply opacity:0 / translateY in SSR or on any viewport. */
 export function MotionItem({ className = "", children }) {
-  const shouldReduce = useShouldMinimizeMotion();
-
-  return (
-    <LazyMotion features={domAnimation}>
-      <m.div
-        className={className}
-        variants={
-          shouldReduce
-            ? undefined
-            : {
-                hidden: { opacity: 0, y: 16 },
-                show: { opacity: 1, y: 0, transition: { duration: 0.55, ease: EASE } },
-              }
-        }
-      >
-        {children}
-      </m.div>
-    </LazyMotion>
-  );
+  return <div className={className}>{children}</div>;
 }

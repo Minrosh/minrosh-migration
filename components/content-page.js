@@ -3,7 +3,7 @@ import Image from "next/image";
 import { BreadcrumbsNav } from "./breadcrumbs-nav";
 import { GlossaryParagraph } from "./glossary-paragraph";
 import { GeneralInformationBanner } from "./general-information-banner";
-import { MotionReveal, MotionStagger, MotionItem } from "./ui/motion-wrapper";
+import { MotionReveal } from "./ui/motion-wrapper";
 import { StructuredData } from "./structured-data";
 import { faqJsonLd } from "../lib/seo";
 import { personalizedCtaForPath, recommendedLinksForPath } from "../lib/content-personalization";
@@ -126,7 +126,10 @@ export function ContentPage({
 
   const tocEntries = [];
   sections.forEach((section, index) => {
-    tocEntries.push({ id: sectionAnchorId(section.title, index), label: section.title });
+    tocEntries.push({
+      id: section.id || sectionAnchorId(section.title, index),
+      label: section.title,
+    });
   });
   if (faq.length) {
     tocEntries.push({ id: "page-faq", label: "FAQ" });
@@ -322,34 +325,46 @@ export function ContentPage({
 
           {mainLead}
 
-          <MotionStagger>
-          {sections.map((section, index) => (
-            <MotionItem key={`${section.title}-${index}`}>
-            <div id={sectionAnchorId(section.title, index)} className="content-section-anchor">
-              {index > 0 || officialResources.length ? (
-                <hr className="content-divider" aria-hidden="true" />
-              ) : null}
-              <details className="content-section content-accordion bento-hover" open={index === 0}>
-                <summary className="content-accordion__summary">
+          {sections.map((section, index) => {
+            const anchorId = section.id || sectionAnchorId(section.title, index);
+            const legacyIds = Array.isArray(section.legacyIds) ? section.legacyIds : [];
+            return (
+              <div key={`${section.title}-${index}`} className="content-section-anchor">
+                {legacyIds.map((legacyId) => (
+                  <span key={legacyId} id={legacyId} className="sr-only" aria-hidden="true" />
+                ))}
+                {index > 0 || officialResources.length ? (
+                  <hr className="content-divider" aria-hidden="true" />
+                ) : null}
+                <section id={anchorId} className="content-section content-section--visible bento-hover">
                   <h2>{section.title}</h2>
-                </summary>
-                <div className="content-accordion__body">
-                  <GlossaryParagraph text={section.body} />
-                  {section.bullets?.length ? (
-                    <ul className="feature-list">
-                      {section.bullets.map((item) => (
-                        <li key={item}>
-                          <GlossaryParagraph text={item} as="span" />
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                </div>
-              </details>
-            </div>
-            </MotionItem>
-          ))}
-          </MotionStagger>
+                  <div className="content-section__body">
+                    {section.body ? <GlossaryParagraph text={section.body} /> : null}
+                    {section.bullets?.length ? (
+                      <ul className="feature-list">
+                        {section.bullets.map((item) => (
+                          <li key={item}>
+                            <GlossaryParagraph text={item} as="span" />
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+                    {section.links?.length ? (
+                      <ul className="content-section__links">
+                        {section.links.map((link) => (
+                          <li key={link.href}>
+                            <a href={link.href} target={link.href.startsWith("http") ? "_blank" : undefined} rel={link.href.startsWith("http") ? "noreferrer noopener" : undefined}>
+                              {link.label}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+                  </div>
+                </section>
+              </div>
+            );
+          })}
 
           {mainTrail}
 
@@ -417,9 +432,8 @@ export function ContentPage({
             <div className={`content-aside-card bento-hover${enablePremiumGuideSurfaces ? " glass-card premium-frosted-surface" : ""}`}>
               <p className="section-label">Related Pages</p>
               <div className="content-links">
-                {dedupedRelated.map((item) => (
+                {dedupedRelated.slice(0, 6).map((item) => (
                   <Link key={item.href} href={item.href} className="content-links__item">
-                    <span className="content-links__kicker">Related guide</span>
                     <strong>{item.title}</strong>
                     <span className="content-links__arrow" aria-hidden="true">→</span>
                   </Link>

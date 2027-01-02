@@ -2,9 +2,9 @@
 
 import { useMemo, useState } from "react";
 
-/** Planning scenario figures — always confirm against current Home Affairs / nomination settings. */
-const CSIT_MIN = 79_499;
-const SSIT_MIN = 146_717;
+/** Match published Home Affairs figures for nominations 1 Jul 2026 – 30 Jun 2027 (checked in page copy 1 Jan 2027). */
+const CSIT_MIN = 79_423;
+const SSIT_MIN = 146_576;
 
 /** Illustrative mid-2026 planning rate for orientation only (not FX advice). */
 const LKR_PER_AUD = 205;
@@ -21,7 +21,7 @@ export function TsmitSalaryCheck() {
 
   const parsedAud = useMemo(() => {
     const n = Number(String(salary).replace(/,/g, ""));
-    return Number.isFinite(n) && n >= 0 ? n : null;
+    return Number.isFinite(n) && String(salary).trim() !== "" && n >= 0 ? n : null;
   }, [salary]);
 
   const threshold = stream === "ssit" ? SSIT_MIN : CSIT_MIN;
@@ -35,14 +35,22 @@ export function TsmitSalaryCheck() {
     <section className="tsmit-tool bento-hover" aria-labelledby="tsmit-tool-title">
       <p className="section-label">Planning tool</p>
       <h2 id="tsmit-tool-title" className="tsmit-tool__title">
-        Employer-sponsored salary check (July 2026 scenario)
+        Employer-sponsored salary check
       </h2>
       <p className="tsmit-tool__lede">
-        Compare a gross annual salary offer against <strong>illustrative</strong> July 2026 indexed floors used
-        for Skills in Demand planning: <strong>Core Skills (CSIT) ${CSIT_MIN.toLocaleString("en-AU")}</strong> and{" "}
-        <strong>Specialist Skills (SSIT) ${SSIT_MIN.toLocaleString("en-AU")}</strong>. These are for orientation
-        only — confirm the threshold, exemptions, and stream that apply to your nomination on the Department of
-        Home Affairs website.
+        Compare a gross annual salary offer with the same published floors used in the salary section of this
+        page for nominations lodged between 1 July 2026 and 30 June 2027:{" "}
+        <strong>Core Skills (CSIT) ${CSIT_MIN.toLocaleString("en-AU")}</strong> and{" "}
+        <strong>Specialist Skills (SSIT) ${SSIT_MIN.toLocaleString("en-AU")}</strong>. Confirm the threshold,
+        exemptions and stream that apply on the{" "}
+        <a
+          href="https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          Home Affairs salary requirements page
+        </a>
+        .
       </p>
       <fieldset className="tsmit-tool__currency-toggle">
         <legend className="sr-only">Display currency</legend>
@@ -119,7 +127,8 @@ export function TsmitSalaryCheck() {
                   (<strong>{formatLkr(salaryLkr)}</strong>)
                 </>
               ) : null}
-              , this meets the <strong>{stream.toUpperCase()}</strong> illustrative floor for this calculator.
+              , this meets the published <strong>{stream.toUpperCase()}</strong> floor used on this page for
+              that period.
             </>
           ) : (
             <>
@@ -137,13 +146,13 @@ export function TsmitSalaryCheck() {
                   (<strong>{formatLkr(shortfallLkr)}</strong>)
                 </>
               ) : null}{" "}
-              below the illustrative <strong>{stream.toUpperCase()}</strong> floor — revisit offer terms or stream fit
-              before relying on sponsorship.
+              below the published <strong>{stream.toUpperCase()}</strong> floor for that period. Check the
+              official salary requirements page for the threshold that applies to the nomination.
             </>
           )}
         </p>
       ) : (
-        <p className="tsmit-tool__hint">Enter a salary amount to compare.</p>
+        <p className="tsmit-tool__hint">Enter a salary amount to compare with the published floors on this page.</p>
       )}
       {currency === "lkr" ? (
         <p className="tsmit-tool__fx-note" role="note">
