@@ -57,9 +57,9 @@ export function TransportMoveStrip({ data }) {
         {data.cities.map((city, i) => (
           <motion.article
             key={city.id}
-            initial={reduce ? false : { opacity: 0, y: 14 }}
-            animate={inView ? { opacity: 1, y: 0 } : undefined}
-            transition={{ delay: reduce ? 0 : i * 0.06, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            initial={false}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: reduce || !inView ? 0 : i * 0.06, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className={cn(
               "w-[85%] max-w-[calc(100vw-3.5rem)] shrink-0 rounded-2xl border border-brand-plum/[0.08] bg-white/90 p-6 shadow-[0_6px_24px_rgba(61,36,50,0.05)] transition-all duration-300 ease-out sm:w-auto sm:min-w-[min(100%,280px)] sm:max-w-sm",
               "hover:-translate-y-1 hover:border-brand-rose/25 hover:shadow-xl focus-within:ring-2 focus-within:ring-brand-rose/30 focus-within:ring-offset-2"

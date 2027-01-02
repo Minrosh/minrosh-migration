@@ -201,9 +201,9 @@ function DayInLifeBento({ items, reduce }) {
           return (
             <motion.article
               key={`${item.time}-${item.title}`}
-              initial={reduce ? false : { opacity: 0, y: 14 }}
-              animate={inView ? { opacity: 1, y: 0 } : reduce ? { opacity: 1, y: 0 } : undefined}
-              transition={{ delay: reduce ? 0 : idx * 0.06, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: reduce || !inView ? 0 : idx * 0.06, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className={cn(
                 "flex flex-col rounded-2xl border p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lux-lg",
                 ring,
@@ -317,9 +317,9 @@ function GlobalCompareCards({ guide }) {
         {guide.compareCards.map((card, i) => (
           <motion.div
             key={card.slug}
-            initial={reduce ? false : { opacity: 0, y: 18 }}
-            animate={inView ? { opacity: 1, y: 0 } : undefined}
-            transition={{ delay: reduce ? 0 : i * 0.08, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            initial={false}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: reduce || !inView ? 0 : i * 0.08, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
             className="flex flex-col rounded-2xl border border-brand-plum/[0.08] bg-white/95 p-6 shadow-lux transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-rose/25 hover:shadow-lux-lg"
           >
             <h3 className="text-xl font-semibold tracking-tight text-brand-plum">{card.name}</h3>
@@ -372,7 +372,7 @@ function DestinationBundle({ guide, first14, transport, jobBoard }) {
           aria-hidden
         />
         <motion.header
-          initial={reduce ? false : { opacity: 0, y: 12 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           className="relative max-w-3xl space-y-4"

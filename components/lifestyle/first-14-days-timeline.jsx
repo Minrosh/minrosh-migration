@@ -53,9 +53,9 @@ export function First14DaysTimeline({ data }) {
           return (
             <motion.li
               key={`${m.dayRange}-${m.title}`}
-              initial={reduce ? false : { opacity: 0, x: -8 }}
-              animate={inView ? { opacity: 1, x: 0 } : reduce ? { opacity: 1, x: 0 } : undefined}
-              transition={{ delay: reduce ? 0 : i * 0.05, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+              initial={false}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: reduce || !inView ? 0 : i * 0.05, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               className="relative grid gap-6 pb-10 pl-14 md:grid-cols-[minmax(0,140px)_1fr] md:gap-8 md:pl-16 md:pb-12"
             >
               <span

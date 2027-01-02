@@ -127,8 +127,8 @@ export function StudentJobBoardAu({ data }) {
         {filtered.map((job, i) => (
           <motion.li
             key={job.id}
-            initial={reduce ? false : { opacity: 0, y: 10 }}
-            animate={inView ? { opacity: 1, y: 0 } : undefined}
+            initial={false}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ delay: reduce ? 0 : i * 0.04, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
           >
             <article
