@@ -80,7 +80,7 @@ export function DestinationCommandCenter({ slug, destinationName, intents = [], 
       <AnimatePresence mode="wait">
         <motion.div
           key={activeTopic.id}
-          initial={{ opacity: 0, y: 8 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.2 }}

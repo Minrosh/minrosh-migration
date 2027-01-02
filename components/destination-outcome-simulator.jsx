@@ -78,7 +78,7 @@ export function DestinationOutcomeSimulator({ destinationName, sectionLabel, sce
       <AnimatePresence mode="wait">
         <motion.div
           key={activeScenario.id}
-          initial={{ opacity: 0, y: 8 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.2 }}
